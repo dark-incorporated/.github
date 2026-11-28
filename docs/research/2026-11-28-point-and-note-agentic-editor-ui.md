@@ -3,7 +3,7 @@
 Written 2026-11-28 at .github commit 93af930c28cf66a8a9f06abd19177955e9a435e5. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: default.
 Seed: none.
-home-still synthesis: `SYNTHESIS_DOC_ID`.
+home-still synthesis: store `syntheses`, `b2fe01dd-how-should-the-dark-factory-let-a-person-point-at-anything-o`.
 
 ## The question
 

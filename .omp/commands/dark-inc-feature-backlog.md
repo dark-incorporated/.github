@@ -67,13 +67,14 @@ An equivalent closed issue is named in the draft, and the owner decides.
 Write every draft under `local://adopt-<slug>/`; nothing is edited yet.
 
 - **The research document**: append `## Decision (<date>)`, listing the adopted ideas with their issues and the not-adopted ones with the owner's reason when given. Never edit its earlier sections.
-- **`docs/EDITOR-DESIGN.md`**: the adopted design principles of the Dark Factory, one `## <principle>` section each, stated as rules in the present tense, each linking its research document and its issues. When this file does not exist yet, create it with a one-line purpose at the top, and in the same change add its row to the table in `docs/README.md` (`How the Dark Factory is designed, and why each rule holds` → [`EDITOR-DESIGN.md`](EDITOR-DESIGN.md)) and a bullet under `## Start here` in `profile/README.md`, in the form the other bullets have.
+- **`docs/EDITOR-DESIGN.md`**: the adopted design principles of the Dark Factory, one `## <principle>` section each, stated as rules in the present tense, each linking its research document and its issues. A rule whose issues are still open ends with `Not yet true.`, so the file never claims behaviour that has not shipped. When this file does not exist yet, create it with a one-line purpose at the top, and in the same change add its row to the table in `docs/README.md` (`How the Dark Factory is designed, and why each rule holds` → [`EDITOR-DESIGN.md`](EDITOR-DESIGN.md)) and a bullet under `## Start here` in `profile/README.md`, in the form the other bullets have.
 - **`VISION.md`, `docs/ARCHITECTURE.md`, `docs/STYLE.md`**: edit only where an adopted idea changes a goal, a layer or dependency edge, or a code rule. A changed goal says why and links the research, as `VISION.md` requires; the commit body cites the research document.
 - **An affected crate's `README.md`, `docs/` or `AGENTS.md`**: edit only when the adopted idea changes guidance it states.
 
 ## 5. Sweep for stale and contradictory guidance
 
-For every decision of §4, search every family repository's `origin/main` for text that now contradicts it:
+For every decision of §4, search every family repository's `origin/main` for text that now contradicts it.
+The family is `gh repo list dark-incorporated --no-archived --json name --jq '.[].name'`, `.github` included; a shell glob like `~/dark-incorporated/*/` skips it.
 
 ```sh
 git -C ~/dark-incorporated/<repo> fetch origin
@@ -87,7 +88,7 @@ Each hit gets proposed replacement text, saved as `local://adopt-<slug>/<repo>.d
 
 Out of the sweep:
 
-- a change of behaviour: that is an issue of §3, not a doc fix;
+- text that describes behaviour an adopted issue will change (a doc page, a doc comment, a code comment): it goes into that issue's `## Proposal` as a line to update in the same pull request, because fixing it now would describe what has not shipped;
 - tests, golden files, fixtures and the harness;
 - older research documents: they are records, never rewritten;
 - `docs/loop/focus.md` in any repository: it is the owner's; list each hit in the report instead.
@@ -122,6 +123,7 @@ In this order:
    `git -C ~/dark-incorporated/<repo> fetch origin && git -C ~/dark-incorporated/<repo> worktree add -b adopt/<slug> /tmp/dark-incorporated/<repo>-adopt-<slug> origin/main`.
    Docs and comments only.
    When any `.rs` file changed, run `CARGO_TARGET_DIR=$HOME/.cargo-target-shared/global cargo check --workspace` and `cargo fmt --check` in that worktree; both must pass.
+   A change to the source of a generated file regenerates that file in the same commit: `bevy_dark_factory`'s `docs/mcp-tools.md` comes from the `dark_factory_mcp` tool descriptions (`cargo run -q -p dark_factory_mcp -- --emit-docs > docs/mcp-tools.md`), and its `docs_are_current` test fails until it is regenerated.
    Commit `docs: align with <research document> decisions`, push, and `gh pr create` with a body linking the org pull request and the issues.
 5. **Cross-link**: edit the org pull request's body to list every repository's pull request.
 

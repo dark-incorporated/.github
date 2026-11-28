@@ -24,7 +24,8 @@ Derive `<slug>` from the subject: lower case, words joined by `-`, at most six w
 
 ## 1. Depth tiers
 
-The tier bounds the work. Obey its row:
+The tier bounds the work.
+Obey its row:
 
 |Tier|New acquisitions cap|Sources read closely|Source kinds|Citation-graph hops|Ideation lenses|Ideas developed|
 |---|---|---|---|---|---|---|
@@ -33,8 +34,9 @@ The tier bounds the work. Obey its row:
 |`--deep`|30|25–40|+ open-source editors' code and docs, conference talks|2|6|top 5–8|
 |`--exhaustive`|60 (hard ceiling)|everything relevant|every high-quality kind: papers, books, theses, web and vendor docs, talks (GDC, SIGGRAPH, CHI, UIST, FDG, AIIDE…), open-source code and docs (Godot, Blender, Unreal and Unity public docs, Bevy editor prototypes, Fyrox, Houdini), patents, standards, practitioner forums (Hacker News, Reddit, engine forums)|until saturation|6|top 5–10|
 
+The cap counts acquired DOIs only, through `acquire` or the SciDB route; corpus hits, web captures and code reads do not count against it.
 `--exhaustive` stops at saturation: two consecutive search rounds that add no new relevant source, or the 60-acquisition ceiling, whichever comes first.
-The document says which of the two ended it.
+On a broad subject the ceiling comes first (the 2026-11-28 run screened 792 works for 60 places); the document says which of the two ended it.
 A forum post or a patent is **reported** confidence at most, never **read**.
 
 ## 2. Orient (read-only)
@@ -72,10 +74,13 @@ home-still's tools are MCP tools (`discover`, `graph`, `acquire`, `status`, `cap
 Each also runs in bash as `mcp__home_still_<name>` or `mcp__myelin_<name>`, with `--help`.
 
 1. **Corpus first.** `recall` each research question against the stores `academic`, `abstracts`, `web` and `syntheses`, with `k` 8, and note each hit's `store` and `meta.doc_id`.
-2. **Discover.** For each query of the plan, `discover` with `source` `providers` (`limit` 20; `year_from` only when the owner set one) and again with `source` `openalex`. A provider search answers `provider_failures`; record them for Method and limits. When every provider fails, retry once; when they fail again, record it and go on with `openalex`, the corpus and the web. When none of those yields a relevant source, stop at Checkpoint B and tell the owner.
-3. **Citation graph** (default tier and up). From the 2–3 most relevant DOIs, `graph` in both directions (`citations` and `references`), `sort` `citations`, `limit` 50, for as many hops as the tier allows.
+   When `recall` refuses a store, retry once without it and record the error. Hits from `web` and `abstracts` are often off-topic: judge each by its text, not its rank.
+2. **Discover.** For each query of the plan, `discover` with `source` `providers` (`limit` 20; `year_from` only when the owner set one) and again with `source` `openalex`. A provider search answers `provider_failures`; record them for Method and limits. `core` needs an API key and fails without one; record it once, not per query. When every provider fails, retry once; when they fail again, record it and go on with `openalex`, the corpus and the web. When none of those yields a relevant source, stop at Checkpoint B and tell the owner.
+3. **Citation graph** (default tier and up). From the 2–3 most relevant DOIs, `graph` in both directions (`citations` and `references`) with `source` `semantic_scholar`, `sort` `citations`, `limit` 50, for as many hops as the tier allows. `openalex` answers only for a work already in the local corpus. Semantic Scholar's `references` can fail with a parse error: record it, and take that work's references from its own text once it is read.
 4. **Rank.** Order the candidates by relevance to the research questions, judged by title and abstract. A candidate whose DOI matches a corpus hit of step 1 is already in the corpus: read it, and do not count it against the cap. Cut the rest to the tier's acquisitions cap. Nothing is acquired before Checkpoint B.
 5. **Other kinds** (default tier and up). Fetch web pages with your web tools and `capture` each page you rely on, with its whole content, its `content_type` and its title; a summary is not a capture.
+   `web_search` answers with a synthesis, never a page: open the primary page it points to (the docs, the repository file, the issue) and capture that.
+   Fan captures out to `task` subagents with at most 10 URLs each: a subagent ran out of room after 12–14 whole-page captures in the 2026-11-28 run.
    Talks (`--deep` and up): prefer a published transcript or the slides, and `capture` them.
    With neither, fetch the audio with `uvx yt-dlp -x --audio-format m4a -o '/tmp/dark-inc-research/<slug>/%(id)s.%(ext)s' <url>`, transcribe it as the skill `convodump` says, and `capture` the transcript as `text` under the talk's URL.
    A talk that cannot be fetched goes under `Could not obtain` with the error; another site's summary of it is never captured as the talk.
@@ -87,19 +92,21 @@ Every candidate up to the cap is preselected; the owner unticks what to skip.
 
 Then acquire what the owner kept:
 
-- `acquire` each DOI.
-- The DOIs that fail because no open copy exists go, as one batch, through the skill `ingest-dois-via-anna-scidb`.
+- `acquire` each DOI, then check the stored title against the candidate's before reading it: `acquire` once stored a different paper under a DOI. A wrong file goes under `Could not obtain` as the wrong file, and its correct version is tried through SciDB.
+- The DOIs that fail because no open copy exists go, as one batch, through the skill `ingest-dois-via-anna-scidb` (its browser fetcher `fetch_pw.py`, run in place beside `fetch.py`). A DDoS-Guard challenge stops it with exit 3 and a `NEEDS_CHALLENGE` file: delete that file and rerun; fetched DOIs are skipped.
 - A source that still fails is listed in the document as **unread**, with the reason. Nothing is dropped silently.
-- Conversion runs in the background. Start reading the corpus hits at once; before reading a new paper, ask `status` with its `doc_id`. A paper not converted by the end of §5 gets one more `status` check, then is listed as **acquired, not yet read**.
+- Conversion runs in the background and lags acquisition by minutes to hours. Start reading the corpus hits at once; before reading a new paper, ask `status` with its `doc_id`, and read the converted ones first. A paper not converted by the end of §5 gets one more `status` check, then is listed as **acquired, not yet read**.
 
 ## 5. Read and summarise
 
 For each source, `read` the slices that matter (start from the lines of its `recall` hits) and write a note to `local://sources/<doc_id>.md` with these fields: claim; mechanism; evidence (each number with where it came from); limits; relevance to the Dark Factory.
-Pass every quotation through `cite` before it goes in a note. When `cite` refuses a quote, use the passage it names instead, or drop the quote.
+Pass every quotation through `cite` before it goes in a note.
+When `cite` refuses a quote, use the passage it names instead, or drop the quote.
 Label each source's confidence: **read** (its passage was read and cited), **reported** (a secondary source, a snippet or a forum), or **unread**.
 
 At `--deep` and `--exhaustive`, fan the reading out: one `task` subagent per 4–6 sources, in one batch.
 Give each the research questions, its `doc_id`s with their stores, and the note template above; each returns its notes as `local://sources/<doc_id>.md` files and edits nothing else.
+home-still is slow under that load (one `read` took 162 s in the 2026-11-28 run): give each bash call of a tool a timeout of at least 300 s.
 Check a sample of their quotes with `cite` yourself before relying on them.
 
 ## 6. Synthesise
@@ -116,7 +123,7 @@ Apply the owner's corrections to `local://synthesis.md` before §7.
 
 This is the main deliverable.
 
-**Lenses.** The tier says how many; the owner chose which at Checkpoint A:
+**Lenses.** The tier says how many; the owner chose which at Checkpoint A, and a lens the owner wrote in the form's free-text answer is a lens like the rest:
 
 1. **Night Shift interface**: the shape of the tools, the feedback an agent gets, guardrails, what an agent can perceive.
 2. **Human authoring**: what a person does with their hands and eyes in the editor.
@@ -136,12 +143,13 @@ Each edits no files and returns 2–4 ideas, each in exactly this schema:
 - `why new`: the novelty claimed;
 - `test`: one falsifiable acceptance check.
 
-**Convergent pass.** Two `task` subagents in one batch:
+**Merge.** Merge duplicate ideas first, and keep a list of which raw ideas each merged idea absorbs; the convergent pass sees only the merged list.
 
-- a **critic**, who attacks each idea on its feasibility in the current codebase, its conflict with any of the goals 1–7, its hidden cost, and whether it is a feature or a gimmick;
-- a **prior-art** searcher, who runs a web search per idea (does Unity, Unreal, Godot, Houdini, Blender, Roblox, Dreams, Fortnite UEFN or an MCP server already do it?), cites URLs, and `capture`s each page relied on.
+**Convergent pass.** Three `task` subagents in one batch:
 
-Merge duplicates.
+- a **critic**, who re-reads the code each idea cites and checks every premise it states about today's Dark Factory, then attacks each idea on its feasibility in the current codebase, its conflict with any of the goals 1–7, its hidden cost, and whether it is a feature or a gimmick; a premise the critic shows is wrong is corrected in the document's own findings too;
+- two **prior-art** searchers, one for engines and editors (Unity, Unreal, Godot, Houdini, Blender, Roblox, Dreams, Fortnite UEFN) and one for agentic tools and MCP servers, who run a web search per idea, confirm each claim on the primary page, cite its URL, and `capture` each page relied on.
+
 Drop an idea the critic shows is infeasible, or the prior-art search shows is already standard, and keep one line for each drop saying why.
 Score each survivor from 1 to 5 on:
 
@@ -152,6 +160,7 @@ Score each survivor from 1 to 5 on:
 - **Cost**: 5 is the cheapest.
 
 Rank by the sum; Evidence breaks a tie.
+Novelty is the lower of the two prior-art searchers' judgements; a merged idea takes the critic's verdict on the idea it absorbed the others into.
 
 **Checkpoint D: ideas.**
 One `ask` form with a table of every surviving idea: title, one-line sketch, the five scores.
@@ -161,7 +170,8 @@ The owner's selection and annotations go into the document verbatim.
 ## 8. Contradiction report (read-only)
 
 For each recommended idea and each major finding, search the family's clones for guidance it contradicts or makes stale.
-Search with `rg` over `~/dark-incorporated/*/`: the docs, `AGENTS.md`, `CLAUDE.md`, `README.md`, and comments in `*.rs`.
+Search with `rg` over `~/dark-incorporated/*/` and `~/dark-incorporated/.github/`: the docs, `AGENTS.md`, `CLAUDE.md`, `README.md`, and comments in `*.rs`.
+A generated file is recorded with the source it is generated from (`bevy_dark_factory/docs/mcp-tools.md` comes from the `dark_factory_mcp` tool descriptions), and a book page synced from a crate's `docs/` with that crate's file; read `dark-incorporated.github.io` at its GitHub `main`, because a clone's `origin/main` may be weeks old.
 Include the retired names (Cauldron, grimoire, Coven, Familiar) in any text the document relies on.
 Record each hit as `repo/path:line — what it says — what this research says`.
 Nothing outside the research worktree is edited: fixing guidance is `/dark-inc-feature-backlog`'s job.
@@ -175,14 +185,17 @@ git -C ~/dark-incorporated/.github fetch origin
 git -C ~/dark-incorporated/.github worktree add -b research/<YYYY-MM-DD>-<slug> /tmp/dark-incorporated/.github-research-<slug> origin/main
 ```
 
+`/tmp` is RAM on big, one, three and four, and a worktree there can vanish mid-run: commit and push the branch as soon as the document has its first full draft, and commit again as it changes.
+A lost worktree comes back with `git worktree prune`, then `git worktree add /tmp/dark-incorporated/.github-research-<slug> research/<YYYY-MM-DD>-<slug>`.
+
 Write `docs/research/<YYYY-MM-DD>-<slug>.md` in it, with exactly these sections, in this order:
 
 1. The title, then `Written <date> at .github commit <sha>. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.`, then the tier, the seed id if there is one, and the home-still synthesis `doc_id` (filled in by §10).
 2. `## The question`: the question in one sentence, then the research questions.
-3. `## Sources`: a table of source, kind, where from (`doc_id`, DOI or URL), confidence (read, reported or unread) and one line of relevance. Then the lists `Acquired, not yet read` and `Could not obtain`, each item with its reason.
+3. `## Sources`: a table of source, kind, where from (`doc_id`, DOI or URL), confidence (read, reported or unread) and its relevance. The source column names the system or the authors and year; the relevance is at most 20 words and starts with the research questions it serves (`RQ1, RQ3:`). Then the lists `Acquired, not yet read` and `Could not obtain`, each item with its reason.
 4. `## What the sources say`: per research question, with cited quotes, every claim labelled measured or reasoned.
 5. `## The Dark Factory today`: from `local://editor-today.md`, each claim with its file.
-6. `## Ideas`: one `### I<n>. <title>` per surviving idea, in rank order, with the §7 schema fields, the prior art with links, the critic's verdict, the five scores, and the owner's annotation. A recommended idea is marked `**Recommended (owner, <date>)**`.
+6. `## Ideas`: one `### I<n>. <title>` per surviving idea, in rank order, with the §7 schema fields, the prior art with links, the critic's verdict, the five scores, and the owner's annotation. A recommended idea is marked `**Recommended (owner, <date>)**`. `/dark-inc-feature-backlog` finds the ideas by these two forms and links each issue to the heading's anchor, so keep both exact.
 7. `## Dropped ideas`: one line each, with the reason.
 8. `## Guidance this contradicts`: the §8 list, or `None found` followed by the searches that were run.
 9. `## Alternatives and what would decide them`: for each recommended idea, the main alternative design and the evidence that would settle the choice.
@@ -215,12 +228,15 @@ Put the returned `doc_id` in the document's header.
 
 ## 11. Deliver
 
-In the worktree:
+In the worktree, commit through the eval `commit` namespace, never `git add` or `git commit`, so only this run's lines go in:
+
+```python
+d = await commit.draft(repo="/tmp/dark-incorporated/.github-research-<slug>")
+await d.commit("research(<slug>): <the question, at most 60 characters>", ["<tier; sources read; ideas recommended>"])
+```
 
 ```sh
-git add docs/research/<file> docs/research/README.md   # and docs/research/ideas.md for a seed
-git commit -m "research(<slug>): <the question, at most 60 characters>" -m "<tier; sources read; ideas recommended>"
-git push -u origin research/<YYYY-MM-DD>-<slug>
+git -C /tmp/dark-incorporated/.github-research-<slug> push -u origin research/<YYYY-MM-DD>-<slug>
 gh pr create -R dark-incorporated/.github --title "Research: <the question>" --body "<summary; the recommended ideas; Next: /dark-inc-feature-backlog docs/research/<file>>"
 ```
 

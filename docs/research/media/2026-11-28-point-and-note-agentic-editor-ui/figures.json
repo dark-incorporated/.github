@@ -1,0 +1,84 @@
+{
+  "subset": "house",
+  "figures": [
+    {
+      "name": "today-notes",
+      "kind": "still",
+      "source": "sources/today-notes.png",
+      "crop": [40, 110, 1040, 690],
+      "reduce": 1,
+      "marks": [
+        {"rect": [545, 333, 815, 493], "name": "A DRAFT NOTE", "lines": ["A WHITE OUTLINE, NO WORDS"]},
+        {"rect": [652, 556, 766, 617], "name": "A HELD NOTE", "lines": ["AN ACCENT OUTLINE, NO WORDS"]},
+        {"rect": [62, 368, 314, 424], "name": "THE DRAFT, IN THE DOCK", "lines": ["ITS TEXT AND AN EDIT BUTTON"], "badge": "right"},
+        {"rect": [58, 428, 330, 564], "name": "THE QUESTION, IN THE DOCK", "lines": ["YES AND NO SIT HERE,", "FAR FROM THE ARMCHAIR"], "badge": "right"}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 63ab4f724ad79c6c3ff3497dcadd9d6e97ca1721",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after note_add, note_send, note_claim, placement_set_yaw and note_ask",
+        "captured": "2026-11-29T00:04:47Z",
+        "sha256": "5d4fee9e76dd0a9e458b4905f9180e53bd90a46e1beaab2682fbb3fc4b475a50"
+      }
+    },
+    {
+      "name": "today-zen",
+      "kind": "still",
+      "source": "sources/today-zen.png",
+      "crop": [240, 20, 1040, 700],
+      "reduce": 1,
+      "marks": [
+        {"rect": [436, 278, 774, 476], "name": "THE DRAFT", "lines": ["ITS TEXT IS NOT SHOWN"]},
+        {"rect": [570, 558, 710, 630], "name": "THE HELD NOTE", "lines": ["ITS QUESTION: HIDDEN"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 63ab4f724ad79c6c3ff3497dcadd9d6e97ca1721",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after shell.zen on the state of today-notes",
+        "captured": "2026-11-29T00:05:05Z",
+        "sha256": "c0dbb9627483f2a47c13eabb2f069babfa8fb0330190fa37bdb39bba15135fa2"
+      }
+    },
+    {
+      "name": "today-history",
+      "kind": "still",
+      "source": "sources/today-history.png",
+      "crop": [44, 285, 1272, 505],
+      "reduce": 1,
+      "marks": [
+        {"rect": [56, 384, 118, 400], "name": "ONE LIST FOR THE MAP", "lines": ["NOT ONE PER OBJECT"]},
+        {"rect": [56, 437, 420, 460], "name": "THE ARMCHAIR TURN", "lines": ["THE ONLY ROW THAT CHANGED", "THE MAP DOES NOT NAME N1"], "badge": "right"},
+        {"rect": [1142, 408, 1244, 501], "name": "UNDO, ROW BY ROW", "lines": ["ROWS ARE OPERATIONS,", "NOT NOTES"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 63ab4f724ad79c6c3ff3497dcadd9d6e97ca1721",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after workspace.agent on the state of today-notes",
+        "captured": "2026-11-29T00:05:23Z",
+        "sha256": "b9c6d168e456eb1861f8fe8df52d354e3a0496a084a73d1aa21cd65ed356b387"
+      }
+    },
+    {
+      "name": "concept-pill-card",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": ["sources/today-notes.png"],
+      "parameters": {"aspect_ratio": "16:9", "resolution": "2K"},
+      "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a note that lives at the object it is about. Keep the room, every piece of furniture, the camera angle and the panels on the left and right exactly as they are. In the 3D view, put a small rounded pill label just above the teal armchair, joined to it by a short line, reading 'n1 asking'. Beside that pill, open a note card about a quarter of the 3D view wide, pinned to the pill, with: a header line 'n1 held by Night Shift'; the note 'turn the armchair to face the sofa, like the one by the lamp'; the question 'Square to the sofa, or angled like the chair by the desk?'; and one row of three buttons 'Yes', 'No', 'Stop'. Above the bed, put a second, smaller pill reading 'n2 draft'. Match the editor's flat look: dark panels, light monospace text, an orange outline on the armchair. Do not add any other text."
+    },
+    {
+      "name": "concept-anchors",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": ["sources/today-notes.png"],
+      "parameters": {"aspect_ratio": "16:9", "resolution": "2K"},
+      "prompt": "Redraw this screenshot of a 3D level editor as a design concept for one note that points at two things with different roles. Keep the room, every piece of furniture, the camera angle and the panels on the left and right exactly as they are: do not add, remove or move any object. Outline the zigzag pouffe in orange and put a small tag on it reading 'CHANGE'. Outline the brown sofa in cyan and put a small tag on it reading 'LIKE'. In the 3D view near those two, draw a flat interface note box, not an object in the room, with the text 'the same colour as this' and, under the text, two chips: an orange chip reading 'Change: pouffe' and a cyan chip reading 'Like: sofa'. Match the editor's flat look: dark panels, light monospace text. Do not add any other text."
+    }
+  ]
+}

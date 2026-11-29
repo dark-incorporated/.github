@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept for one note that points at two things with different roles. Keep the room, every piece of furniture, the camera angle and the panels on the left and right exactly as they are: do not add, remove or move any object. Outline the zigzag pouffe in orange and put a small tag on it reading 'CHANGE'. Outline the brown sofa in cyan and put a small tag on it reading 'LIKE'. In the 3D view near those two, draw a flat interface note box, not an object in the room, with the text 'the same colour as this' and, under the text, two chips: an orange chip reading 'Change: pouffe' and a cyan chip reading 'Like: sofa'. Match the editor's flat look: dark panels, light monospace text. Do not add any other text.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept for one note that points at two things with different roles. Keep the room, every piece of furniture, the camera angle and the panels on the left and right exactly as they are: do not add, remove or move any object. Outline the zigzag pouffe in orange and put a small tag on it reading 'CHANGE'. Outline the brown sofa in cyan and put a small tag on it reading 'LIKE'. In the 3D view near those two, draw a flat interface note box, not an object in the room, with the text 'the same colour as this' and, under the text, two chips: an orange chip reading 'Change: pouffe' and a cyan chip reading 'Like: sofa'. Match the editor's flat look: dark panels, light monospace text. Do not add any other text. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-notes.png",
+      "sha256": "5d4fee9e76dd0a9e458b4905f9180e53bd90a46e1beaab2682fbb3fc4b475a50"
+    }
+  ],
+  "cost_usd": 0.140016,
+  "generated": "2026-11-29T00:21:07Z",
+  "output_sha256": "83005eebeeb975347478717bc1d2346d962c5d306b3974f4fa9783c22ed268e8"
+}

@@ -4,6 +4,7 @@ Written 2026-11-28 at .github commit 93af930c28cf66a8a9f06abd19177955e9a435e5. *
 Tier: default.
 Seed: none.
 home-still synthesis: store `syntheses`, `b2fe01dd-how-should-the-dark-factory-let-a-person-point-at-anything-o`.
+Guide: [2026-11-28-point-and-note-agentic-editor-ui.guide.md](2026-11-28-point-and-note-agentic-editor-ui.guide.md).
 
 ## The question
 

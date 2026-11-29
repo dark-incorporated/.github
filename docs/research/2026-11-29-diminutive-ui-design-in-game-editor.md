@@ -336,7 +336,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Awareness belongs at the object, where the work is (reasoned, framework).
   "Of these divisions, the approach that holds perhaps the most promise for natural and effective awareness support is the situated-literal approach." (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`)
   "Without workspace awareness information, people will miss opportunities to collaborate, and will often interrupt the other person inappropriately." (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`)
-- People must never feel out of control of an agent (reasoned, debate).
+- People must never feel out of control of an agent (reported, debate transcript).
   "users must be able to turn over control of tasks to agents but users must never feel out of control" (Shneiderman and Maes 1997, `10.1145_267505.267514`)
 - Screen room is the limit for background awareness, and salient cues are spent sparingly (reasoned, system paper).
   "Limited screen real estate makes it impossible to maintain an awareness of background activities." (MacIntyre et al. 2001, `10.1145_502348.502355`)

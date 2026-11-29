@@ -328,7 +328,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "We find that the vast majority of participants prefer the proactive variant over the baseline for both the Suggest and Suggest and Preview proactive assistants (90% and 80% of participants respectively)." (Chen et al. 2025, `10.1145_3706598.3714002`)
   "reducing the amount of time that an assistant waits to provide a suggestion (from 20 seconds to 5 seconds), increasing the number of suggestions shown (from 3 to 5), and removing guiding prompts." (Chen et al. 2025, `10.1145_3706598.3714002`)
   "participants reported that the salience of the AI presence should match the significance of the action" (Pu et al. 2025, `10.1145_3706598.3713357`)
-- Showing what the agent does helps awareness without adding load, but text adds reading (measured, systematic review).
+- Showing what automation does looks promising for awareness and performance without adding workload where people supervise it or answer its proposals, and one reviewed study found more text added reading (measured, systematic review of 17 studies).
   "Our data suggests a promising effect of automation transparency on Situation Awareness and operator performance, without the cost of added mental workload" (van de Merwe et al. 2024, `10.1177_00187208221077804`)
   "The authors concluded that an increase in the amount of text led to additional reading load" (van de Merwe et al. 2024, `10.1177_00187208221077804`)
 - Awareness belongs at the object, where the work is (reasoned, framework).
@@ -634,7 +634,7 @@ A person who worked through a long Night Shift run, or came back from Look, cann
 
 **Mechanism and source.** Task-relevant information helps most, and change detection adds a little more (Matthews 2006, `10.1145_1142405.1142457`).
 Without workspace awareness people interrupt inappropriately and miss chances to work together (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`).
-Showing what automation did helps awareness without adding load, while more text adds reading (van de Merwe et al. 2024, `10.1177_00187208221077804`).
+Across 17 studies, showing what automation does looked promising for awareness without adding workload where people supervise it, and in one of them more text added reading (van de Merwe et al. 2024, `10.1177_00187208221077804`).
 
 **Sketch.**
 

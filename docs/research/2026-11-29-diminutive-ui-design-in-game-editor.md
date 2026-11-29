@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, both saved before later review corrections.
+home-still synthesis: store `syntheses`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -176,7 +176,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 
 ### RQ1 Screen budget
 
-- A separate view costs time even when the pixels are the same, and the cost is the glance between views (measured, two lab studies).
+- A separate view costs time even when the pixels are the same, and the authors saw the cost in the glances between views (measured, two lab studies; the cause observed, not measured).
   "In the map task, task completion took 39% longer when subjects used the z+p interface and 27% longer when they used the o+d interface." (Baudisch et al. 2002, `10.1145_503376.503423`)
   "the switching effort between the two views seemed to be the major factor influencing the f+c interface performance advantage over o+d." (Baudisch et al. 2002, `10.1145_503376.503423`)
 - A standing second view costs room, and the standard remedy is a toggle the person controls (reasoned, review of lab studies).
@@ -184,7 +184,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Chrome competes with the artefact, and people want the artefact (reasoned, system papers).
   "In most applications, a control panel competes for screen space with the work area of the application." (Bier et al. 1993, `10.1145_166117.166126`)
   "This quickly becomes a problem, as users often want to maximize the space available for the artifacts they are working on" (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`)
-- Experts give up standing chrome when commands stay a key away (measured, survey of 12 in-house users of a 3D package).
+- With every command a held key away, five of twelve experts removed all menu bars to gain screen space (measured, survey of 12 in-house users of a 3D package).
   "A more formal survey of 12 of our most experienced in-house users revealed that 5 of them are intensive users, removing all menu bars from their display to gain screen real estate" (Kurtenbach et al. 1999, `10.1145_302979.303047`)
 - An overlay's size made no measured difference to play; removing the readouts the main task needs impaired it (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
@@ -264,10 +264,10 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Menus that appear on demand cost no standing room (reasoned, review and field study).
   "Menus do not require permanent screen space because they appear on demand and are closed immediately after the selection of an item." (Bailly et al. 2017, `10.1145_3002171`)
   "A user is not delayed by the display of the menu, and a mark obscures very little of the screen." (Kurtenbach and Buxton 1994, `10.1145_191666.191759`)
-- A learnt mark is several times faster than the same menu, and people drift to marks with use (measured, field study).
+- A learnt mark is several times faster than the same menu, and people drift to marks with use (measured, field study of two users).
   "Selection time, for both users, was substantially faster when drawing a mark than when using the menu." (Kurtenbach and Buxton 1994, `10.1145_191666.191759`)
   "The ability to switch back and forth between menus and marks is important." (Kurtenbach and Buxton 1994, `10.1145_191666.191759`)
-- Radial menus have a size limit, and many people never learn the fast path (measured and reviewed).
+- Radial menus hold about eight items in expert use, a nested choice drawn as one zigzag stroke is less accurate than the same choice drawn as separate strokes, and lists that change do not suit them (measured, lab studies, the first as a review reports it; the last reasoned).
   "Marking menus can hardly contain more than eight items in expert mode (twelve at the price of degraded performance)" (Bailly et al. 2017, `10.1145_3002171`)
   "with the simple mark technique having an accuracy of 93%, while the compound mark technique was 80%." (Zhao and Balakrishnan 2004, `10.1145_1029632.1029639`)
   "Marking menus, however, are not appropriate when the list of items changes dynamically." (Kurtenbach and Buxton 1994, `10.1145_191666.191759`)
@@ -279,6 +279,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "With ExposeHKT, 94% of correct selections were completed using hotkeys, compared with 50% with audio and only 35% with tooltips" (Malacria et al. 2013, `10.1145_2470654.2470735`)
 - A preview shown only when the person hesitates cuts errors on unfamiliar commands (measured, lab study).
   "Through testing we found it better to display a preview only if the stroke movement is relatively slow." (Kristensson and Zhai 2007, `10.1145_1240624.1240797`)
+  "Error rate differed dramatically between the conditions with average error rates as low as 1% in both trials in the Preview condition (Figure 8) but on average 10.5% in the No Preview condition." (Kristensson and Zhai 2007, `10.1145_1240624.1240797`)
 - Invisible gesture widgets keep the eyes on the work, at the price of more misses (measured, lab study).
   "Overall movement times were 2.19s for Icon, and 1.76s for Hover Widget." (Grossman et al. 2006, `10.1145_1124772.1124898`)
   "The data shows that users have the ability to maintain their focus of attention on the grid while activating the Hover Widget, while selecting the icon causes divided attention." (Grossman et al. 2006, `10.1145_1124772.1124898`)
@@ -297,7 +298,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "Contextual menus have a small spatial offset and are therefore more efficient than toolbars and menu bars." (Beaudouin-Lafon 2000, `10.1145_332040.332473`)
   "Because contextual menus are not always visible, they are difficult to discover for beginners." (Lightbown 2015, `lightbown_designing_ux_of_game_dev_tools_2015`)
 - Figma prototyped controls that follow the cursor and dropped them as unpredictable (reported, talk).
-  "we've tried to keep things in the same place as much as possible to avoid breaking your muscle memory" (Oh et al. 2024, `d19e794cc9d6f6199d0664788b3a1060`)
+  "as played with it we felt like it made it difficult to anticipate where your controls would appear next" (Oh et al. 2024, `d19e794cc9d6f6199d0664788b3a1060`)
 - A pie flick can toggle hidden state by accident (reported, talk).
   "if you just hold period key brings up the pi menu and then if you just accidentally flick to the top right it'll just turn it on" (Price 2024, `d1318cd4497f89aab66ece47e4b798de`)
 - Contextual bars and radial menus ship in Adobe and Houdini (reported, vendor docs).
@@ -367,7 +368,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "Instead, they accessed tools via keyboard shortcuts or the default Blender interface—the operations they were familiar with." (Liu and Sra 2026, `10.1145_3800645.3813081`)
 - Expert methods hidden for beginners slow experts later (reasoned, review).
   "Making an interface method visually salient can improve initial performance. However, long-term performance with advanced methods (e.g., shortcuts) will be impaired if they are removed from the display to raise the prominence of novice methods." (Cockburn et al. 2014, `10.1145_2659796`)
-- Window size is the one adaptation shipped by hand, with an order of what goes first (reasoned and reported).
+- Adapting to window size ships in the Ribbon as versions designed by hand, and research layouts give each control a weight that sets what goes first (reported and reasoned).
   "Thus, when the window gets smaller, widgets with lower weights disappear before those with higher weights." (Jiang et al. 2019, `10.1145_3290605.3300643`)
   "The size adaptation of the Microsoft Ribbon is not automatic—versions for different window widths were designed by hand." (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`)
 - What people say before using a layout misleads (measured).

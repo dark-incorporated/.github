@@ -279,6 +279,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "With ExposeHKT, 94% of correct selections were completed using hotkeys, compared with 50% with audio and only 35% with tooltips" (Malacria et al. 2013, `10.1145_2470654.2470735`)
 - A preview shown only when the person hesitates cuts errors on unfamiliar commands (measured, lab study).
   "Through testing we found it better to display a preview only if the stroke movement is relatively slow." (Kristensson and Zhai 2007, `10.1145_1240624.1240797`)
+  "Error rate differed dramatically between the conditions with average error rates as low as 1% in both trials in the Preview condition (Figure 8) but on average 10.5% in the No Preview condition." (Kristensson and Zhai 2007, `10.1145_1240624.1240797`)
 - Invisible gesture widgets keep the eyes on the work, at the price of more misses (measured, lab study).
   "Overall movement times were 2.19s for Icon, and 1.76s for Hover Widget." (Grossman et al. 2006, `10.1145_1124772.1124898`)
   "The data shows that users have the ability to maintain their focus of attention on the grid while activating the Hover Widget, while selecting the icon causes divided attention." (Grossman et al. 2006, `10.1145_1124772.1124898`)
@@ -297,7 +298,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "Contextual menus have a small spatial offset and are therefore more efficient than toolbars and menu bars." (Beaudouin-Lafon 2000, `10.1145_332040.332473`)
   "Because contextual menus are not always visible, they are difficult to discover for beginners." (Lightbown 2015, `lightbown_designing_ux_of_game_dev_tools_2015`)
 - Figma prototyped controls that follow the cursor and dropped them as unpredictable (reported, talk).
-  "we've tried to keep things in the same place as much as possible to avoid breaking your muscle memory" (Oh et al. 2024, `d19e794cc9d6f6199d0664788b3a1060`)
+  "as played with it we felt like it made it difficult to anticipate where your controls would appear next" (Oh et al. 2024, `d19e794cc9d6f6199d0664788b3a1060`)
 - A pie flick can toggle hidden state by accident (reported, talk).
   "if you just hold period key brings up the pi menu and then if you just accidentally flick to the top right it'll just turn it on" (Price 2024, `d1318cd4497f89aab66ece47e4b798de`)
 - Contextual bars and radial menus ship in Adobe and Houdini (reported, vendor docs).

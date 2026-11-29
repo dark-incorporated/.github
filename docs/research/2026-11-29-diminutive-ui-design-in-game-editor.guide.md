@@ -12,7 +12,7 @@ The options are:
 - Also take three ideas ranked lower: a card at the piece under the cursor, a time budget for things that appear on demand, and a view the Night Shift may borrow.
 
 The recommendation is the seven, because Look already hides nearly everything; what is missing is when the Night Shift may interrupt, one place for its cue, and tests that keep small chrome honest.
-How sure: each change rests on measured studies, none run in an editor, so carrying them over is reasoned.
+How sure: six of the seven rest on measured studies, none run in an editor, so carrying them over is reasoned; the Art share's second number is reasoned outright.
 Recorded sessions showing that a hand-back almost never arrives mid-gesture would demote the first change.
 
 ## The problem, in one scene
@@ -158,7 +158,7 @@ One number in the state report and one sweep test.
 The label you see stays as it is, and the rules that fold panels stay too.
 
 **How sure.**
-Evidence: measured, for the finding that what an overlay carries matters more than its size; the sweep is reasoned.
+Evidence: reasoned; the one study of overlays found their size made no measured difference, so the number reports the art left, not a cost.
 Balance: net gain.
 
 <sub>Sources: research document, [I4. Art share net of overlays, and one sweep](2026-11-29-diminutive-ui-design-in-game-editor.md#i4-art-share-net-of-overlays-and-one-sweep-over-window-sizes); code `ops_brp.rs:783-796`, `style/editor.yaml:97-108`, `workspace.rs:317`, `workspace.rs:333`, `shell_view.rs:292-365`, `surface.rs:467-479`; Caroux et al. 2023, 10.1080/0144929x.2022.2081609; Jiang et al. 2019, 10.1145/3290605.3300643.</sub>
@@ -299,8 +299,8 @@ A line number (l.N) is the line of the source's text in home-still, where `cite`
 | The limit on shrinking is an angle at the eye, not a pixel count | 17.1 minutes of arc (l.488) | Song et al. 2012, [10.1080/10447318.2011.618096](https://doi.org/10.1080/10447318.2011.618096) | measured |
 | Bigger toolbar buttons were faster (l.1212) | 22, 30 and 38 px buttons (l.81) | Michalski 2012, [10.1016/j.chb.2011.07.010](https://doi.org/10.1016/j.chb.2011.07.010) | measured |
 | A target under 24 px passes when no other target is too close (l.64) | 24 px (l.72) | W3C, [Understanding SC 2.5.8](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) | reported |
-| Half-transparent chrome works as well as opaque: "In most cases transparency levels of 50% and 0% (opaque) seem to work about equally well, independent of icon type or background." (l.443) | 90% transparency unusable (l.443) | Harrison et al. 1995, [10.1145/215585.215669](https://doi.org/10.1145/215585.215669) | measured |
-| How big a game's overlay is barely mattered; what it carried did | no effect of overlay size on performance (l.198) | Caroux et al. 2023, [10.1080/0144929x.2022.2081609](https://doi.org/10.1080/0144929x.2022.2081609) | measured |
+| Picking from a half-transparent palette is as fast as from an opaque one: "In most cases transparency levels of 50% and 0% (opaque) seem to work about equally well, independent of icon type or background." (l.443) | 90% transparency unusable (l.443) | Harrison et al. 1995, [10.1145/215585.215669](https://doi.org/10.1145/215585.215669) | measured |
+| An overlay's size made no measured difference; removing the readouts the main task needs did | no effect of overlay size on performance (l.198) | Caroux et al. 2023, [10.1080/0144929x.2022.2081609](https://doi.org/10.1080/0144929x.2022.2081609) | measured |
 | A layout can say which widgets go first as the window shrinks (l.342) | none | Jiang et al. 2019, [10.1145/3290605.3300643](https://doi.org/10.1145/3290605.3300643) | reasoned and reported |
 | Most people live in a small personal layer one click from the full one | 14 of 19 spent half their time or more in it (l.170); the toggle rated 4.5 of 5 (l.255) | McGrenere et al. 2002, [10.1145/503376.503406](https://doi.org/10.1145/503376.503406) | measured |
 | The menu people adapted beat the menus that adapted themselves | 75% found changing frequencies confusing (l.494) | Park et al. 2007, [10.1016/j.ergon.2007.04.006](https://doi.org/10.1016/j.ergon.2007.04.006) | measured |

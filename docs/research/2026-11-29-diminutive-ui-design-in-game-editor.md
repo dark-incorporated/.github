@@ -186,7 +186,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "This quickly becomes a problem, as users often want to maximize the space available for the artifacts they are working on" (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`)
 - Experts give up standing chrome when commands stay a key away (measured, survey of 12 in-house users of a 3D package).
   "A more formal survey of 12 of our most experienced in-house users revealed that 5 of them are intensive users, removing all menu bars from their display to gain screen real estate" (Kurtenbach et al. 1999, `10.1145_302979.303047`)
-- How big a game's overlay is barely mattered; what it carried did (measured, four experiments with commercial games).
+- An overlay's size made no measured difference to play; removing the readouts the main task needs impaired it (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
   "Performance and experience were impaired when these elements were removed." (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
 - Removing every overlay lowered experts' immersion and not novices' (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in player interviews, removal alone did not raise involvement (reasoned, qualitative study).
@@ -543,7 +543,7 @@ With agent writes paused, a refused write puts the refused state on the same chi
 Four separate rules decide what folds: two by workspace (`workspace.rs:317`, `workspace.rs:333`), the bottom dock by the room the window leaves (`shell_view.rs:292-365`), and the layout by text size (`surface.rs:467-479`); floors already exist as data (`style/editor.yaml:97-108`), but no test walks window sizes against all of them at once.
 
 **Mechanism and source.** ORC layouts give each widget a weight so the lower ones go first as the window shrinks (Jiang et al. 2019, `10.1145_3290605.3300643`); the Ribbon's sizes were designed by hand (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`).
-How big a game's overlay is barely mattered, and what it carried did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so a share that ignores overlays measures the wrong thing.
+An overlay's size made no measured difference to play, and removing the readouts the main task needs did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so the net share corrects what the editor reports about the art and is not a measure of cost; that the number helps is reasoned.
 
 **Sketch.**
 

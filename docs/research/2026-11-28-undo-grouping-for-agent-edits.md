@@ -1,6 +1,6 @@
 # Undo grouping for agent edits: how a person and the Night Shift should share one history
 
-Written 2026-11-28 at .github commit af27dad. **Status: findings and proposals, not a decision.** Adopted through `/dark-inc-feature-backlog`.
+Written 2026-11-28 at .github commit af27dad. **Status: findings and proposals, not a decision.** Adopted through `/dark-inc-feature-backlog`. Guide: [2026-11-28-undo-grouping-for-agent-edits.guide.md](2026-11-28-undo-grouping-for-agent-edits.guide.md).
 Tier: `--exhaustive` (cap 60). Synthesis in home-still: store `syntheses`, `2621d961-when-the-night-shift-makes-a-multi-step-change-to-a-blueprin`.
 Revisits [`2026-11-02-game-editor-best-practices.md`](2026-11-02-game-editor-best-practices.md), which raised undo grouping for agent turns as an open question; that file is not rewritten.
 

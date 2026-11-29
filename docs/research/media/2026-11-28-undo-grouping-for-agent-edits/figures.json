@@ -1,0 +1,277 @@
+{
+  "subset": "house",
+  "figures": [
+    {
+      "name": "today-before",
+      "kind": "still",
+      "source": "sources/still-turn-before-handback.png",
+      "crop": [
+        44,
+        124,
+        1040,
+        620
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            68,
+            446,
+            486,
+            472
+          ],
+          "name": "A1",
+          "lines": [
+            "NIGHT SHIFT: THE POUFFE"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            68,
+            477,
+            486,
+            501
+          ],
+          "name": "H1",
+          "lines": [
+            "YOU TURN THE ARMCHAIR"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            68,
+            506,
+            486,
+            560
+          ],
+          "name": "A2 AND A3",
+          "lines": [
+            "THE NIGHT SHIFT AGAIN"
+          ],
+          "badge": "right"
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after placement_set_yaw pouffe 45 (agent), R over the armchair (person, via bevy_fairy/input), placement_set_yaw sofa 150 and desk_chair 135 (agent)",
+        "captured": "2026-11-29T03:15:06Z",
+        "sha256": "7d16678b2f3e930bf9f5fe7728d1b35ecd0cbefe28e11049de9c00812d00f0cd"
+      }
+    },
+    {
+      "name": "today-card",
+      "kind": "still",
+      "source": "sources/still-handback-card.png",
+      "crop": [
+        44,
+        124,
+        1040,
+        620
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            412,
+            280,
+            670,
+            336
+          ],
+          "name": "ONE BULLET PER OPERATION",
+          "lines": [
+            "A1, A2, A3, NOT YOUR H1"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            413,
+            444,
+            867,
+            474
+          ],
+          "name": "UNDO ALL",
+          "lines": [
+            "NEWEST FIRST: A3, A2, A1"
+          ]
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after blueprint_present with operation_ids a1, a2, a3 on the state of today-before",
+        "captured": "2026-11-29T03:15:24Z",
+        "sha256": "bfbdf98c095125f86841e2b151ab86e5de044d1c2e00d7f955bcfd1b4676a4b0"
+      }
+    },
+    {
+      "name": "today-kept",
+      "kind": "still",
+      "source": "sources/still-turn-kept.png",
+      "crop": [
+        44,
+        124,
+        1040,
+        620
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            56,
+            345,
+            472,
+            365
+          ],
+          "name": "WHAT CMD+Z TAKES NEXT",
+          "lines": [
+            "THE TURN, AS ONE ENTRY"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            68,
+            447,
+            486,
+            473
+          ],
+          "name": "YOUR H1",
+          "lines": [
+            "MADE BETWEEN A1 AND A2"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            68,
+            477,
+            486,
+            503
+          ],
+          "name": "A1, A2, A3 AS ONE ROW",
+          "lines": [
+            "NOW ABOVE YOUR H1"
+          ],
+          "badge": "right"
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after Keep on the hand-back card of today-card",
+        "captured": "2026-11-29T03:15:38Z",
+        "sha256": "9c5d5a9367059e7da0e48f09b672af7523530fbe77a1d0c49afec72a3ad70a73"
+      }
+    },
+    {
+      "name": "today-refused",
+      "kind": "still",
+      "source": "sources/still-cmdz-refused.png",
+      "crop": [
+        44,
+        124,
+        1040,
+        620
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            632,
+            177,
+            951,
+            373
+          ],
+          "name": "THE REFUSAL",
+          "lines": [
+            "A1 IS BLOCKED BY YOUR H1"
+          ]
+        },
+        {
+          "rect": [
+            68,
+            447,
+            486,
+            473
+          ],
+          "name": "NOW: YOUR H1",
+          "lines": [
+            "THE TOP OF THE STACK"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            68,
+            477,
+            486,
+            502
+          ],
+          "name": "2 CHANGES AGAIN",
+          "lines": [
+            "REDO HOLDS A2, A3 ONLY"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            784,
+            479,
+            822,
+            523
+          ],
+          "name": "A1 STAYS",
+          "lines": [
+            "THE POUFFE STAYS TURNED",
+            "NO ROW CAN UNDO IT"
+          ]
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after Ctrl+Z (person, via bevy_fairy/input) on the state of today-kept",
+        "captured": "2026-11-29T03:15:58Z",
+        "sha256": "75cce588d15a148b9e2cff8677870b8fcf48dd42a410e454528e2e61a0ab5d64"
+      }
+    },
+    {
+      "name": "concept-undo-plan",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": [
+        "sources/still-handback-card.png"
+      ],
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "2K"
+      },
+      "prompt": "Redraw this screenshot of a 3D level editor as a design concept for undoing an agent's whole turn when part of it is blocked. Keep the room, every piece of furniture, the camera angle and the inspector panel on the left exactly as they are: do not add, remove or move any object. Keep the dark hand-back card in the middle with its title 'Sitting area turned to face the room', its summary and its three step lines; make the card taller if it needs room. Directly above the red button, add a small table with two columns headed 'step' and 'undo', three rows: 'turned desk_chair to 135 deg' / 'will undo'; 'turned sofa to 150 deg' / 'will undo'; 'turned pouffe to 45 deg' / 'stays: your armchair turn came after it'. Change the red button's text to 'Undo 2 of 3; 1 stays because you turned the armchair after it'. Keep the 'Keep' button and the line 'Y proceeds \u00b7 N stops'. Match the editor's flat look: dark panels, light monospace text, thin outlines. Do not add any other text, icon, logo or object."
+    },
+    {
+      "name": "concept-turn-opened",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": [
+        "sources/still-turn-kept.png"
+      ],
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "2K"
+      },
+      "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a history panel that opens an agent's turn. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Change the text after 'UNDO' to 'turned desk_chair to 135 deg, +1 more'. Replace the rows under the 'history' heading with this indented list, light monospace text on the dark panel, one item per line: 'the original map'; then, highlighted with the same orange-yellow bar as the current row, 'Sitting area turned to face the room \u00b7 the Night Shift' with a small open-triangle marker; indented under it 'step 1 of 1'; indented further, four rows: 'turned pouffe to 45 deg', 'turned armchair to 185 deg \u00b7 mine, during turn' drawn with a thin cyan outline, 'turned sofa to 150 deg', 'turned desk_chair to 135 deg'. Match the editor's flat look. Do not add any other text, icon, logo or object."
+    }
+  ]
+}

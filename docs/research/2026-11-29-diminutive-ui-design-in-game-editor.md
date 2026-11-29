@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `78c936f2-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `cf769641-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
+home-still synthesis: store `syntheses`, `c43b0380-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `cf769641-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `78c936f2-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -214,7 +214,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Overlapping chrome is a shipped option in the two largest editors read (reported, vendor docs).
   "This makes regions overlap the viewport." (Blender Foundation 2026, `95b10d309ba391978ff2895bb5069c6d`)
   Unity's Scene view overlays float or dock over the view (`231434f711dd8581d20a06451e81eefd`, `bf8246f355a0b213c99de5f6be3dc166`).
-- Godot's distraction-free mode hides the docks only, remembers their split, and is shared across tabs by default (reasoned, code and docs read).
+- Godot's distraction-free mode hides the docks only, remembers their split, and is shared across tabs by default (reported, docs; code read).
   "the distraction-free mode toggle is shared between all tabs." (Godot Engine contributors 2026, `088f29091b41d45c26648955f4e335bf`)
 - Users object when chrome is moved or hidden without a choice (reported, forum threads).
   "I’d much prefer to just hide the toolbar and leave the rest of the UI intact." (Figma Forum 2025, `f98a6703ba777232fac96be2fe2f207b`)
@@ -240,7 +240,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - These tricks weaken where targets crowd (reasoned: a review, and one lab paper's future work).
   "In particular, those techniques that attempt to facilitate pointing by increasing W do not scale well to selection from multiple targets." (Balakrishnan 2004, `10.1016_j.ijhcs.2004.09.002`)
   "The presence of a potential target on the path of a pointing movement increases the distance to the real target, thus reducing the benefit of semantic pointing." (Blanch et al. 2004, `10.1145_985692.985758`)
-- Labels set a floor that icons do not (reasoned, lab system and guideline).
+- Labels set a floor that icons do not (reasoned, lab system paper; reported, Blender guideline).
   "The main real-estate constraint for menus is that labels must be readable, so the visual size of menu items cannot be reduced significantly (Figure 13a)." (Blanch et al. 2004, `10.1145_985692.985758`)
   "Labels avoid such issues and should generally be the first choice." (Blender Foundation 2026, `f404f071eadfa9b91247b576a39b336d`)
   "Icons without label may be used if space is clearly limited." (Blender Foundation 2026, `f404f071eadfa9b91247b576a39b336d`)
@@ -251,7 +251,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Platform guides agree that density is a choice for mouse users, not an automatic change (reported, vendor guides).
   "Density shouldn’t automatically change across breakpoints or orientation unless a person changes it." (Google 2026, `6fe0864d402708b154a2c9657c788b29`)
   "For desktop applications where users primarily use a mouse or keyboard, you can apply a compact density style to reduce the height and padding of controls." (Microsoft 2026, `fd36fc562ed13b090dfbed934efa4287`)
-- Small text needs contrast and weight (reasoned, guideline and review).
+- Small text needs contrast and weight (reasoned, review; reported, Apple guideline).
   "If you use a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility." (Apple 2026, `fd378311ca9d79236d2ddad30a8d72ad`)
   "The lower the contrast, the larger the font-size needs to be." (Cauz et al. 2024, `10.1007_s10055-024-00949-6`)
 - Shipped editors sit between 18 and 26 px per control (measured from code): egui's interact height is 20 px (`style.rs:1710` at `de7af55b`), Blender's widget unit is 20 px at scale 1 (`source/blender/windowmanager/intern/wm_window.cc:778-780` at `218c84a8`), the Bevy prototypes draw 18 px buttons (`bevy_toolbar/src/lib.rs:138` at `55723a3e`) and Fyrox 26 px wide icon buttons (`editor/src/scene_viewer/mod.rs:390` at `9ac26089`).
@@ -309,7 +309,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 
 ### RQ4 The Night Shift at a glance
 
-- A cue inside the field of view is seen while working; a cue on a separate surface is missed (measured, lab study).
+- A cue inside the field of view is seen while working; a cue on a separate screen is missed more often (measured, lab study, n=8).
   "The two-monitor setup provided much less support for peripheral vision and which led to a 254% higher collision rate." (Baudisch et al. 2002, `10.1145_503376.503423`)
 - Motion is the expensive part of a peripheral display (measured, three experiments).
   "Taken together, these results demonstrate that motion of a scrolling display dominates performance on concurrent tasks." (Maglio and Campbell 2000, `10.1145_332040.332438`)
@@ -336,7 +336,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Awareness belongs at the object, where the work is (reasoned, framework).
   "Of these divisions, the approach that holds perhaps the most promise for natural and effective awareness support is the situated-literal approach." (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`)
   "Without workspace awareness information, people will miss opportunities to collaborate, and will often interrupt the other person inappropriately." (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`)
-- People must never feel out of control of an agent (reasoned, debate).
+- People must never feel out of control of an agent (reported, debate transcript).
   "users must be able to turn over control of tasks to agents but users must never feel out of control" (Shneiderman and Maes 1997, `10.1145_267505.267514`)
 - Screen room is the limit for background awareness, and salient cues are spent sparingly (reasoned, system paper).
   "Limited screen real estate makes it impossible to maintain an awareness of background activities." (MacIntyre et al. 2001, `10.1145_502348.502355`)

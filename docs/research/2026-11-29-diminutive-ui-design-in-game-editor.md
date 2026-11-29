@@ -378,27 +378,400 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 Read at bevy_dark_factory origin/main `2ae918ea` through `git show`, and seen running at the same commit on big (Xvfb, 1280 × 720, map `bedroom`).
 
 - Navigation has two axes: ten fixed workspaces, and a dock tree per workspace (`docs/ui/vision.md:56-62`).
-- Docks hold panels; there are no floating windows; Reset layout restores one workspace's default (`docs/ui/vision.md:130-138`).
+- Docks hold panels; there are no floating windows; Reset layout restores one workspace's default (`docs/ui/vision.md:140-146`).
+- Layouts resolve user layer, then project layer, and a project's `DockLayout` for a workspace replaces the person's whole (`crates/bevy_dark_factory/src/settings.rs:878-921`).
 - The toolbar stands only on Map, World and Kit (`docs/ui/vision.md:92-96`); the workspace strip folds into the chrome bar when a workspace has one panel (`docs/ui/vision.md:98-100`).
-- The status bar carries project, map, workspace and selection on the left, and live link, reload, jobs and problems on the right (`docs/ui/vision.md:139-140`).
-- The activity bar has one icon per workspace, with badges for problems and waiting wishes (`docs/ui/vision.md:141-156`).
+- The status bar carries project, map, workspace and selection on the left, and live link, reload, jobs and problems on the right (`docs/ui/vision.md:147-148`).
+- The activity bar has one icon per workspace, with badges for problems and waiting wishes (`docs/ui/vision.md:149-156`).
 - Zen (`Shift+Cmd+M`) hides the menu bar, chrome bar, toolbar, strip, both docks, terminal, status band and empty-map prompt, with a toast on entry (`crates/bevy_dark_factory/src/shell_view.rs:1-11`).
 - Zen is session state, so the editor never opens bare (`crates/bevy_dark_factory/src/shell_view.rs:40`).
 - The `Art NN%` control shows the art's share of the window; a click toggles Work and Look, and in Look it floats over the art as the only chrome left (`crates/bevy_dark_factory/src/shell_view.rs:552-590`).
   The owner chose two states, Work and Look, on 2026-11-27 (`crates/bevy_dark_factory/src/shell_view.rs:558-561`).
 - Measured in the running editor: **Art 41%** on Map with default docks, **Art 29%** with the terminal open, **Art 100%** in Zen.
-- The rules: P2 says regions do not overlap (`docs/ui/vision.md:22`); P4 shows hotkey badges while a key is held (`docs/ui/vision.md:24`); P5 never reorders menus (`docs/ui/vision.md:25`); P8 sends low-priority progress to the status bar (`docs/ui/vision.md:28`); P9 keeps agent work visible (`docs/ui/vision.md:29`); P11 sets a 24 px target floor in compact density (`docs/ui/vision.md:31`).
-- Badges are shown while **K** is held, not a modifier as P4 states (status band hint, running editor).
+- A floor on the viewport already exists as layout data: `viewport_min_w` 420 and `workbench_floor_h` 420, beside the owner's 12 px divider (`crates/bevy_dark_factory/src/style/editor.yaml:97-108`).
+- The rules: P2 says regions do not overlap, work goes on while something loads, and a dialog is for a question only the user can answer (`docs/ui/vision.md:22`); P4 shows hotkey badges while a modifier is held (`docs/ui/vision.md:24`); P5 never reorders menus (`docs/ui/vision.md:25`); P8 sends low-priority progress to the status bar (`docs/ui/vision.md:28`); P9 keeps agent work visible (`docs/ui/vision.md:29`); P11 sets a 24 px target floor in compact density (`docs/ui/vision.md:31`).
+- Badges are shown while the letter **K** is held, not a modifier as P4 states (`crates/bevy_dark_factory/src/keys.rs:1697-1698`).
 - Compact density is the default skin for tools (`docs/ui/vision.md:184`); settings layer defaults, user and project files with live reload (`docs/ui/vision.md:167-175`).
 - Marks in fixed squares are 16 px atlas cells, and the atlas is full at 24 cells (`docs/ui/vision.md:261-272`).
 - The editor's own research gap names docking, inspectors and settings UIs as resting on industry guidance only (`docs/ui/vision.md:282`).
-- Point-and-note's I1 keeps note pills in Zen, but Zen folds the notes dock, so a note waiting on the person is unseen there ([point-and-note](2026-11-28-point-and-note-agentic-editor-ui.md)).
+- The editor follows the Night Shift: after an agent's change the camera eases to it, unless the person used the view in the last 2 s (`crates/bevy_dark_factory/src/follow.rs:57-63`).
+  A look chip over the viewport names the change not yet shown, and `L` looks at it (`crates/bevy_dark_factory/src/follow.rs:555-627`, `crates/bevy_dark_factory/src/keys.rs:2055-2059`).
+  The chip is not one of the parts Zen folds, so it should survive Look (read, not run).
+  The person's first gesture clears the queue of unshown changes (`crates/bevy_dark_factory/src/follow.rs:487-499`).
+- A hand-back is a modal by default: answering in the AGENT block is off unless the person turns it on for the sitting (`crates/bevy_dark_factory/src/night_shift.rs:62-66`, `crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`).
+  The modal's Yes is Undo, and `Y` is also Tip about x on the Map (`docs/guide/keys.md:98`).
+- The status band's agent light shows the self-test connection, not what the Night Shift is doing (`crates/bevy_dark_factory/src/terminal_agent.rs:576-584`).
+- The agent can run any registered command, `shell.zen` included; the status note it writes is folded by the Zen it reports (`crates/bevy_dark_factory/src/ops_brp.rs:3562-3650`).
+- Open notes are drawn as rectangles on the ground in every Map state, Look included; the notes list and its asks sit in the left Inspector, which Look folds (`crates/bevy_dark_factory/src/editor.rs:2321-2346`, `crates/bevy_dark_factory/src/shell_view.rs:479-486`).
+  There is no note pill yet: point-and-note's I1 is adopted but unbuilt ([point-and-note](2026-11-28-point-and-note-agentic-editor-ui.md)).
+
+## Ideas
+
+Twenty-three raw ideas from six lenses (the Night Shift's interface; human authoring; procedural generation; provenance and the operation log; verification and seeing; performance) were merged into fourteen, M1 to M14.
+A critic checked each against bevy_dark_factory origin/main `2ae918ea`, and two prior-art searchers checked each against engines and editors and against agentic tools and MCP servers, capturing every page they cite.
+Four were dropped (below), ten survive, ranked by the sum of five scores from 1 to 5: Evidence, Novelty (the lower of the two searchers' scores), Vision fit, Leverage, Cost (5 is cheapest).
+Evidence breaks a tie; where both tie, the idea the critic would build first ranks first.
+
+| Rank | Idea | Evidence | Novelty | Vision fit | Leverage | Cost | Sum |
+|---|---|---|---|---|---|---|---|
+| I1 | Asks wait for a break | 5 | 4 | 4 | 4 | 4 | 21 |
+| I2 | A target audit of the rendered layout | 5 | 3 | 5 | 3 | 4 | 20 |
+| I3 | One Night Shift cue in Look | 4 | 3 | 4 | 4 | 4 | 19 |
+| I4 | Art share net of overlays, and one sweep | 4 | 3 | 5 | 3 | 3 | 18 |
+| I5 | Arrangements with a swap-back slot | 4 | 3 | 4 | 3 | 4 | 18 |
+| I6 | Legibility over the art for floating chips | 4 | 3 | 5 | 2 | 4 | 18 |
+| I7 | Since you looked | 3 | 3 | 5 | 4 | 3 | 18 |
+| I8 | A dwell card at the piece | 4 | 3 | 4 | 3 | 3 | 17 |
+| I9 | Reveal latency in milliseconds | 4 | 3 | 4 | 2 | 4 | 17 |
+| I10 | A view the Night Shift changed is a lease | 3 | 4 | 4 | 3 | 3 | 17 |
+
+The critic's cross-cutting finding shapes four of them.
+Look is everything hidden except the Art control (`shell_view.rs:558-561`), and the look chip already survives it (`follow.rs:555-627`).
+I3 makes that chip the one Night Shift cue, with a fixed place and a budget, and I7 and I10 are states of it rather than new survivors.
+None of the ten extends `press_waiting`, which already synthesises key events for agent-run chords (`command_run.rs:131-150`) against goal 2.
+
+### I1. Asks wait for a break: the hand-back is held until the person's gesture ends
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** A hand-back opens as a modal the moment the Night Shift calls `blueprint_present`, because answering in the AGENT block is off by default (`night_shift.rs:62-66`, `ops_brp.rs:4305-4311`).
+The modal's Yes is Undo (`present.rs:6-12`), and `Y` on the Map is Tip about x (`docs/guide/keys.md:98`).
+A modal that opens mid-stroke can turn the person's next `Y` into an undo of the Night Shift's whole task.
+With the block answer on, the inline test checks that the block exists, not that it is visible (`ops_brp.rs:4309`), so in Look a hand-back waits in a folded block nobody sees.
+
+**Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
+A message relevant to the current activity should wait only for a fine breakpoint, the end of the current subtask (Iqbal and Bailey 2008).
+An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help divides people by its timing (Chen et al. 2025, `10.1145_3706598.3714002`).
+
+**Sketch.**
+
+- The editor already knows when a person is mid-gesture: `Following.working` and `busy` hold the camera follow back (`follow.rs:188-195`, `FOLLOW_IDLE_S` at `follow.rs:57-63`).
+- `editor_present` reads the same signal: while the person is busy, the hand-back is stored, and the modal opens on the first frame the person is idle.
+- The hold applies to the modal, the default path, as well as to the block.
+- The inline path asks whether the AGENT block is visible; a folded block hands the question to the modal.
+- No new queue: `editor_present` already refuses a second hand-back while one waits (`ops_brp.rs:4254-4258`).
+- Nothing about the person's gestures is exposed over MCP.
+
+**Why new.** Do Not Disturb and Zen modes defer by app, clock or chosen mode, and agent tools fire their notification when the agent needs input; no editor or agent found holds an agent's question until the person's own gesture ends.
+
+**Prior art.** [Windows Do not disturb](https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466) (capture `7d84ac7b62989746eebe63a4696a28a3`); [VS Code agent settings, `chat.notifyWindowOnConfirmation`](https://code.visualstudio.com/docs/agents/reference/ai-settings) (`4e8922d918b8ec871be0ae4a096c3783`); [a closed request to delay Claude Code alerts until the keyboard is idle](https://github.com/anthropics/claude-code/issues/7460) (`b962d888914f348e00da00a4dcd711d8`).
+
+**Test.** Headless: with a drag in progress, `blueprint_present` opens no confirm, and a `Y` pressed during the drag tips the piece and undoes nothing.
+Once the drag ends and the idle time passes, the confirm is open with the hand-back's question.
+With the block answer on and Look active, the hand-back asks in the modal, not in the folded block.
+
+**Critic.** Keep with changes: reuse the follow's busy signal, apply it to the modal, gate inline on visibility, and drop the ask queue and stakes field.
+
+**Scores.** Evidence 5, Novelty 4, Vision fit 4, Leverage 4, Cost 4.
+
+### I2. A target audit of the rendered layout, with an allow-list the owner writes
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** P11 sets a 24 px floor (`docs/ui/vision.md:31`), but nothing measures the layout the editor actually draws.
+bevy_gooey checks the skin's own minimum, not the rendered rectangles, and the owner's divider is already 12 px (`style/editor.yaml:105`).
+A floor that is not measured drifts, and a floor measured without its exceptions fails on day one.
+
+**Mechanism and source.** For a wide, short target the smaller side sets the difficulty (MacKenzie and Buxton 1992, `10.1145_142750.142794`).
+The cost of shrinking is set by the angle at the eye, not the pixel count (Song et al. 2012, `10.1080_10447318.2011.618096`).
+WCAG 2.5.8 passes a target under 24 px when a 24 px circle on it touches no other target (`0bc2230aa56987d4f2ad05e2786068a2`).
+Bigger toolbar buttons were faster in a lab study of 22, 30 and 38 px buttons (Michalski 2012, `10.1016_j.chb.2011.07.010`).
+
+**Sketch.**
+
+- A headless sweep lays the editor out at the reference window and at the interface sizes the settings allow (`settings.rs:57`).
+- For every interactive node it records the smaller side in logical pixels and whether the WCAG spacing circle is clear.
+- A target fails when its smaller side is under 24 px and its spacing circle touches another target.
+- An allow-list in the repository names each exception with the owner's reason, the 12 px divider (#476) first.
+- The millimetre floor and a screen-density setting are out; the interface-size setting already answers a dense screen.
+
+**Why new.** Android's and Apple's audits check apps against fixed sizes, and one splat editor tests that panels do not overlap its toolbars; none audits an editor's own chrome against the WCAG spacing rule with an owner's allow-list.
+
+**Prior art.** [Android Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376559) (`0c9ee0832bcd6ebed34b762516723194`); [Apple accessibility audits](https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app) (`143b84a6bdc643e8f0bb73eecb6d3cf1`); [LichtFeld Studio's layout test](https://github.com/MrNeRF/LichtFeld-Studio/pull/3387) (`163e60bcc421e14c76cee87180705230`).
+
+**Test.** The audit is itself the test; it is checked by planting a 16 px button beside another target in a test layout and seeing it fail, then moving it 24 px away and seeing it pass.
+
+**Critic.** Keep with changes: keep the rendered-rect audit with an explicit allow-list, and drop the millimetre marks and the density setting.
+
+**Scores.** Evidence 5, Novelty 3, Vision fit 5, Leverage 3, Cost 4.
+
+### I3. One Night Shift cue in Look: the look chip, blank at rest, with asking and refused
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** In Look a note's ask sits in the folded Inspector (`ops_notes.rs:695-738`, `shell_view.rs:479-486`), and a write refused while agent writes are paused shows nowhere.
+The band's agent light is the self-test (`terminal_agent.rs:576-584`), and the band is folded anyway.
+Each idea that wants a Look-time mark (a glyph, a card, a lease chip, a job chip) adds its own survivor, and together they rebuild the chrome the owner removed.
+
+**Mechanism and source.** A cue inside the field of view is seen while working; a second surface led to a 254% higher collision rate (Baudisch et al. 2002, `10.1145_503376.503423`).
+Motion is the expensive part of a peripheral display, so the cue appears and stays still (Maglio and Campbell 2000, `10.1145_332040.332438`), and an abrupt onset draws the eye without a banner (Findlater et al. 2009, `10.1145_1518701.1518956`).
+The salience of the AI's presence should match the significance of the action (Pu et al. 2025, `10.1145_3706598.3713357`), and salient cues are spent sparingly (MacIntyre et al. 2001, `10.1145_502348.502355`).
+
+**Sketch.**
+
+- The look chip (`follow.rs:555-627`, top left, `follow.rs:1256`) is the one cue, with three states: changed (today's words), asking, refused.
+- Asking covers a waiting note ask and a hand-back I1 is holding; refused covers a write refused under Pause agent writes.
+- At rest it is not spawned, following the spawn-on-demand convention (`follow.rs:1196-1201`).
+- Each state has its own word and shape, never colour alone, and it never pulses.
+- The Art control gains nothing unless the owner asks for it.
+- The band's agent light keeps meaning the self-test.
+
+**Why new.** A single agent-status mark is common in code editors, and hide-all modes leave none; a cue that is the one survivor of a hide-all mode, blank at rest, was not found.
+
+**Prior art.** [VS Code agent session status](https://code.visualstudio.com/docs/agents/run/chat-view) (`8b0e31562ea021ecc28dc243fd52c0a4`); [a Cursor request for a waiting mark](https://forum.cursor.com/t/display-question-mark-when-agent-is-wating-for-my-response/159172) (`0a609ae4dc6043db31caec3549f756be`); [JetBrains distraction-free mode](https://www.jetbrains.com/help/idea/ide-viewing-modes.html) (`640941b4bfda59b702cc3768d7e4f569`).
+
+**Test.** Headless in Look: with no agent activity no chip entity exists; after a `note_ask` exactly one chip exists and its words name the ask; after the answer it is gone.
+With agent writes paused, a refused write puts the refused state on the same chip, and the window never holds two Night Shift chips.
+
+**Critic.** Keep with changes: only asking and refused are new, working is the look chip's, nothing goes on the Art control without the owner, and the band's light is not reused.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 4, Leverage 4, Cost 4.
+
+### I4. Art share net of overlays, and one sweep over window sizes
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** The Art share is the viewport region's area over the window's (`ops_brp.rs:783-796`), so chips floating over the art do not count against it.
+Four separate rules decide what folds as the window shrinks (`workspace.rs:317`, `workspace.rs:333`, `shell_view.rs:292-365`, `surface.rs:467-479`), and floors already exist as data (`style/editor.yaml:97-108`), but no test walks window sizes against all of them at once.
+
+**Mechanism and source.** ORC layouts give each widget a weight so the lower ones go first as the window shrinks (Jiang et al. 2019, `10.1145_3290605.3300643`); the Ribbon's sizes were designed by hand (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`).
+How big a game's overlay is barely mattered, and what it carried did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so a share that ignores overlays measures the wrong thing.
+
+**Sketch.**
+
+- `blueprint_state` gains a second number beside `rects.art_share`: the viewport's area less the union of floating chips over it.
+- The `Art NN%` label stays the region share, as its test pins (`tests/the_art_share_control_gives_the_art_the_window.rs:121-144`).
+- A headless sweep over window sizes and interface sizes asserts the existing floors (`viewport_min_w`, `workbench_floor_h`) and that a pinned set (the Art control, the menu door, the Night Shift cue's place) stays on screen.
+- The four fold rules stay as they are; a drop order held as data waits until a fifth rule is added.
+
+**Why new.** Ordered collapse as data ships in the Ribbon and WinUI, and Unreal collapses its viewport toolbar into an overflow; no editor reports the art left net of its overlays.
+
+**Prior art.** [Windows Ribbon ScalingPolicy](https://learn.microsoft.com/en-us/windows/win32/windowsribbon/windowsribbon-element-scalingpolicy) (`2b490cd17d8b56d7bbcb6cc9ed501510`); [Unreal viewport toolbar](https://dev.epicgames.com/documentation/unreal-engine/viewport-toolbar) (`58f5eda8f317c0c7b25455c332bb6ae7`); [Unity overlays](https://docs.unity3d.com/Manual/display-and-hide-overlay.html) (`4e5ea3a1858de0e5916d9103994357e1`).
+
+**Test.** In Look, the net share is below the region share by the floating chips' area, within a pixel; in Work with nothing floating over the viewport the two are equal.
+The sweep fails when `viewport_min_w` is raised past what the reference window holds.
+
+**Critic.** Keep with changes: reconcile with the existing floors, report the net share as a second reading, leave the label alone and defer the dock arithmetic rewrite.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 5, Leverage 3, Cost 3.
+
+### I5. Arrangements: named layouts with one swap-back slot, and the person's layout first
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** Each workspace holds one saved layout (`settings.rs:483`, `ui.rs:372-400`), and Reset layout is the only way back.
+A person who opens the terminal for a task drops the Art share from 41% to 29% and must rebuild the docks afterwards.
+The project's layout replaces the person's whole when both state one (`settings.rs:914-919`), which no recorded decision chose.
+
+**Mechanism and source.** Most people lived in a small personal interface one click from the full one, and the toggle rated 4.5 out of 5 (McGrenere et al. 2002, `10.1145_503376.503406`).
+The adaptable menu beat both adaptive ones on time and satisfaction (Park et al. 2007, `10.1016_j.ergon.2007.04.006`), and machine-initiated changes trouble users (Shneiderman 2003, `10.1145_957205.957206`).
+People rarely customise, so saving must be cheap (Bunt et al. 2004, `10.1145_964442.964465`).
+
+**Sketch.**
+
+- Save arrangement stores the current dock tree under a name, as a full copy in the person's settings.
+- Switching to an arrangement keeps the one it replaced in a swap-back slot, and one command swaps them.
+- Every action is a registered command, so keys, the palette and MCP reach it alike, with no refusal by source.
+- The owner decides whether a project's layout sits under the person's or over it; this research favours under.
+- The Night Shift does not propose arrangements.
+
+**Why new.** Named layouts are standard (Unreal, Godot, JetBrains, Cursor); the swap-back slot and a recorded decision on the project's precedence are the only parts not found, and the novelty score is generous.
+
+**Prior art.** [Unreal layout customisation](https://dev.epicgames.com/documentation/en-us/unreal-engine/layout-customization?application_version=4.27) (`329fece4cc6d72c99b4a07a5066144a1`); [Godot editor layouts](https://docs.godotengine.org/en/latest/tutorials/editor/customizing_editor.html) (`d1279a48175fee6c23647f10760a2c80`); [JetBrains layouts](https://www.jetbrains.com/help/idea/tool-window-layouts.html) (`4ebd0de58dc40937d0d0599a2909731d`); [Cursor layouts](https://cursor.com/changelog/2-3) (`160f8c26d1741aa47e2adb0ca9c4364e`).
+
+**Test.** Save two arrangements, switch from one to the other, swap back: the dock tree equals the first byte for byte.
+If the owner picks the person first, a project layer that states a layout for the workspace leaves the person's arrangement in force.
+
+**Critic.** Keep with changes: one storage form, a full copy; no Night Shift proposal; no per-source refusal; decide the project-layer override explicitly.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 4, Leverage 3, Cost 4.
+
+### I6. Legibility over the art for every floating chip
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** The Art control and the look chip float over whatever the map draws (`shell_view.rs:565-568`, `follow.rs:1256`), and I3, I8 and point-and-note's card add more.
+Both chips carry a backing today (`shell_view.rs:586-590`, `follow.rs:1261`), but nothing checks that a chip stays readable over bright and dark art at every text size.
+
+**Mechanism and source.** Half-transparent chrome over content costs about as little as opaque chrome, and very transparent chrome fails (Harrison et al. 1995, `10.1145_215585.215669`).
+The lower the contrast, the larger text must be (Cauz et al. 2024, `10.1007_s10055-024-00949-6`), and thin type needs more size (Apple, `fd378311ca9d79236d2ddad30a8d72ad`).
+
+**Sketch.**
+
+- A capture test opens two reference maps, one bright and one dark, in Look and in Work, at the smallest, default and largest text sizes.
+- It takes `blueprint_capture_still`, reads each floating chip's rectangle from the state, and measures text against backing and backing edge against art.
+- It fails below the contrast ratios WCAG sets for text and for non-text marks.
+- No clutter number and no new capture mode.
+
+**Why new.** Contrast audits read app views and clutter scores read design stills; none measures an editor's floating chips over a changing 3D scene as a test.
+
+**Prior art.** [Apple accessibility audits](https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app) (`143b84a6bdc643e8f0bb73eecb6d3cf1`); [Android Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376559) (`0c9ee0832bcd6ebed34b762516723194`); [Attention Insight](https://attentioninsight.com/attention-insight-figma-plugin/) (`89861d936d2cbca1a4a20012b40ef8ab`).
+
+**Test.** The check passes on today's two chips, and fails when the look chip's backing alpha is set to a tenth in a test skin.
+
+**Critic.** Keep with changes: drop the clutter number and keep a legibility test on the floating chips and any new overlay, using the existing capture.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 5, Leverage 2, Cost 4.
+
+### I7. Since you looked: a watermark replaces the look chip's volatile queue
+
+**Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
+
+**Problem.** The look chip's queue of unshown Night Shift changes is cleared on the first frame of the person's gesture (`follow.rs:487-499`).
+The AGENT history lists three changes (`agent_view.rs:41-42`) in a dock that Look folds.
+A person who worked through a long Night Shift run, or came back from Look, cannot tell what changed since they last looked.
+
+**Mechanism and source.** Task-relevant information helps most, and change detection adds a little more (Matthews 2006, `10.1145_1142405.1142457`).
+Without workspace awareness people interrupt inappropriately and miss chances to work together (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`).
+Showing what automation did helps awareness without adding load, while more text adds reading (van de Merwe et al. 2024, `10.1177_00187208221077804`).
+
+**Sketch.**
+
+- The project's session file keeps the oplog `seq` the person last looked at (`ops.rs:126-128`, `session.rs:22-27`).
+- The I3 cue shows how many agent lines lie past it, from a full read, or as at least N when only the 64 KiB tail was read.
+- `L` walks them oldest first, framing placements; operations with nothing to frame (terrain, carve, style) are named in the cue.
+- Looking at the last one moves the watermark; a gesture no longer throws the list away.
+- Keep all and Undo all sit on the review, through the hand-back's own guard, never on the cue.
+
+**Why new.** Google Docs marks changes since you last viewed a document, and Figma compares a frame since you last viewed it; none returns an agent's hidden work in a 3D editor as one count and one walk.
+
+**Prior art.** [Google Docs, what changed](https://support.google.com/docs/answer/190843) (`54fb6673493ca320d3ebc03d8859f3ed`); [Figma compare changes](https://help.figma.com/hc/en-us/articles/15023193382935-Compare-changes-in-Dev-Mode) (`0109c0e70c96363cd966efc6fc828c96`); [VS Code review of agent edits](https://code.visualstudio.com/docs/agents/run/review-code-edits) (`66b63b61765b1692ff326f6a8c7ec892`).
+
+**Test.** Headless: the agent places three pieces while the person drags; after the drag the cue says three, and three presses of `L` frame them in order and leave the cue blank.
+Restarting the editor keeps the count.
+
+**Critic.** Keep with changes: it must replace the look chip's queue rather than add a card, name the placement-only framing and the capped tail, and keep Keep all and Undo all off the toast.
+
+**Scores.** Evidence 3, Novelty 3, Vision fit 5, Leverage 4, Cost 3.
+
+### I8. A dwell card at the piece: which one the verbs will move, and their keys
+
+Owner's annotation: none (not selected at Checkpoint D).
+
+**Problem.** Which piece `R`, `T`, `Y` and `U` act on is shown only in the Inspector's UNDER CURSOR row (`editor.rs:17103-17132`), folded in Look.
+The stack position from `H` goes to the status line, also folded, and the gold marker is drawn for a locked target only (`editor.rs:17525-17541`).
+
+**Mechanism and source.** ToolClips fade in after a 400 ms dwell, a low transaction cost (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`).
+Showing what a control will change, where it will change, cut clicks (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
+
+**Sketch.**
+
+- After 400 ms still over a piece, a card under the piece's box names it, its place in the stack, and the verb keys.
+- It is the same component as point-and-note's note card, anchored to the box, never to the pointer.
+- The Inspector row stays, and the target marker is drawn for the unlocked target too.
+
+**Why new.** Dwell tooltips on controls and fixed corner readouts are common; a card at the scene object on dwell was not found in an editor.
+
+**Prior art.** [Unity editor tooltip rule](https://unityeditordesignsystem.unity.com/components/tooltip) (`7eab54790bff1ecca15e6a44bde65f15`); [Maya Heads Up Display](https://help.autodesk.com/cloudhelp/ENU/MayaCRE-Basics/files/GUID-0E9D9594-6664-4B69-B944-8B69E9551415.htm) (`ac77e90babaefd2b16d2d7a8b92e32ed`); [Unreal editor settings](https://docs.unrealengine.com/en-US/Engine/UI/EditorSettings/index.html) (`aa7b88f76c65b1ff00fc3b367bce0b8e`).
+
+**Test.** Over a stack of three, the card names the piece that `R` then turns, in every case of the resolver's tests.
+
+**Critic.** Keep with changes: one card shared with the note pill, anchored to the box, the Inspector row kept.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 4, Leverage 3, Cost 3.
+
+### I9. Reveal latency in milliseconds for transient overlays
+
+Owner's annotation: none (not selected at Checkpoint D).
+
+**Problem.** A transient overlay that lands a frame late reads as lag; one system was already reordered so the jobs band would not (`chrome.rs:3964`), but no test bounds how soon any overlay appears after its cause.
+
+**Mechanism and source.** Local latency hurts pointing and game performance even at small values (Long and Gutwin 2019, `10.1145_3290605.3300438`).
+
+**Sketch.**
+
+- A test helper injects a cause and asserts that the overlay is in the first render after it, reporting the gap in milliseconds at the capture's frame rate.
+- Overlays are spawned on demand (`follow.rs:1196-1201`), not kept hidden.
+- No ledger and no BRP block.
+
+**Why new.** Millisecond budgets are standard on the web; none was found for an editor's overlays.
+
+**Prior art.** [web.dev RAIL](https://web.dev/articles/rail) (`e0dac1b87634b1886cb82267142573c5`); [Interaction to Next Paint](https://web.dev/articles/inp) (`594b275d01935111648acbe1bef6af57`).
+
+**Test.** The helper passes on the jobs band as ordered today, and fails when its refresh is moved after the style pass.
+
+**Critic.** Keep with changes: milliseconds, not frames, and the spawn-on-demand convention.
+
+**Scores.** Evidence 4, Novelty 3, Vision fit 4, Leverage 2, Cost 4.
+
+### I10. A view the Night Shift changed is a lease
+
+Owner's annotation: none (not selected at Checkpoint D).
+
+**Problem.** The Night Shift can hide surfaces and cut sections with no oplog line and no status note (`ops_brp.rs:3486-3488`), and it can run Zen, whose status note Zen then folds.
+A person finds terrain missing and nothing says why.
+
+**Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); hidden, non-default state costs hours (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).
+
+**Sketch.**
+
+- Each agent hide or cut is recorded with the value it replaced; the I3 cue shows a view-changed state while any differs.
+- One press puts back the values the person has not changed since; a later choice of the person's is never overwritten.
+- A hidden-surface lease ends on a workspace change, and a section-cut lease at the session's end, matching their owners.
+- The Zen toast says when the Night Shift turned Zen on.
+
+**Why new.** Following and presence ship between people, and Chrome marks automation; none gives an agent's view change an owner, a term and a way back.
+
+**Prior art.** [Figma spotlight](https://help.figma.com/hc/en-us/articles/360040322673-Follow-Along-with-Observation-Mode) (`91e1b19fc87607ae60b50f3321033351`); [Chrome's automation bar](https://help.applitools.com/hc/en-us/articles/360007189411--Chrome-is-being-controlled-by-automated-test-software-notification) (`ff129fbdae056a4563d9c5ce90929e2c`); [VS Code, agent stealing focus](https://github.com/microsoft/vscode/issues/249921) (`ef1361d193903cf89fca20a34feaf5f8`).
+
+**Test.** The agent hides terrain, the person hides a wall, and one press shows the terrain and leaves the wall hidden.
+
+**Critic.** Keep with changes: hidden surfaces and section cuts only, leases that end with their owners, no put-back over the person's later change, and the cheaper Zen toast first.
+
+**Scores.** Evidence 3, Novelty 4, Vision fit 4, Leverage 3, Cost 3.
+
+## Dropped ideas
+
+- **M4. Marking pies for the piece menu and the tools**: standard; Maya's marking menus open by object type on a right press and select on a flick without drawing, and Blender and Houdini ship pies (`4bc0ce3098b53bcbff925d02d35c694b`, `c2e68b764b9e12f334544e5c0c556c25`), so it is a practice to adopt, not a new idea; the tool pie also had no command for Place (`toolbar.rs:497-499`).
+- **M6. A speed-coupled pick spot**: no measured miss rate on small pieces, `H` cycling and rectangle select cover the awkward cases (`editor.rs:17513-17523`), and a pick that depends on hand speed is hidden state.
+- **M13. A constant mark count with zoom**: it presupposes note pills, which are unbuilt (notes are ground rectangles, `editor.rs:2321-2346`), and a cap could hide the note waiting on the person; clustering is standard in maps and Figma.
+- **M14. A generation run in the job band**: standard (Unity's Progress API, Houdini's work-item counts), and `layout_propose` finishes inside one dispatch (`editor.rs:17996-18002`), so a job would never be seen; the job line's key-order naming (`jobs.rs:161-172`) is a bug to file, not an idea.
+- **Parts cut from survivors**: the ask queue, stakes field and person block (I1); a four-state glyph on the Art control (I3); the agent-proposed arrangement, the edits-over-default form and a second layout ledger (I5); the millimetre floor and density setting (I2); the clutter number (I6); the reveal ledger and hidden-overlay convention (I9).
+
+## Guidance this contradicts
+
+Searched with `rg` in bevy_dark_factory, bevy_gooey and this repository's docs for overlap, floating, Zen, status bar, badge, modifier, target size, density and layout.
+Lines are at bevy_dark_factory origin/main `2ae918ea`, bevy_gooey origin/main `11e7339` and .github `c36ec39`.
+Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas are adopted.
+
+- `bevy_dark_factory/docs/ui/vision.md:22` — P2: regions do not overlap. — Chrome over the work costs little when it is half transparent or opaque and appears on demand (Harrison et al. 1995, `10.1145_215585.215669`; Bier et al. 1993, `10.1145_166117.166126`; Grossman et al. 2006, `10.1145_1124772.1124898`), and Blender's Region Overlap and Unity's overlays ship it (`95b10d309ba391978ff2895bb5069c6d`, `231434f711dd8581d20a06451e81eefd`).
+  The editor already floats the Art control and the look chip over the art (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:565-568`, `bevy_dark_factory/crates/bevy_dark_factory/src/follow.rs:555-627`), and the adopted note card is an overlay too.
+  P2 could say that regions do not overlap and that a transient mark at an object may.
+- `bevy_dark_factory/docs/ui/vision.md:142` and `bevy_gooey/docs/guide/docks.md:62` — there are no floating windows. — This research agrees for windows; it argues for cards pinned at an object, which these lines do not forbid but a reader may take them to.
+- `bevy_dark_factory/docs/ui/vision.md:24` — P4: holding a modifier shows the badges, citing ExposeHK as Malacria, Bailly, Scarr, Cockburn et al. — The editor binds the badges to the letter K (`bevy_dark_factory/crates/bevy_dark_factory/src/keys.rs:1697-1698`), and ExposeHK's authors are Malacria, Bailly, Harrison, Cockburn and Gutwin (`10.1145_2470654.2470735`).
+  Either P4 says a held key, or the editor moves the badges to a modifier as the study tested.
+- `bevy_gooey/docs/guide/shortcuts.md:49` — `ShortcutBadges` show while a modifier is held. — Same as P4: the Dark Factory's host binding is a letter key, so the toolkit's description is narrower than its use.
+- `bevy_dark_factory/docs/ui/vision.md:28` — P8 says where low-priority news goes (the status bar), not when anything may interrupt. — The cost of an interruption depends on when it lands: at a task boundary resumption is faster and frustration lower (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
+  The default hand-back modal opens the moment the agent asks (`bevy_dark_factory/crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`), and Look hides the status bar P8 names.
+- `bevy_dark_factory/docs/ui/vision.md:29` — P9: the UI says whether an agent is connected and what it is doing. — In Look the status band is folded (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:8-10`), and its agent light shows the self-test, not the Night Shift's work (`bevy_dark_factory/crates/bevy_dark_factory/src/terminal_agent.rs:576-584`).
+  Peripheral cues in the field of view keep awareness where a separate panel loses it (Baudisch et al. 2002, `10.1145_503376.503423`; Pu et al. 2025, `10.1145_3706598.3713357`).
+- `bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:558-561` — the owner's Look: everything hidden except the Art control. — The look chip already survives Look (`bevy_dark_factory/crates/bevy_dark_factory/src/follow.rs:555-627`), and the evidence above says a person in Look still needs one cue for an ask or a refusal; I3 proposes the smallest such cue for the owner to decide.
+- `bevy_dark_factory/docs/ui/vision.md:31` — P11: a target is at least 24 px in compact density. — The cost of a small target is set by its smaller side (MacKenzie and Buxton 1992, `10.1145_142750.142794`) and by its angle at the eye, not its pixels (Song et al. 2012, `10.1080_10447318.2011.618096`); WCAG passes a smaller target with enough spacing (`0bc2230aa56987d4f2ad05e2786068a2`).
+  The owner's own divider is 12 px (`bevy_dark_factory/crates/bevy_dark_factory/src/style/editor.yaml:105`), so the rule already has an unstated exception.
+- `bevy_gooey/docs/guide/skins.md:50` — compact density caps the least target at 24 px, called WCAG 2.2 SC 2.5.8's own floor. — In WCAG, 24 px is the size that needs no spacing check, not a floor; smaller targets pass with spacing or when essential (`0bc2230aa56987d4f2ad05e2786068a2`).
+- `bevy_dark_factory/crates/bevy_dark_factory/src/settings.rs:914-919` — a project's layout replaces the person's whole. — The adaptable menu beat the adaptive ones, and machine-initiated changes trouble users (Park et al. 2007, `10.1016_j.ergon.2007.04.006`; Shneiderman 2003, `10.1145_957205.957206`); people want to reshape the chrome themselves (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`).
+- `bevy_dark_factory/docs/ui/vision.md:282` — docking, inspectors and settings rest on industry guidance only, with no indexed papers. — Partly out of date: this research reads ORC layout (`10.1145_3290605.3300643`), multi-layer and personal interfaces (`10.1145_957205.957206`, `10.1145_503376.503406`) and constant information density (`10.1145_948496.948505`).
+- `.github/docs/EDITOR-DESIGN.md:12` — the note card is non-modal and Zen keeps it. — Supported, not contradicted: it is the one adopted rule that already lets a transient card outlive Look.
+
+## Alternatives and what would decide them
+
+- **Hold the ask (I1) or move the modal's Yes off `Y`.** Moving the key removes the mis-press but not the interruption cost the breakpoint studies measured; counting how often a hand-back arrives mid-gesture in recorded sessions decides whether the hold earns its code.
+- **A spacing audit (I2) or a flat 24 px floor with named exceptions.** The first run's failure count decides: if only the divider fails, a flat floor with one exception is simpler.
+- **The look chip as the cue (I3) or a mark on the Art control.** The owner's call; the chip is already on screen in Look and the Art control is the owner's own, so the chip costs no new survivor.
+- **A second share (I4) or a redefined Art label.** The label is pinned by a test and by the owner's decision; a second number lets the sweep compare both before anyone changes the label.
+- **The person's layout over the project's (I5) or the reverse.** Whether any game repository commits a team layout decides it; if none does, the person's should win.
+- **A capture test (I6) or a skin rule that every floating chip draws an opaque backing.** If every overlay stays opaque, the skin rule is enough; the test earns its place the day a translucent overlay is proposed.
+- **A watermark per person (I7) or per repository.** Per person is right for two people on one repository; per repository would let the Night Shift read what the person has seen, which I1 keeps off MCP.
+- **A dwell card (I8) or only the target marker on the unlocked piece.** The marker is cheaper; a timed task of turning the second of three stacked pieces in Look decides whether the card's words add anything.
 
 ## Method and limits
 
 - Tier: --exhaustive (cap of 60 acquired DOIs, six lenses, five to ten recommended ideas).
 - Checkpoint A (lenses and questions) and Checkpoint B (sources) were answered by the owner: keep all paywalled papers for SciDB, cut nothing, web plan as drafted.
 - Deviation: the 60 `acquire` and SciDB fetches were made before Checkpoint B was asked, not after; the owner's answer kept every one.
+- Checkpoint C (synthesis) was answered by the owner: accept, no notes.
+- Checkpoint D (ideas), the owner's answer verbatim: selected I1, I2, I3, I4, I5, I6, I7; annotations: none.
+- Innovation: six lens agents wrote 23 raw ideas, merged into 14; one critic read every premise at origin/main; two prior-art searchers read 111 distinct vendor, forum and tool pages in the `web` store, most captured for this step, which are cited in Ideas and not counted in Sources.
 - Corpus: two rounds of `discover` queries to the paper providers (39 queries listing 447 candidates, then 23 queries listing 262 new ones), plus `recall` over the academic, web and syntheses stores.
 - Failures: CORE refused every request (API key required); Semantic Scholar was rate-limited and then its circuit breaker opened; the citation-graph walk failed for six seeds because the local OpenAlex corpus had no work for those DOIs; the batch screening helper failed with HTTP 401, so screening was done by reading titles and abstracts; six DOIs could not be obtained (listed in Sources); `cite` refused a few quotes, which were shortened or dropped.
 - Acquisitions: 60, all converted and read in close reading by eleven readers, each writing notes whose quotes passed `cite`.

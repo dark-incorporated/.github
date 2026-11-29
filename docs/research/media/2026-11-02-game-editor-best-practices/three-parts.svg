@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
-  <title>Ousterhout's three parts of undo, a general history, actions that each know one kind of change, and a grouping policy set by high-level code, beside where the 2026-11-02 research placed the Dark Factory: the first two match its one registry of operations with plan, commit and Undo, and the third was not checked then and has been answered since by the hand-back grouping.</title>
+  <title>Ousterhout's three parts of undo, a general history, actions that each know one kind of change, and a grouping policy set by high-level code, beside where the 2026-11-02 research placed the Dark Factory: the first two match its one registry of operations, each previewed, applied and undone, and the third was not checked then and has been answered since by the hand-back grouping.</title>
   <rect x="0" y="0" width="960" height="470" fill="#000000"/>
 
   <text x="16" y="32" fill="#FFFF55" font-size="18">Ousterhout, section 6.7</text>
@@ -19,21 +19,21 @@
 
   <!-- part 3 -->
   <rect x="16" y="276" width="420" height="92" fill="#000000" stroke="#FFFF55" stroke-width="2"/>
-  <text x="32" y="302" fill="#FFFFFF">3. The grouping policy ("fences")</text>
+  <text x="32" y="302" fill="#FFFFFF">3. The grouping policy</text>
   <text x="32" y="326" fill="#AAAAAA">which actions one undo takes back,</text>
   <text x="32" y="348" fill="#AAAAAA">set by high-level interface code</text>
 
   <!-- right: parts 1 and 2 -->
   <rect x="520" y="52" width="424" height="204" fill="#000000" stroke="#55FFFF" stroke-width="2"/>
-  <text x="536" y="84" fill="#FFFFFF">Every verb is an operation with</text>
-  <text x="536" y="106" fill="#FFFFFF">plan, commit and Undo, in one</text>
-  <text x="536" y="128" fill="#FFFFFF">registry</text>
+  <text x="536" y="84" fill="#FFFFFF">Every verb is one operation in one</text>
+  <text x="536" y="106" fill="#FFFFFF">registry; each can be previewed,</text>
+  <text x="536" y="128" fill="#FFFFFF">applied and undone</text>
   <text x="536" y="172" fill="#55FFFF">Reading: matches</text>
   <text x="536" y="210" fill="#AAAAAA">the pattern the source recommends</text>
 
   <!-- right: part 3 -->
   <rect x="520" y="276" width="424" height="92" fill="#000000" stroke="#555555" stroke-width="2" stroke-dasharray="8 5"/>
-  <text x="536" y="302" fill="#FFFFFF">Who sets the fences?</text>
+  <text x="536" y="302" fill="#FFFFFF">Who decides the grouping?</text>
   <text x="536" y="326" fill="#FF5555">Not checked by the research</text>
   <text x="536" y="348" fill="#AAAAAA">(its option 2)</text>
 
@@ -45,5 +45,5 @@
   <!-- since -->
   <rect x="520" y="388" width="424" height="66" fill="#000055" stroke="#55FFFF" stroke-width="2"/>
   <text x="536" y="414" fill="#FFFFFF">Since: the hand-back groups a turn</text>
-  <text x="536" y="438" fill="#AAAAAA">(E-071; undo-grouping research)</text>
+  <text x="536" y="438" fill="#AAAAAA">(undo-grouping research)</text>
 </svg>

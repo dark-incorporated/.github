@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `cf769641-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
+home-still synthesis: store `syntheses`, `78c936f2-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `cf769641-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -189,7 +189,8 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - An overlay's size made no measured difference to play; removing the readouts the main task needs impaired it (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
   "Performance and experience were impaired when these elements were removed." (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
-- Removing every overlay lowered experts' immersion and not novices' (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in player interviews, removal alone did not raise involvement (reasoned, qualitative study).
+- Removing the HUD from a shooter raised experts' immersion and left novices' about the same (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in interviews about another game, removal alone did not raise involvement (reasoned, qualitative study).
+  "However, with respect to higher levels of involvement, the removal of the HUD was seen to increase immersion for expert players." (Iacovides et al. 2015, `10.1145_2793107.2793120`)
   "The HUD may initially provide important information to players, but can later act as a barrier to deeper levels of involvement when the player has gained sufficient expertise to continue without it." (Iacovides et al. 2015, `10.1145_2793107.2793120`)
   "The data shows that removing the superimposed interface of Assassin’s Creed does not in and of itself positively affect the respondents’ sense of involvement." (Llanos and Jørgensen 2011, `10.26503_dl.v2011i1.514`)
 - Most people live in a small personal layer one click from the full one (measured, six-week field study, n=20).
@@ -226,8 +227,9 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "We find that quantization is not a problem, but both motor and visual sizes are limiting factors." (Chapuis and Dragicevic 2011, `10.1145_1993060.1993063`)
 - The limit is an angle at the eye, not a pixel count (measured, lab study).
   "Thus, our results show that Fitts' law begins to breakdown when the VAS of W is smaller than 17.1', which is close to the minimum recommended visual angle, 16'" (Song et al. 2012, `10.1080_10447318.2011.618096`)
-- For a wide, short control the smaller side sets the difficulty (measured, lab study).
+- For a wide, short control the smaller side sets the difficulty, and the width along the approach predicts it as well (measured, lab study).
   "This pragmatic approach has intuitive appeal in that the smaller of the two dimensions seems more indicative of the accuracy demands of the task." (MacKenzie and Buxton 1992, `10.1145_142750.142794`)
+  "The SMALLER-OF model had the highest correlation and the lowest standard error, while the STATUS QUO model (W) had the lowest r and the highest SE." (MacKenzie and Buxton 1992, `10.1145_142750.142794`)
 - Bigger toolbar buttons were faster, and compact grids beat spread-out ones (measured, 22, 30 and 38 px buttons).
   "They clearly show that the bigger the target stimuli are, the shorter acquisition times are obtained." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
   "As for the layout variable, the efficiency results showed the superiority of more compact arrangements (e.g., squares) over the more dispersed layouts." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
@@ -235,7 +237,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "The overall mean movement times were 1.250 seconds for the point cursor and 0.879 seconds for the bubble cursor." (Grossman and Balakrishnan 2005, `10.1145_1054972.1055012`)
   "DynaSpot provides an average speed-up of 18% over a conventional point cursor" (Chapuis et al. 2009, `10.1145_1518701.1518911`)
   "For example, an icon may appear to be 24 x 24dp, but the padding surrounding it comprises the full 48 x 48dp touch target." (Google 2026, `93068ee45e4d13413160ebe02efb18f9`)
-- These tricks weaken where targets crowd (reasoned, review).
+- These tricks weaken where targets crowd (reasoned: a review, and one lab paper's future work).
   "In particular, those techniques that attempt to facilitate pointing by increasing W do not scale well to selection from multiple targets." (Balakrishnan 2004, `10.1016_j.ijhcs.2004.09.002`)
   "The presence of a potential target on the path of a pointing movement increases the distance to the real target, thus reducing the benefit of semantic pointing." (Blanch et al. 2004, `10.1145_985692.985758`)
 - Labels set a floor that icons do not (reasoned, lab system and guideline).
@@ -782,7 +784,7 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - Deviation: the 60 `acquire` and SciDB fetches were made before Checkpoint B was asked, not after; the owner's answer kept every one.
 - Checkpoint C (synthesis) was answered by the owner: accept, no notes.
 - Checkpoint D (ideas), the owner's answer verbatim: selected I1, I2, I3, I4, I5, I6, I7; annotations: none.
-- Review after Checkpoint D: every claim, idea mechanism and guidance line was re-checked against the source's full text, not only the quoted line; claims that said more than the source were narrowed, one was reversed (compound against simple marks), and this file's git history lists each change; the owner's Checkpoint C and D answers predate these corrections.
+- Review after Checkpoint D: claims, idea mechanisms and guidance lines were re-checked in several passes against each source's full text, not only the quoted line; claims that said more than the source were narrowed, two were reversed (compound against simple marks; removing the HUD raised experts' immersion rather than lowering it), and this file's git history lists each change; the last pass still found a reversal, so errors may remain, and the owner's Checkpoint C and D answers predate these corrections.
 - Innovation: six lens agents wrote 23 raw ideas, merged into 14; one critic read every premise at origin/main; two prior-art searchers read 111 distinct vendor, forum and tool pages in the `web` store, most captured for this step, which are cited in Ideas and not counted in Sources.
 - Corpus: two rounds of `discover` queries to the paper providers (39 queries listing 447 candidates, then 23 queries listing 262 new ones), plus `recall` over the academic, web and syntheses stores.
 - Failures: CORE refused every request (API key required); Semantic Scholar was rate-limited and then its circuit breaker opened; the citation-graph walk failed for six seeds because the local OpenAlex corpus had no work for those DOIs; the batch screening helper failed with HTTP 401, so screening was done by reading titles and abstracts; six DOIs could not be obtained (listed in Sources); `cite` refused a few quotes, which were shortened or dropped.

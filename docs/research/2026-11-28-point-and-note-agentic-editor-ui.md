@@ -481,3 +481,18 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - Web: 13 products surveyed before the lenses, and 58 pages captured by the two prior-art searchers; a few first-survey pages were read but not captured (Cursor's blog, Replit's two design pages, Google's Generative UI post).
 - The critic read the code each idea cites; its corrections are in "The Dark Factory today".
 - Limits: no source measures an authoring tool with its chrome removed, an at-object agent card in a 3D editor, or note targets beyond meshes; Novelty is judged from searches on 2026-11-28 and can be wrong where a product's docs lag its build.
+
+## Decision (2026-11-28)
+
+- Checkpoint 1 of `/dark-inc-feature-backlog` (which ideas to adopt): checkpoint unanswered (owner away), draft stands.
+- Checkpoint 2 (the issue drafts): checkpoint unanswered (owner away), draft stands.
+- Adopted, all in `bevy_dark_factory`:
+  - I1, the note at the object: [#703](https://github.com/dark-incorporated/bevy_dark_factory/issues/703) (stamp the held note on every agent line), [#704](https://github.com/dark-incorporated/bevy_dark_factory/issues/704) (undo a note in one step), [#707](https://github.com/dark-incorporated/bevy_dark_factory/issues/707) (Stop per note), [#708](https://github.com/dark-incorporated/bevy_dark_factory/issues/708) (pill and card at the anchor).
+  - I2, typed anchors: [#705](https://github.com/dark-incorporated/bevy_dark_factory/issues/705) (anchors with a Change or Like role), [#709](https://github.com/dark-incorporated/bevy_dark_factory/issues/709) (point from the select tool), [#710](https://github.com/dark-incorporated/bevy_dark_factory/issues/710) (a snip becomes a region anchor).
+  - I3, the fence: [#706](https://github.com/dark-incorporated/bevy_dark_factory/issues/706) (fence by the held note), [#711](https://github.com/dark-incorporated/bevy_dark_factory/issues/711) (measure terrain, carves and files), [#713](https://github.com/dark-incorporated/bevy_dark_factory/issues/713) (the person widens), [#714](https://github.com/dark-incorporated/bevy_dark_factory/issues/714) (declared against touched).
+  - I4, the brief: [#715](https://github.com/dark-incorporated/bevy_dark_factory/issues/715).
+  - I5, per-object history: [#712](https://github.com/dark-incorporated/bevy_dark_factory/issues/712) (the oplog by object), [#716](https://github.com/dark-incorporated/bevy_dark_factory/issues/716) (the history strip).
+- Not adopted: I6, I7 and I8, which this document did not recommend; no reason from the owner, who was away.
+- Prerequisites P0 and P1 come from [undo grouping for agent edits](2026-11-28-undo-grouping-for-agent-edits.md) and are filed here as dark-incorporated/bevy_dark_factory#704 and dark-incorporated/bevy_dark_factory#703; that document has no Decision section and no issues of its own.
+- No equivalent issue was open; these closed `bevy_dark_factory` issues built the features the new ones extend and are named for the owner: dark-incorporated/bevy_dark_factory#92, dark-incorporated/bevy_dark_factory#93, dark-incorporated/bevy_dark_factory#135, dark-incorporated/bevy_dark_factory#173, dark-incorporated/bevy_dark_factory#207, dark-incorporated/bevy_dark_factory#269, dark-incorporated/bevy_dark_factory#442, dark-incorporated/bevy_dark_factory#460, dark-incorporated/bevy_dark_factory#461, dark-incorporated/bevy_dark_factory#530 and dark-incorporated/bevy_dark_factory#667.
+- The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).

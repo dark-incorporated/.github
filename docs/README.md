@@ -14,6 +14,7 @@ Everything that spans more than one repository lives here, in [`dark-incorporate
 | How to contribute, file issues, request a consumer change | [`../CONTRIBUTING.md`](../CONTRIBUTING.md) |
 | Where repositories and worktrees live on a machine | [`WORKSPACE.md`](WORKSPACE.md) |
 | How a person and an agent fix the editor quickly: ask, look, edit, prove, ship | [`fix-loop.md`](fix-loop.md) |
+| How the Dark Factory is designed, and why each rule holds | [`EDITOR-DESIGN.md`](EDITOR-DESIGN.md) |
 | Research, measurements and decisions behind a design | [`research/`](research/) |
 | One crate's API and its user guide | that crate's `docs/guide/`, published to the book |
 

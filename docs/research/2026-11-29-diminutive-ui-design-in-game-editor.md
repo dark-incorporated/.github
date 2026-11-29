@@ -448,7 +448,7 @@ A modal that opens mid-stroke can turn the person's next `Y` into an undo of the
 With the block answer on, the inline test checks that the block exists, not that it is visible (`ops_brp.rs:4309`), so in Look a hand-back waits in a folded block nobody sees.
 
 **Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, by the earlier studies Iqbal and Bailey 2006 cite, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
-A message relevant to the current activity should wait only for a fine breakpoint, the end of the current subtask (Iqbal and Bailey 2008).
+A message relevant to the current activity should come at a medium or fine breakpoint, between the smaller units of the task, rather than wait for a coarse one (Iqbal and Bailey 2008).
 An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help lost most people once it came sooner, offered more and dropped its guiding prompts (Chen et al. 2025, `10.1145_3706598.3714002`).
 
 **Sketch.**
@@ -684,7 +684,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 
 **Problem.** A transient overlay that lands a frame late reads as lag; one system was already reordered so the jobs band would not (`chrome.rs:3964`), but no test bounds how soon any overlay appears after its cause.
 
-**Mechanism and source.** Local latency hurts pointing and game performance even at small values (Long and Gutwin 2019, `10.1145_3290605.3300438`).
+**Mechanism and source.** Added local latency slowed pointing with a mouse, a controller and a tablet, though not with touch, and the studies it cites found targeting hurt from 41 ms (Long and Gutwin 2019, `10.1145_3290605.3300438`).
 
 **Sketch.**
 
@@ -709,7 +709,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 **Problem.** The Night Shift can hide surfaces and cut sections with no oplog line and no status note (`ops_brp.rs:3486-3488`, `ops_brp.rs:3524`), and it can run Zen, whose status note Zen then folds.
 A person finds terrain missing and nothing says why.
 
-**Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); hidden, non-default state costs hours (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).
+**Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); a Blender trainer reports users losing hours, one of them three days, to hidden non-default state (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).
 
 **Sketch.**
 

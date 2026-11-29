@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>The proposed target audit at four times size: a 24 px target passes; a 16 px target passes when a 24 px circle centred on it touches no other target; a 16 px target fails when that circle touches its neighbour; the owner's 12 px divider passes only because it is on the allow-list.</title>
+  <rect x="0" y="0" width="960" height="460" fill="#000000"/>
+  <text x="16" y="34" fill="#FFFFFF" font-size="18">The target audit, drawn at four times size</text>
+  <text x="16" y="58" fill="#AAAAAA">Each interactive thing the editor draws, measured on the rendered layout.</text>
+
+  <!-- 1: 24 px passes -->
+  <rect x="16" y="80" width="220" height="364" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="32" y="108" fill="#55FFFF" font-size="16">PASSES</text>
+  <rect x="78" y="160" width="96" height="96" fill="#005555" stroke="#55FFFF" stroke-width="2"/>
+  <text x="126" y="214" fill="#FFFFFF" text-anchor="middle">24 px</text>
+  <text x="32" y="320" fill="#AAAAAA">Its smaller side is</text>
+  <text x="32" y="342" fill="#AAAAAA">24 px or more, so</text>
+  <text x="32" y="364" fill="#AAAAAA">no spacing check.</text>
+
+  <!-- 2: 16 px with a clear circle passes -->
+  <rect x="252" y="80" width="220" height="364" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="268" y="108" fill="#55FFFF" font-size="16">PASSES</text>
+  <circle cx="314" cy="208" r="48" fill="none" stroke="#55FFFF" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="282" y="176" width="64" height="64" fill="#005555" stroke="#55FFFF" stroke-width="2"/>
+  <text x="314" y="213" fill="#FFFFFF" text-anchor="middle">16</text>
+  <rect x="390" y="176" width="64" height="64" fill="#000000" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="422" y="213" fill="#AAAAAA" text-anchor="middle">next</text>
+  <text x="268" y="320" fill="#AAAAAA">16 px, but a 24 px</text>
+  <text x="268" y="342" fill="#AAAAAA">circle centred on it</text>
+  <text x="268" y="364" fill="#AAAAAA">touches no other</text>
+  <text x="268" y="386" fill="#AAAAAA">target.</text>
+
+  <!-- 3: 16 px with a crowded circle fails -->
+  <rect x="488" y="80" width="220" height="364" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="504" y="108" fill="#FF5555" font-size="16">FAILS</text>
+  <circle cx="550" cy="208" r="48" fill="none" stroke="#FF5555" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="518" y="176" width="64" height="64" fill="#550000" stroke="#FF5555" stroke-width="2"/>
+  <text x="550" y="213" fill="#FFFFFF" text-anchor="middle">16</text>
+  <rect x="590" y="176" width="64" height="64" fill="#000000" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="622" y="213" fill="#AAAAAA" text-anchor="middle">next</text>
+  <text x="504" y="320" fill="#AAAAAA">The same 16 px</text>
+  <text x="504" y="342" fill="#AAAAAA">target, 2 px from</text>
+  <text x="504" y="364" fill="#AAAAAA">its neighbour: the</text>
+  <text x="504" y="386" fill="#FF5555">circle touches it.</text>
+
+  <!-- 4: the 12 px divider, allowed by name -->
+  <rect x="724" y="80" width="220" height="364" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="740" y="108" fill="#FFFF55" font-size="16">ON THE LIST</text>
+  <rect x="740" y="140" width="80" height="140" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <rect x="820" y="140" width="48" height="140" fill="#AA5500" stroke="#FFFF55" stroke-width="2"/>
+  <rect x="868" y="140" width="60" height="140" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <text x="844" y="300" fill="#FFFF55" text-anchor="middle">12 px</text>
+  <text x="740" y="342" fill="#AAAAAA">The dock divider</text>
+  <text x="740" y="364" fill="#AAAAAA">fails the rule, and</text>
+  <text x="740" y="386" fill="#AAAAAA">passes because the</text>
+  <text x="740" y="408" fill="#AAAAAA">owner's list names</text>
+  <text x="740" y="430" fill="#AAAAAA">it, with a reason.</text>
+</svg>

@@ -368,7 +368,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "Instead, they accessed tools via keyboard shortcuts or the default Blender interface—the operations they were familiar with." (Liu and Sra 2026, `10.1145_3800645.3813081`)
 - Expert methods hidden for beginners slow experts later (reasoned, review).
   "Making an interface method visually salient can improve initial performance. However, long-term performance with advanced methods (e.g., shortcuts) will be impaired if they are removed from the display to raise the prominence of novice methods." (Cockburn et al. 2014, `10.1145_2659796`)
-- Window size is the one adaptation shipped by hand, with an order of what goes first (reasoned and reported).
+- Adapting to window size ships in the Ribbon as versions designed by hand, and research layouts give each control a weight that sets what goes first (reported and reasoned).
   "Thus, when the window gets smaller, widgets with lower weights disappear before those with higher weights." (Jiang et al. 2019, `10.1145_3290605.3300643`)
   "The size adaptation of the Microsoft Ribbon is not automatic—versions for different window widths were designed by hand." (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`)
 - What people say before using a layout misleads (measured).

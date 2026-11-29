@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
-  <title>The fourteen issues sit in three places: the person's door in the editor, the one registry of operations both doors call, and the Night Shift's door over MCP, with the note's anchors in the engine-free blueprint_model.</title>
+  <title>The fourteen issues sit in three places: the person's door in the editor, the one set of operations both doors call, and the Night Shift's door; the note's anchors change in the world model beneath.</title>
   <rect x="0" y="0" width="960" height="520" fill="#000000"/>
   <text x="20" y="34" fill="#FFFFFF" font-size="18">Where the fourteen issues land</text>
 
   <!-- the person's door -->
   <rect x="20" y="60" width="270" height="270" fill="#000000" stroke="#FF55FF" stroke-width="2"/>
   <text x="36" y="88" fill="#FF55FF" font-size="16">The person's door</text>
-  <text x="36" y="108" fill="#AAAAAA" font-size="12">bevy_dark_factory, on screen</text>
+  <text x="36" y="108" fill="#AAAAAA" font-size="12">the editor, on screen</text>
   <text x="36" y="144" fill="#FFFFFF">card at the object</text><text x="274" y="144" fill="#AAAAAA" text-anchor="end">#708</text>
   <text x="36" y="174" fill="#FFFFFF">Stop at the card</text><text x="274" y="174" fill="#AAAAAA" text-anchor="end">#707</text>
   <text x="36" y="204" fill="#FFFFFF">point from select</text><text x="274" y="204" fill="#AAAAAA" text-anchor="end">#709</text>
@@ -14,24 +14,24 @@
   <text x="36" y="264" fill="#FFFFFF">Widen to N things</text><text x="274" y="264" fill="#AAAAAA" text-anchor="end">#713</text>
   <text x="36" y="294" fill="#FFFFFF">the object's history</text><text x="274" y="294" fill="#AAAAAA" text-anchor="end">#716</text>
 
-  <!-- the registry -->
+  <!-- the shared operations -->
   <rect x="340" y="60" width="280" height="270" fill="#000055" stroke="#FFFF55" stroke-width="2"/>
   <text x="356" y="88" fill="#FFFF55" font-size="16">The shared operations</text>
-  <text x="356" y="108" fill="#AAAAAA" font-size="12">bevy_dark_factory: dispatch, oplog</text>
+  <text x="356" y="108" fill="#AAAAAA" font-size="12">the editor: changes and their log</text>
   <text x="356" y="144" fill="#FFFFFF">stamp the held note</text><text x="604" y="144" fill="#AAAAAA" text-anchor="end">#703</text>
   <text x="356" y="174" fill="#FFFFFF">undo a note in one step</text><text x="604" y="174" fill="#AAAAAA" text-anchor="end">#704</text>
   <text x="356" y="204" fill="#FFFFFF">fence by the held note</text><text x="604" y="204" fill="#AAAAAA" text-anchor="end">#706</text>
   <text x="356" y="234" fill="#FFFFFF">measure terrain, carves</text><text x="604" y="234" fill="#AAAAAA" text-anchor="end">#711</text>
   <text x="356" y="264" fill="#FFFFFF">declared write set</text><text x="604" y="264" fill="#AAAAAA" text-anchor="end">#714</text>
-  <text x="356" y="294" fill="#FFFFFF">oplog footprint index</text><text x="604" y="294" fill="#AAAAAA" text-anchor="end">#712</text>
+  <text x="356" y="294" fill="#FFFFFF">history index by object</text><text x="604" y="294" fill="#AAAAAA" text-anchor="end">#712</text>
 
   <!-- the Night Shift's door -->
   <rect x="670" y="60" width="270" height="270" fill="#000000" stroke="#55FFFF" stroke-width="2"/>
   <text x="686" y="88" fill="#55FFFF" font-size="16">The Night Shift's door</text>
-  <text x="686" y="108" fill="#AAAAAA" font-size="12">dark_factory_mcp tools</text>
-  <text x="686" y="144" fill="#FFFFFF">note_claim, write set</text><text x="924" y="144" fill="#AAAAAA" text-anchor="end">#714</text>
-  <text x="686" y="174" fill="#FFFFFF">blueprint_state note=</text><text x="924" y="174" fill="#AAAAAA" text-anchor="end">#715</text>
-  <text x="686" y="204" fill="#FFFFFF">read_oplog by object</text><text x="924" y="204" fill="#AAAAAA" text-anchor="end">#712</text>
+  <text x="686" y="108" fill="#AAAAAA" font-size="12">the tools the agent calls</text>
+  <text x="686" y="144" fill="#FFFFFF">claim, declare writes</text><text x="924" y="144" fill="#AAAAAA" text-anchor="end">#714</text>
+  <text x="686" y="174" fill="#FFFFFF">read a note's briefing</text><text x="924" y="174" fill="#AAAAAA" text-anchor="end">#715</text>
+  <text x="686" y="204" fill="#FFFFFF">read history by object</text><text x="924" y="204" fill="#AAAAAA" text-anchor="end">#712</text>
   <text x="686" y="234" fill="#FFFFFF">refusals name the note</text><text x="924" y="234" fill="#AAAAAA" text-anchor="end">#706</text>
 
   <!-- both doors call the same operations -->
@@ -41,11 +41,11 @@
   <polygon points="620,200 632,193 632,207" fill="#55FFFF"/>
   <text x="20" y="358" fill="#AAAAAA">Both doors call the same operations: goal 2, one vocabulary.</text>
 
-  <!-- blueprint_model -->
+  <!-- the world model -->
   <line x1="580" y1="330" x2="580" y2="388" stroke="#FFFF55" stroke-width="3"/>
   <polygon points="580,398 573,386 587,386" fill="#FFFF55"/>
   <rect x="20" y="398" width="920" height="102" fill="#000000" stroke="#AAAAAA" stroke-width="2"/>
-  <text x="36" y="426" fill="#FFFFFF" font-size="16">blueprint_model: the world model, engine-free (goal 3)</text>
-  <text x="36" y="458" fill="#FFFFFF">a note's target becomes Anchor { subject, role }</text><text x="924" y="458" fill="#AAAAAA" text-anchor="end">#705</text>
-  <text x="36" y="484" fill="#AAAAAA">role: Change or Like.  subject: a piece, a cell, a region or a style area.</text>
+  <text x="36" y="426" fill="#FFFFFF" font-size="16">The world model beneath, which needs no engine (goal 3)</text>
+  <text x="36" y="458" fill="#FFFFFF">a note's target becomes a thing plus a role</text><text x="924" y="458" fill="#AAAAAA" text-anchor="end">#705</text>
+  <text x="36" y="484" fill="#AAAAAA">role: change or like.  thing: a piece, a cell, a region or a style area.</text>
 </svg>

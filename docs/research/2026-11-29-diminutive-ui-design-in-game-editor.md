@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, saved before the review corrections.
+home-still synthesis: store `syntheses`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, both saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -186,7 +186,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "This quickly becomes a problem, as users often want to maximize the space available for the artifacts they are working on" (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`)
 - Experts give up standing chrome when commands stay a key away (measured, survey of 12 in-house users of a 3D package).
   "A more formal survey of 12 of our most experienced in-house users revealed that 5 of them are intensive users, removing all menu bars from their display to gain screen real estate" (Kurtenbach et al. 1999, `10.1145_302979.303047`)
-- How big a game's overlay is barely mattered; what it carried did (measured, four experiments with commercial games).
+- An overlay's size made no measured difference to play; removing the readouts the main task needs impaired it (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
   "Performance and experience were impaired when these elements were removed." (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
 - Removing every overlay lowered experts' immersion and not novices' (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in player interviews, removal alone did not raise involvement (reasoned, qualitative study).
@@ -433,6 +433,8 @@ Evidence breaks a tie; where both tie, the idea the critic would build first ran
 | I9 | Reveal latency in milliseconds | 4 | 3 | 4 | 2 | 4 | 17 |
 | I10 | A view the Night Shift changed is a lease | 3 | 4 | 4 | 3 | 3 | 17 |
 
+Review note: I4's Evidence 4 was scored before review found that its overlay study does not support the net share (see I4); at 3 it would sum 17 and fall below I8 and I9 on the tie-break, out of the top seven, so whether it stays recommended is the owner's call.
+
 The critic's cross-cutting finding shapes four of them.
 Look is everything hidden except the Art control (`shell_view.rs:558-561`), and the look chip already survives it (`follow.rs:555-627`).
 I3 makes that chip the one Night Shift cue, with a fixed place and a budget, and I7 and I10 are states of it rather than new survivors.
@@ -448,7 +450,7 @@ A modal that opens mid-stroke can turn the person's next `Y` into an undo of the
 With the block answer on, the inline test checks that the block exists, not that it is visible (`ops_brp.rs:4309`), so in Look a hand-back waits in a folded block nobody sees.
 
 **Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, by the earlier studies Iqbal and Bailey 2006 cite, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
-A message relevant to the current activity should wait only for a fine breakpoint, the end of the current subtask (Iqbal and Bailey 2008).
+A message relevant to the current activity should come at a medium or fine breakpoint, between the smaller units of the task, rather than wait for a coarse one (Iqbal and Bailey 2008).
 An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help lost most people once it came sooner, offered more and dropped its guiding prompts (Chen et al. 2025, `10.1145_3706598.3714002`).
 
 **Sketch.**
@@ -543,7 +545,7 @@ With agent writes paused, a refused write puts the refused state on the same chi
 Four separate rules decide what folds: two by workspace (`workspace.rs:317`, `workspace.rs:333`), the bottom dock by the room the window leaves (`shell_view.rs:292-365`), and the layout by text size (`surface.rs:467-479`); floors already exist as data (`style/editor.yaml:97-108`), but no test walks window sizes against all of them at once.
 
 **Mechanism and source.** ORC layouts give each widget a weight so the lower ones go first as the window shrinks (Jiang et al. 2019, `10.1145_3290605.3300643`); the Ribbon's sizes were designed by hand (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`).
-How big a game's overlay is barely mattered, and what it carried did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so a share that ignores overlays measures the wrong thing.
+An overlay's size made no measured difference to play, and removing the readouts the main task needs did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so the net share corrects what the editor reports about the art and is not a measure of cost; that the number helps is reasoned.
 
 **Sketch.**
 
@@ -684,7 +686,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 
 **Problem.** A transient overlay that lands a frame late reads as lag; one system was already reordered so the jobs band would not (`chrome.rs:3964`), but no test bounds how soon any overlay appears after its cause.
 
-**Mechanism and source.** Local latency hurts pointing and game performance even at small values (Long and Gutwin 2019, `10.1145_3290605.3300438`).
+**Mechanism and source.** Added local latency slowed pointing with a mouse, a controller and a tablet, though not with touch, and the studies it cites found targeting hurt from 41 ms (Long and Gutwin 2019, `10.1145_3290605.3300438`).
 
 **Sketch.**
 
@@ -709,7 +711,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 **Problem.** The Night Shift can hide surfaces and cut sections with no oplog line and no status note (`ops_brp.rs:3486-3488`, `ops_brp.rs:3524`), and it can run Zen, whose status note Zen then folds.
 A person finds terrain missing and nothing says why.
 
-**Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); hidden, non-default state costs hours (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).
+**Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); a Blender trainer reports users losing hours, one of them three days, to hidden non-default state (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).
 
 **Sketch.**
 

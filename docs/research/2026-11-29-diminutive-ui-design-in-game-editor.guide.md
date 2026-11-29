@@ -306,7 +306,7 @@ A line number (l.N) is the line of the source's text in home-still, where `cite`
 | Most people live in a small personal layer one click from the full one | 14 of 19 spent half their time or more in it (l.170); the toggle rated 4.5 of 5 (l.255) | McGrenere et al. 2002, [10.1145/503376.503406](https://doi.org/10.1145/503376.503406) | measured |
 | The menu people adapted beat the menus that adapted themselves | 75% found changing frequencies confusing (l.494) | Park et al. 2007, [10.1016/j.ergon.2007.04.006](https://doi.org/10.1016/j.ergon.2007.04.006) | measured |
 | Task-relevant information helps most, and change detection adds a little, in an earlier study this thesis proposal reports (l.43) | none | Matthews 2006, [10.1145/1142405.1142457](https://doi.org/10.1145/1142405.1142457) | measured |
-| Showing what automation did helps awareness without adding load (l.15) | systematic review | van de Merwe et al. 2024, [10.1177/00187208221077804](https://doi.org/10.1177/00187208221077804) | measured |
+| Showing what automation does looks promising for awareness, without adding workload, where people supervise it (l.15) | 17 studies | van de Merwe et al. 2024, [10.1177/00187208221077804](https://doi.org/10.1177/00187208221077804) | measured |
 
 The stills are bevy_dark_factory `2ae918ea`, captured with the editor's own still tool on big under Xvfb 1280×720, map bedroom, on 2026-11-29.
 Two were taken after the Night Shift turned the armchair or the pouffe while a key was held, one after it handed both turns back in Look, and two before either turn.

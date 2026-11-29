@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
+home-still synthesis: store `syntheses`, `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -83,7 +83,7 @@ It also builds on [game editor best practices](2026-11-02-game-editor-best-pract
 | User Interface: 2.8 and beyond (William Reynish 2018) | talk (transcript) | `d6779943cebb4786535ffa2cb42c5c16` | read | RQ1, RQ3, RQ5: Blender 2.8's subdued chrome, popovers, pie menus, contextual status bar, templates; stripped versions proposed, not shipped. |
 | UX Details in Game Development Tools (Robin-Yann Storm 2018) | talk (transcript) | `eeba4fcbcc192cc20f027885b5c4037e` | read | RQ2, RQ3: a gizmo case study: hard-to-grab axes found by field study, resizable gizmos for 4K, mock before coding. |
 | How we redesigned Figma (KC Oh, Ryhan Hassan and Joel Miller 2024) | talk (transcript) | `d19e794cc9d6f6199d0664788b3a1060` | read | RQ1, RQ3, RQ5: Figma UI3 gave canvas space back; contextual cursor-adjacent controls were prototyped and rejected as unpredictable. |
-| How to Improve Blender's UI (Andrew Price 2024) | talk (transcript) | `d1318cd4497f89aab66ece47e4b798de` | read | RQ1, RQ3, RQ4: hidden state and accidental shortcuts cost hours; show non-default state, only when wrong. |
+| How to Improve Blender's UI (Andrew Price 2024) | talk (transcript) | `d1318cd4497f89aab66ece47e4b798de` | read | RQ1, RQ3, RQ4: reports hidden state and accidental shortcuts costing users hours; show non-default state, only when wrong. |
 | UI3 IS NOT AN IMPROVEMENT! can you not force us to switch PLEASE?!… (Jon Towers and 18 repliers 2025) | forum | `a3bb0abca7c64c31830fcf843d1fa33a` | reported | RQ1, RQ5: what users say when chrome is moved and made less discoverable: forced migration, bottom toolbar, hidden controls. |
 | 20 Days until we are forced onto UI3 and no word about being able… (Matthew Atkinson and 3 repliers 2025) | forum | `f98a6703ba777232fac96be2fe2f207b` | reported | RQ1, RQ2: a floating toolbar over the work: distraction and lost room; many experts use shortcuts, not the toolbar. |
 | Pie Menus: A 30-Year Retrospective, Hacker News thread (DonHopkins and commenters 2018) | forum | https://news.ycombinator.com/item?id=17098179 | reported | RQ3: the author's claim of about 15 percent faster and fewer errors than linear menus; user objections. |
@@ -328,7 +328,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "We find that the vast majority of participants prefer the proactive variant over the baseline for both the Suggest and Suggest and Preview proactive assistants (90% and 80% of participants respectively)." (Chen et al. 2025, `10.1145_3706598.3714002`)
   "reducing the amount of time that an assistant waits to provide a suggestion (from 20 seconds to 5 seconds), increasing the number of suggestions shown (from 3 to 5), and removing guiding prompts." (Chen et al. 2025, `10.1145_3706598.3714002`)
   "participants reported that the salience of the AI presence should match the significance of the action" (Pu et al. 2025, `10.1145_3706598.3713357`)
-- Showing what the agent does helps awareness without adding load, but text adds reading (measured, systematic review).
+- Showing what automation does looks promising for awareness and performance without adding workload where people supervise it or answer its proposals, and one reviewed study found more text added reading (measured, systematic review of 17 studies).
   "Our data suggests a promising effect of automation transparency on Situation Awareness and operator performance, without the cost of added mental workload" (van de Merwe et al. 2024, `10.1177_00187208221077804`)
   "The authors concluded that an increase in the amount of text led to additional reading load" (van de Merwe et al. 2024, `10.1177_00187208221077804`)
 - Awareness belongs at the object, where the work is (reasoned, framework).
@@ -634,7 +634,7 @@ A person who worked through a long Night Shift run, or came back from Look, cann
 
 **Mechanism and source.** Task-relevant information helps most, and change detection adds a little more (Matthews 2006, `10.1145_1142405.1142457`).
 Without workspace awareness people interrupt inappropriately and miss chances to work together (Gutwin and Greenberg 2002, `10.1023_a:1021271517844`).
-Showing what automation did helps awareness without adding load, while more text adds reading (van de Merwe et al. 2024, `10.1177_00187208221077804`).
+Across 17 studies, showing what automation does looked promising for awareness without adding workload where people supervise it, and in one of them more text added reading (van de Merwe et al. 2024, `10.1177_00187208221077804`).
 
 **Sketch.**
 
@@ -782,6 +782,7 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - Deviation: the 60 `acquire` and SciDB fetches were made before Checkpoint B was asked, not after; the owner's answer kept every one.
 - Checkpoint C (synthesis) was answered by the owner: accept, no notes.
 - Checkpoint D (ideas), the owner's answer verbatim: selected I1, I2, I3, I4, I5, I6, I7; annotations: none.
+- Review after Checkpoint D: every claim, idea mechanism and guidance line was re-checked against the source's full text, not only the quoted line; claims that said more than the source were narrowed, one was reversed (compound against simple marks), and this file's git history lists each change; the owner's Checkpoint C and D answers predate these corrections.
 - Innovation: six lens agents wrote 23 raw ideas, merged into 14; one critic read every premise at origin/main; two prior-art searchers read 111 distinct vendor, forum and tool pages in the `web` store, most captured for this step, which are cited in Ideas and not counted in Sources.
 - Corpus: two rounds of `discover` queries to the paper providers (39 queries listing 447 candidates, then 23 queries listing 262 new ones), plus `recall` over the academic, web and syntheses stores.
 - Failures: CORE refused every request (API key required); Semantic Scholar was rate-limited and then its circuit breaker opened; the citation-graph walk failed for six seeds because the local OpenAlex corpus had no work for those DOIs; the batch screening helper failed with HTTP 401, so screening was done by reading titles and abstracts; six DOIs could not be obtained (listed in Sources); `cite` refused a few quotes, which were shortened or dropped.

@@ -12,7 +12,7 @@ The options are:
 - Also take three ideas ranked lower: a card at the piece under the cursor, a time budget for things that appear on demand, and a view the Night Shift may borrow.
 
 The recommendation is the seven, because Look already hides nearly everything; what is missing is when the Night Shift may interrupt, one place for its cue, and tests that keep small chrome honest.
-How sure: six of the seven rest on measured studies, none run in an editor, so carrying them over is reasoned; the Art share's second number is reasoned outright.
+How sure: six of the seven rest on measured studies, none in an editor, so carrying them over is reasoned; the Art share's second number is reasoned.
 Recorded sessions showing that a hand-back almost never arrives mid-gesture would demote the first change.
 
 ## The problem, in one scene
@@ -158,7 +158,7 @@ One number in the state report and one sweep test.
 The label you see stays as it is, and the rules that fold panels stay too.
 
 **How sure.**
-Evidence: reasoned; the one study of overlays found their size made no measured difference, so the number reports the art left, not a cost.
+Evidence: reasoned; the one overlay study found size made no difference, so the number reports the art left, not a cost.
 Balance: net gain.
 
 <sub>Sources: research document, [I4. Art share net of overlays, and one sweep](2026-11-29-diminutive-ui-design-in-game-editor.md#i4-art-share-net-of-overlays-and-one-sweep-over-window-sizes); code `ops_brp.rs:783-796`, `style/editor.yaml:97-108`, `workspace.rs:317`, `workspace.rs:333`, `shell_view.rs:292-365`, `surface.rs:467-479`; Caroux et al. 2023, 10.1080/0144929x.2022.2081609; Jiang et al. 2019, 10.1145/3290605.3300643.</sub>
@@ -276,7 +276,8 @@ The three ranked lower are in [the ranked ideas](2026-11-29-diminutive-ui-design
   The asking concept was redrawn, since its first button read L, not Look; a redraw of the other dropped a chair, so its first, with a blank button, stays.
 - Not yet true today: nothing measures the 24 px rule, the look chip has no asking or refused state, and its list of unseen changes is cleared by your first gesture.
 - No source measured an agent working in the same 3D scene as a person, and only one study measured a game editor's usability, with seven developers.
-- Four questions are open for you:
+- Five questions are open for you:
+  - does the Art share's second number stay among the seven, now that its reasoned evidence would rank it below them;
   - may the look chip be the one Night Shift mark in Look;
   - should a project's layout sit under yours or over it;
   - should the editor's rule on shortcut badges say a held key, since the editor binds them to K rather than a modifier;

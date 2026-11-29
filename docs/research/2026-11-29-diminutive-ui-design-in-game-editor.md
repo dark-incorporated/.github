@@ -433,6 +433,8 @@ Evidence breaks a tie; where both tie, the idea the critic would build first ran
 | I9 | Reveal latency in milliseconds | 4 | 3 | 4 | 2 | 4 | 17 |
 | I10 | A view the Night Shift changed is a lease | 3 | 4 | 4 | 3 | 3 | 17 |
 
+Review note: I4's Evidence 4 was scored before review found that its overlay study does not support the net share (see I4); at 3 it would sum 17 and fall below I8 and I9 on the tie-break, out of the top seven, so whether it stays recommended is the owner's call.
+
 The critic's cross-cutting finding shapes four of them.
 Look is everything hidden except the Art control (`shell_view.rs:558-561`), and the look chip already survives it (`follow.rs:555-627`).
 I3 makes that chip the one Night Shift cue, with a fixed place and a budget, and I7 and I10 are states of it rather than new survivors.

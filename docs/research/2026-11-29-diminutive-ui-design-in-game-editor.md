@@ -214,7 +214,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Overlapping chrome is a shipped option in the two largest editors read (reported, vendor docs).
   "This makes regions overlap the viewport." (Blender Foundation 2026, `95b10d309ba391978ff2895bb5069c6d`)
   Unity's Scene view overlays float or dock over the view (`231434f711dd8581d20a06451e81eefd`, `bf8246f355a0b213c99de5f6be3dc166`).
-- Godot's distraction-free mode hides the docks only, remembers their split, and is shared across tabs by default (reasoned, code and docs read).
+- Godot's distraction-free mode hides the docks only, remembers their split, and is shared across tabs by default (reported, docs; code read).
   "the distraction-free mode toggle is shared between all tabs." (Godot Engine contributors 2026, `088f29091b41d45c26648955f4e335bf`)
 - Users object when chrome is moved or hidden without a choice (reported, forum threads).
   "I’d much prefer to just hide the toolbar and leave the rest of the UI intact." (Figma Forum 2025, `f98a6703ba777232fac96be2fe2f207b`)
@@ -240,7 +240,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - These tricks weaken where targets crowd (reasoned: a review, and one lab paper's future work).
   "In particular, those techniques that attempt to facilitate pointing by increasing W do not scale well to selection from multiple targets." (Balakrishnan 2004, `10.1016_j.ijhcs.2004.09.002`)
   "The presence of a potential target on the path of a pointing movement increases the distance to the real target, thus reducing the benefit of semantic pointing." (Blanch et al. 2004, `10.1145_985692.985758`)
-- Labels set a floor that icons do not (reasoned, lab system and guideline).
+- Labels set a floor that icons do not (reasoned, lab system paper; reported, Blender guideline).
   "The main real-estate constraint for menus is that labels must be readable, so the visual size of menu items cannot be reduced significantly (Figure 13a)." (Blanch et al. 2004, `10.1145_985692.985758`)
   "Labels avoid such issues and should generally be the first choice." (Blender Foundation 2026, `f404f071eadfa9b91247b576a39b336d`)
   "Icons without label may be used if space is clearly limited." (Blender Foundation 2026, `f404f071eadfa9b91247b576a39b336d`)
@@ -251,7 +251,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Platform guides agree that density is a choice for mouse users, not an automatic change (reported, vendor guides).
   "Density shouldn’t automatically change across breakpoints or orientation unless a person changes it." (Google 2026, `6fe0864d402708b154a2c9657c788b29`)
   "For desktop applications where users primarily use a mouse or keyboard, you can apply a compact density style to reduce the height and padding of controls." (Microsoft 2026, `fd36fc562ed13b090dfbed934efa4287`)
-- Small text needs contrast and weight (reasoned, guideline and review).
+- Small text needs contrast and weight (reasoned, review; reported, Apple guideline).
   "If you use a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility." (Apple 2026, `fd378311ca9d79236d2ddad30a8d72ad`)
   "The lower the contrast, the larger the font-size needs to be." (Cauz et al. 2024, `10.1007_s10055-024-00949-6`)
 - Shipped editors sit between 18 and 26 px per control (measured from code): egui's interact height is 20 px (`style.rs:1710` at `de7af55b`), Blender's widget unit is 20 px at scale 1 (`source/blender/windowmanager/intern/wm_window.cc:778-780` at `218c84a8`), the Bevy prototypes draw 18 px buttons (`bevy_toolbar/src/lib.rs:138` at `55723a3e`) and Fyrox 26 px wide icon buttons (`editor/src/scene_viewer/mod.rs:390` at `9ac26089`).

@@ -309,7 +309,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 
 ### RQ4 The Night Shift at a glance
 
-- A cue inside the field of view is seen while working; a cue on a separate surface is missed (measured, lab study).
+- A cue inside the field of view is seen while working; a cue on a separate screen is missed more often (measured, lab study, n=8).
   "The two-monitor setup provided much less support for peripheral vision and which led to a 254% higher collision rate." (Baudisch et al. 2002, `10.1145_503376.503423`)
 - Motion is the expensive part of a peripheral display (measured, three experiments).
   "Taken together, these results demonstrate that motion of a scrolling display dominates performance on concurrent tasks." (Maglio and Campbell 2000, `10.1145_332040.332438`)

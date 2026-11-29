@@ -1,2 +1,4 @@
 {"name": "concept-cue-asking", "model": "google/gemini-3-pro-image", "cost_usd": 0.140562, "generated": "2026-11-29T21:13:33Z"}
 {"name": "concept-since-you-looked", "model": "google/gemini-3-pro-image", "cost_usd": 0.139798, "generated": "2026-11-29T21:13:59Z"}
+{"name": "concept-cue-asking", "model": "google/gemini-3-pro-image", "cost_usd": 0.13977, "generated": "2026-11-29T21:30:37Z"}
+{"name": "concept-since-you-looked", "model": "google/gemini-3-pro-image", "cost_usd": 0.140398, "generated": "2026-11-29T21:31:02Z"}

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
-  <title>The proposed target audit at four times size: a 24 px target passes; a 16 px target passes when a 24 px circle centred on it touches no other target; a 16 px target fails when that circle touches its neighbour; the owner's 12 px divider passes only because it is on the allow-list.</title>
+  <title>The proposed target audit at four times size: a 24 px target passes; a 16 px target passes when a 24 px circle centred on it touches no other target; a 16 px target fails when that circle touches its neighbour; the 12 px dock divider, under 24 px, passes because it is on the owner's allow-list.</title>
   <rect x="0" y="0" width="960" height="460" fill="#000000"/>
   <text x="16" y="34" fill="#FFFFFF" font-size="18">The target audit, drawn at four times size</text>
   <text x="16" y="58" fill="#AAAAAA">Each interactive thing the editor draws, measured on the rendered layout.</text>
@@ -47,7 +47,7 @@
   <rect x="868" y="140" width="60" height="140" fill="#000055" stroke="#555555" stroke-width="2"/>
   <text x="844" y="300" fill="#FFFF55" text-anchor="middle">12 px</text>
   <text x="740" y="342" fill="#AAAAAA">The dock divider</text>
-  <text x="740" y="364" fill="#AAAAAA">fails the rule, and</text>
+  <text x="740" y="364" fill="#AAAAAA">is under 24 px, and</text>
   <text x="740" y="386" fill="#AAAAAA">passes because the</text>
   <text x="740" y="408" fill="#AAAAAA">owner's list names</text>
   <text x="740" y="430" fill="#AAAAAA">it, with a reason.</text>

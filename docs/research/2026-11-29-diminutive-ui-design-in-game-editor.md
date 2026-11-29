@@ -396,7 +396,7 @@ Read at bevy_dark_factory origin/main `2ae918ea` through `git show`, and seen ru
 - Marks in fixed squares are 16 px atlas cells, and the atlas is full at 24 cells (`docs/ui/vision.md:261-272`).
 - The editor's own research gap names docking, inspectors and settings UIs as resting on industry guidance only (`docs/ui/vision.md:282`).
 - The editor follows the Night Shift: after an agent's change the camera eases to it, unless the person used the view in the last 2 s (`crates/bevy_dark_factory/src/follow.rs:57-63`).
-  A look chip over the viewport names the change not yet shown, and `L` looks at it (`crates/bevy_dark_factory/src/follow.rs:555-627`, `crates/bevy_dark_factory/src/keys.rs:2055-2059`).
+  A look chip over the viewport names the oldest change not yet shown and how many more wait, and `Shift+Cmd+L` or its Look button looks at it (`crates/bevy_dark_factory/src/follow.rs:555-627`, `crates/bevy_dark_factory/src/keys.rs:2051-2059`, `docs/guide/keys.md:112`).
   The chip survives Look: seen running at the same commit, after a change the Night Shift made while the person held a key.
   The person's first gesture clears the queue of unshown changes (`crates/bevy_dark_factory/src/follow.rs:487-499`).
 - A hand-back is a modal by default: answering in the AGENT block is off unless the person turns it on for the sitting (`crates/bevy_dark_factory/src/night_shift.rs:62-66`, `crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`).
@@ -534,7 +534,7 @@ With agent writes paused, a refused write puts the refused state on the same chi
 **Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
 
 **Problem.** The Art share is the viewport region's area over the window's (`ops_brp.rs:783-796`), so chips floating over the art do not count against it.
-Four separate rules decide what folds as the window shrinks (`workspace.rs:317`, `workspace.rs:333`, `shell_view.rs:292-365`, `surface.rs:467-479`), and floors already exist as data (`style/editor.yaml:97-108`), but no test walks window sizes against all of them at once.
+Four separate rules decide what folds: two by workspace (`workspace.rs:317`, `workspace.rs:333`), the bottom dock by the room the window leaves (`shell_view.rs:292-365`), and the layout by text size (`surface.rs:467-479`); floors already exist as data (`style/editor.yaml:97-108`), but no test walks window sizes against all of them at once.
 
 **Mechanism and source.** ORC layouts give each widget a weight so the lower ones go first as the window shrinks (Jiang et al. 2019, `10.1145_3290605.3300643`); the Ribbon's sizes were designed by hand (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`).
 How big a game's overlay is barely mattered, and what it carried did (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`), so a share that ignores overlays measures the wrong thing.
@@ -561,7 +561,7 @@ The sweep fails when `viewport_min_w` is raised past what the reference window h
 
 **Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
 
-**Problem.** Each workspace holds one saved layout (`settings.rs:483`, `ui.rs:372-400`), and Reset layout is the only way back.
+**Problem.** Each workspace holds one saved layout (`settings.rs:483`, `ui.rs:372-400`), and Reset layout is the only way back, to the workspace's default rather than to an arrangement the person made (`docs/ui/vision.md:145-146`).
 A person who opens the terminal for a task drops the Art share from 41% to 29% and must rebuild the docks afterwards.
 The project's layout replaces the person's whole when both state one (`settings.rs:914-919`), which no recorded decision chose.
 
@@ -631,7 +631,7 @@ Showing what automation did helps awareness without adding load, while more text
 
 - The project's session file keeps the oplog `seq` the person last looked at (`ops.rs:126-128`, `session.rs:22-27`).
 - The I3 cue shows how many agent lines lie past it, from a full read, or as at least N when only the 64 KiB tail was read.
-- `L` walks them oldest first, framing placements; operations with nothing to frame (terrain, carve, style) are named in the cue.
+- `Shift+Cmd+L` walks them oldest first, framing placements; operations with nothing to frame (terrain, carve, style) are named in the cue.
 - Looking at the last one moves the watermark; a gesture no longer throws the list away.
 - Keep all and Undo all sit on the review, through the hand-back's own guard, never on the cue.
 
@@ -639,7 +639,7 @@ Showing what automation did helps awareness without adding load, while more text
 
 **Prior art.** [Google Docs, what changed](https://support.google.com/docs/answer/190843) (`54fb6673493ca320d3ebc03d8859f3ed`); [Figma compare changes](https://help.figma.com/hc/en-us/articles/15023193382935-Compare-changes-in-Dev-Mode) (`0109c0e70c96363cd966efc6fc828c96`); [VS Code review of agent edits](https://code.visualstudio.com/docs/agents/run/review-code-edits) (`66b63b61765b1692ff326f6a8c7ec892`).
 
-**Test.** Headless: the agent places three pieces while the person drags; after the drag the cue says three, and three presses of `L` frame them in order and leave the cue blank.
+**Test.** Headless: the agent places three pieces while the person drags; after the drag the cue says three, and three presses of `Shift+Cmd+L` frame them in order and leave the cue blank.
 Restarting the editor keeps the count.
 
 **Critic.** Keep with changes: it must replace the look chip's queue rather than add a card, name the placement-only framing and the capped tail, and keep Keep all and Undo all off the toast.

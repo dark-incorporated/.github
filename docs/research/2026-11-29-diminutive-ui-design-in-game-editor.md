@@ -460,9 +460,9 @@ An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_
 - No new queue: `editor_present` already refuses a second hand-back while one waits (`ops_brp.rs:4254-4258`).
 - Nothing about the person's gestures is exposed over MCP.
 
-**Why new.** Do Not Disturb and Zen modes defer by app, clock or chosen mode, and agent tools fire their notification when the agent needs input; no editor or agent found holds an agent's question until the person's own gesture ends.
+**Why new.** Do Not Disturb defers by app, clock or chosen condition, and agent tools fire their notification when the agent needs input; no editor or agent found holds an agent's question until the person's own gesture ends.
 
-**Prior art.** [Windows Do not disturb](https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466) (capture `7d84ac7b62989746eebe63a4696a28a3`); [VS Code agent settings, `chat.notifyWindowOnConfirmation`](https://code.visualstudio.com/docs/agents/reference/ai-settings) (`4e8922d918b8ec871be0ae4a096c3783`); [a closed request to delay Claude Code alerts until the keyboard is idle](https://github.com/anthropics/claude-code/issues/7460) (`b962d888914f348e00da00a4dcd711d8`).
+**Prior art.** [Windows Do not disturb](https://support.microsoft.com/en-us/windows/notifications-and-do-not-disturb-in-windows-feeca47f-0baf-5680-16f0-8801db1a8466) (capture `7d84ac7b62989746eebe63a4696a28a3`); [VS Code agent settings, `chat.notifyWindowOnConfirmation`](https://code.visualstudio.com/docs/agents/reference/ai-settings) (`4e8922d918b8ec871be0ae4a096c3783`); [a closed request to delay Claude Code alerts until the person has stopped interacting with it](https://github.com/anthropics/claude-code/issues/7460) (`b962d888914f348e00da00a4dcd711d8`).
 
 **Test.** Headless: with a drag in progress, `blueprint_present` opens no confirm, and a `Y` pressed during the drag tips the piece and undoes nothing.
 Once the drag ends and the idle time passes, the confirm is open with the hand-back's question.
@@ -493,7 +493,7 @@ Bigger toolbar buttons were faster in a lab study of 22, 30 and 38 px buttons (M
 - An allow-list in the repository names each exception with the owner's reason, the 12 px divider (#476) first.
 - The millimetre floor and a screen-density setting are out; the interface-size setting already answers a dense screen.
 
-**Why new.** Android's and Apple's audits check apps against fixed sizes, and one splat editor tests that panels do not overlap its toolbars; none audits an editor's own chrome against the WCAG spacing rule with an owner's allow-list.
+**Why new.** Android's and Apple's audits check apps against a minimum size, set in the scanner or built in, and one splat editor tests that panels do not overlap its toolbars; none audits an editor's own chrome against the WCAG spacing rule with an owner's allow-list.
 
 **Prior art.** [Android Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376559) (`0c9ee0832bcd6ebed34b762516723194`); [Apple accessibility audits](https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app) (`143b84a6bdc643e8f0bb73eecb6d3cf1`); [LichtFeld Studio's layout test](https://github.com/MrNeRF/LichtFeld-Studio/pull/3387) (`163e60bcc421e14c76cee87180705230`).
 
@@ -552,9 +552,9 @@ How big a game's overlay is barely mattered, and what it carried did (Caroux et 
 - A headless sweep over window sizes and interface sizes asserts the existing floors (`viewport_min_w`, `workbench_floor_h`) and that a pinned set (the Art control, the menu door, the Night Shift cue's place) stays on screen.
 - The four fold rules stay as they are; a drop order held as data waits until a fifth rule is added.
 
-**Why new.** Ordered collapse as data ships in the Ribbon and WinUI, and Unreal collapses its viewport toolbar into an overflow; no editor reports the art left net of its overlays.
+**Why new.** Ordered collapse as data ships in the Ribbon and in UWP's CommandBar, and Unreal collapses its viewport toolbar into an overflow; no editor reports the art left net of its overlays.
 
-**Prior art.** [Windows Ribbon ScalingPolicy](https://learn.microsoft.com/en-us/windows/win32/windowsribbon/windowsribbon-element-scalingpolicy) (`2b490cd17d8b56d7bbcb6cc9ed501510`); [Unreal viewport toolbar](https://dev.epicgames.com/documentation/unreal-engine/viewport-toolbar) (`58f5eda8f317c0c7b25455c332bb6ae7`); [Unity overlays](https://docs.unity3d.com/Manual/display-and-hide-overlay.html) (`4e5ea3a1858de0e5916d9103994357e1`).
+**Prior art.** [Windows Ribbon ScalingPolicy](https://learn.microsoft.com/en-us/windows/win32/windowsribbon/windowsribbon-element-scalingpolicy) (`2b490cd17d8b56d7bbcb6cc9ed501510`); [UWP CommandBar `DynamicOverflowOrder`](https://learn.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.appbarseparator.dynamicoverfloworder) (`747453845db2539f0cdf72a4d7a5c66e`); [Unreal viewport toolbar](https://dev.epicgames.com/documentation/unreal-engine/viewport-toolbar) (`58f5eda8f317c0c7b25455c332bb6ae7`); [Unity overlays](https://docs.unity3d.com/Manual/display-and-hide-overlay.html) (`4e5ea3a1858de0e5916d9103994357e1`).
 
 **Test.** In Look, the net share is below the region share by the floating chips' area, within a pixel; in Work with nothing floating over the viewport the two are equal.
 The sweep fails when `viewport_min_w` is raised past what the reference window holds.
@@ -601,7 +601,7 @@ If the owner picks the person first, a project layer that states a layout for th
 **Problem.** The Art control and the look chip float over whatever the map draws (`shell_view.rs:565-568`, `follow.rs:1256`), and I3, I8 and point-and-note's card add more.
 Both chips carry a backing today (`shell_view.rs:586-590`, `follow.rs:1261`), but nothing checks that a chip stays readable over bright and dark art at every text size.
 
-**Mechanism and source.** Half-transparent chrome over content costs about as little as opaque chrome, and very transparent chrome fails (Harrison et al. 1995, `10.1145_215585.215669`).
+**Mechanism and source.** Picking from a half-transparent palette over content is about as fast as from an opaque one, and a very transparent palette fails (Harrison et al. 1995, `10.1145_215585.215669`).
 The lower the contrast, the larger text must be (Cauz et al. 2024, `10.1007_s10055-024-00949-6`), and thin type needs more size (Apple, `fd378311ca9d79236d2ddad30a8d72ad`).
 
 **Sketch.**
@@ -611,7 +611,7 @@ The lower the contrast, the larger text must be (Cauz et al. 2024, `10.1007_s100
 - It fails below the contrast ratios WCAG sets for text and for non-text marks.
 - No clutter number and no new capture mode.
 
-**Why new.** Contrast audits read app views and clutter scores read design stills; none measures an editor's floating chips over a changing 3D scene as a test.
+**Why new.** Contrast audits read app views and attention heatmaps and clarity scores read design stills; none measures an editor's floating chips over a changing 3D scene as a test.
 
 **Prior art.** [Apple accessibility audits](https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app) (`143b84a6bdc643e8f0bb73eecb6d3cf1`); [Android Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376559) (`0c9ee0832bcd6ebed34b762516723194`); [Attention Insight](https://attentioninsight.com/attention-insight-figma-plugin/) (`89861d936d2cbca1a4a20012b40ef8ab`).
 
@@ -641,7 +641,7 @@ Showing what automation did helps awareness without adding load, while more text
 - Looking at the last one moves the watermark; a gesture no longer throws the list away.
 - Keep all and Undo all sit on the review, through the hand-back's own guard, never on the cue.
 
-**Why new.** Google Docs marks changes since you last viewed a document, and Figma compares a frame since you last viewed it; none returns an agent's hidden work in a 3D editor as one count and one walk.
+**Why new.** Google Docs flags a file someone updated since you last viewed it, and Figma compares a frame since you last viewed it; none returns an agent's hidden work in a 3D editor as one count and one walk.
 
 **Prior art.** [Google Docs, what changed](https://support.google.com/docs/answer/190843) (`54fb6673493ca320d3ebc03d8859f3ed`); [Figma compare changes](https://help.figma.com/hc/en-us/articles/15023193382935-Compare-changes-in-Dev-Mode) (`0109c0e70c96363cd966efc6fc828c96`); [VS Code review of agent edits](https://code.visualstudio.com/docs/agents/run/review-code-edits) (`66b63b61765b1692ff326f6a8c7ec892`).
 
@@ -742,14 +742,14 @@ Searched with `rg` in bevy_dark_factory, bevy_gooey and this repository's docs f
 Lines are at bevy_dark_factory origin/main `2ae918ea`, bevy_gooey origin/main `11e7339` and .github `c36ec39`.
 Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas are adopted.
 
-- `bevy_dark_factory/docs/ui/vision.md:22` — P2: regions do not overlap. — Chrome over the work costs little when it is half transparent or opaque and appears on demand (Harrison et al. 1995, `10.1145_215585.215669`; Bier et al. 1993, `10.1145_166117.166126`; Grossman et al. 2006, `10.1145_1124772.1124898`), and Blender's Region Overlap and Unity's overlays ship it (`95b10d309ba391978ff2895bb5069c6d`, `231434f711dd8581d20a06451e81eefd`).
+- `bevy_dark_factory/docs/ui/vision.md:22` — P2: regions do not overlap. — Picking from a half-transparent palette over the work is as fast as from an opaque one (Harrison et al. 1995, `10.1145_215585.215669`), tools that appear on demand take no permanent space (Bier et al. 1993, `10.1145_166117.166126`; Grossman et al. 2006, `10.1145_1124772.1124898`), and Blender's Region Overlap and Unity's overlays ship chrome over the view (`95b10d309ba391978ff2895bb5069c6d`, `231434f711dd8581d20a06451e81eefd`).
   The editor already floats the Art control and the look chip over the art (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:565-568`, `bevy_dark_factory/crates/bevy_dark_factory/src/follow.rs:555-627`), and the adopted note card is an overlay too.
   P2 could say that regions do not overlap and that a transient mark at an object may.
 - `bevy_dark_factory/docs/ui/vision.md:142` and `bevy_gooey/docs/guide/docks.md:62` — there are no floating windows. — This research agrees for windows; it argues for cards pinned at an object, which these lines do not forbid but a reader may take them to.
 - `bevy_dark_factory/docs/ui/vision.md:24` — P4: holding a modifier shows the badges, citing ExposeHK as Malacria, Bailly, Scarr, Cockburn et al. — The editor binds the badges to the letter K (`bevy_dark_factory/crates/bevy_dark_factory/src/keys.rs:1697-1698`), and ExposeHK's authors are Malacria, Bailly, Harrison, Cockburn and Gutwin (`10.1145_2470654.2470735`).
   Either P4 says a held key, or the editor moves the badges to a modifier as the study tested.
 - `bevy_gooey/docs/guide/shortcuts.md:49` — `ShortcutBadges` show while a modifier is held. — Same as P4: the Dark Factory's host binding is a letter key, so the toolkit's description is narrower than its use.
-- `bevy_dark_factory/docs/ui/vision.md:28` — P8 says where low-priority news goes (the status bar), not when anything may interrupt. — The cost of an interruption depends on when it lands: at a task boundary resumption is faster and frustration lower (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
+- `bevy_dark_factory/docs/ui/vision.md:28` — P8 says where low-priority news goes (the status bar), not when anything may interrupt. — The cost of an interruption depends on when it lands: resumption lag differs between task boundaries (Iqbal and Bailey 2006, `10.1145_1124772.1124882`), and holding notifications for a breakpoint lowered frustration and reaction time (Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
   The default hand-back modal opens the moment the agent asks (`bevy_dark_factory/crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`), and Look hides the status bar P8 names.
 - `bevy_dark_factory/docs/ui/vision.md:29` — P9: the UI says whether an agent is connected and what it is doing. — In Look the status band is folded (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:8-10`), and its agent light shows the self-test, not the Night Shift's work (`bevy_dark_factory/crates/bevy_dark_factory/src/terminal_agent.rs:576-584`).
   A cue in the field of view keeps awareness where a second screen loses it (Baudisch et al. 2002, `10.1145_503376.503423`), and an agent acting with no presence cues lowered people's awareness of it (Pu et al. 2025, `10.1145_3706598.3713357`).

@@ -252,7 +252,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Small text needs contrast and weight (reasoned, guideline and review).
   "If you use a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility." (Apple 2026, `fd378311ca9d79236d2ddad30a8d72ad`)
   "The lower the contrast, the larger the font-size needs to be." (Cauz et al. 2024, `10.1007_s10055-024-00949-6`)
-- Shipped editors sit between 18 and 26 px per control (measured from code): egui's interact height is 20 px, Blender's widget unit is 20 px at scale 1, the Bevy prototypes draw 18 px buttons and Fyrox 26 px icon buttons (pinned rows in Sources).
+- Shipped editors sit between 18 and 26 px per control (measured from code): egui's interact height is 20 px (`style.rs:1710` at `de7af55b`), Blender's widget unit is 20 px at scale 1 (`source/blender/windowmanager/intern/wm_window.cc:778-780` at `218c84a8`), the Bevy prototypes draw 18 px buttons (`bevy_toolbar/src/lib.rs:138` at `55723a3e`) and Fyrox 26 px wide icon buttons (`editor/src/scene_viewer/mod.rs:390` at `9ac26089`).
 - Handles in the viewport are hard to grab; one studio flipped the axes toward the camera rather than enlarge them, and Maya and Blender let a person resize the gizmo (reported, talk).
   "It can be hard to grab the correct gizmo axis" (Storm 2018, `eeba4fcbcc192cc20f027885b5c4037e`)
   "So no changes are necessary here at all." (Storm 2018, `eeba4fcbcc192cc20f027885b5c4037e`)

@@ -189,7 +189,8 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - An overlay's size made no measured difference to play; removing the readouts the main task needs impaired it (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
   "Performance and experience were impaired when these elements were removed." (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
-- Removing every overlay lowered experts' immersion and not novices' (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in player interviews, removal alone did not raise involvement (reasoned, qualitative study).
+- Removing the HUD from a shooter raised experts' immersion and left novices' about the same (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in interviews about another game, removal alone did not raise involvement (reasoned, qualitative study).
+  "However, with respect to higher levels of involvement, the removal of the HUD was seen to increase immersion for expert players." (Iacovides et al. 2015, `10.1145_2793107.2793120`)
   "The HUD may initially provide important information to players, but can later act as a barrier to deeper levels of involvement when the player has gained sufficient expertise to continue without it." (Iacovides et al. 2015, `10.1145_2793107.2793120`)
   "The data shows that removing the superimposed interface of Assassin’s Creed does not in and of itself positively affect the respondents’ sense of involvement." (Llanos and Jørgensen 2011, `10.26503_dl.v2011i1.514`)
 - Most people live in a small personal layer one click from the full one (measured, six-week field study, n=20).

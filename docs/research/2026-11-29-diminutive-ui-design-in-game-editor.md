@@ -392,7 +392,7 @@ Read at bevy_dark_factory origin/main `2ae918ea` through `git show`, and seen ru
 - A floor on the viewport already exists as layout data: `viewport_min_w` 420 and `workbench_floor_h` 420, beside the owner's 12 px divider (`crates/bevy_dark_factory/src/style/editor.yaml:97-108`).
 - The rules: P2 says regions do not overlap, work goes on while something loads, and a dialog is for a question only the user can answer (`docs/ui/vision.md:22`); P4 shows hotkey badges while a modifier is held (`docs/ui/vision.md:24`); P5 never reorders menus (`docs/ui/vision.md:25`); P8 sends low-priority progress to the status bar (`docs/ui/vision.md:28`); P9 keeps agent work visible (`docs/ui/vision.md:29`); P11 sets a 24 px target floor in compact density (`docs/ui/vision.md:31`).
 - Badges are shown while the letter **K** is held, not a modifier as P4 states (`crates/bevy_dark_factory/src/keys.rs:1697-1698`).
-- Compact density is the default skin for tools (`docs/ui/vision.md:184`); settings layer defaults, user and project files with live reload (`docs/ui/vision.md:167-175`).
+- The editor's shipped sheet is compact density, gooey's `Density::Compact` with `SkinPreset::Tool` (`docs/ui/vision.md:184`, `crates/bevy_dark_factory/tests/a_panels_inset_follows_the_skins_density.rs:114`); settings layer defaults, user and project files with live reload (`docs/ui/vision.md:167-175`).
 - Marks in fixed squares are 16 px atlas cells, and the atlas is full at 24 cells (`docs/ui/vision.md:261-272`).
 - The editor's own research gap names docking, inspectors and settings UIs as resting on industry guidance only (`docs/ui/vision.md:282`).
 - The editor follows the Night Shift: after an agent's change the camera eases to it, unless the person used the view in the last 2 s (`crates/bevy_dark_factory/src/follow.rs:57-63`).
@@ -447,7 +447,7 @@ An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_
 
 **Sketch.**
 
-- The editor already knows when a person is mid-gesture: `Following.working` and `busy` hold the camera follow back (`follow.rs:188-195`, `FOLLOW_IDLE_S` at `follow.rs:57-63`).
+- The editor already knows when a person is mid-gesture: `Following.working` and `busy` hold the camera follow back (`follow.rs:188-195`, `follow.rs:228-231`, `FOLLOW_IDLE_S` at `follow.rs:57-63`).
 - `editor_present` reads the same signal: while the person is busy, the hand-back is stored, and the modal opens on the first frame the person is idle.
 - The hold applies to the modal, the default path, as well as to the block.
 - The inline path asks whether the AGENT block is visible; a folded block hands the question to the modal.
@@ -501,7 +501,7 @@ Bigger toolbar buttons were faster in a lab study of 22, 30 and 38 px buttons (M
 
 **Recommended (owner, 2026-11-29).** Owner's annotation: none (Checkpoint D answered with the top seven, no annotations).
 
-**Problem.** In Look a note's ask sits in the folded Inspector (`ops_notes.rs:695-738`, `shell_view.rs:479-486`), and a write refused while agent writes are paused shows nowhere.
+**Problem.** In Look a note's ask sits in the folded Inspector's notes list (`editor.rs:4046-4055`, `editor.rs:7288-7308`, `shell_view.rs:479-486`), and a write refused while agent writes are paused shows nowhere.
 The band's agent light is the self-test (`terminal_agent.rs:576-584`), and the band is folded anyway.
 Each idea that wants a Look-time mark (a glyph, a card, a lease chip, a job chip) adds its own survivor, and together they rebuild the chrome the owner removed.
 
@@ -511,7 +511,7 @@ The salience of the AI's presence should match the significance of the action (P
 
 **Sketch.**
 
-- The look chip (`follow.rs:555-627`, top left, `follow.rs:1256`) is the one cue, with three states: changed (today's words), asking, refused.
+- The look chip (`follow.rs:555-627`, top left, `follow.rs:1227-1230`, `follow.rs:1258`) is the one cue, with three states: changed (today's words), asking, refused.
 - Asking covers a waiting note ask and a hand-back I1 is holding; refused covers a write refused under Pause agent writes.
 - At rest it is not spawned, following the spawn-on-demand convention (`follow.rs:1196-1201`).
 - Each state has its own word and shape, never colour alone, and it never pulses.
@@ -629,7 +629,7 @@ Showing what automation did helps awareness without adding load, while more text
 
 **Sketch.**
 
-- The project's session file keeps the oplog `seq` the person last looked at (`ops.rs:126-128`, `session.rs:22-27`).
+- The person's session file for the project, kept outside the repository, holds the oplog `seq` the person last looked at (`ops.rs:126-128`, `crates/bevy_dark_factory/src/session.rs:22-27`).
 - The I3 cue shows how many agent lines lie past it, from a full read, or as at least N when only the 64 KiB tail was read.
 - `Shift+Cmd+L` walks them oldest first, framing placements; operations with nothing to frame (terrain, carve, style) are named in the cue.
 - Looking at the last one moves the watermark; a gesture no longer throws the list away.
@@ -700,7 +700,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 
 Owner's annotation: none (not selected at Checkpoint D).
 
-**Problem.** The Night Shift can hide surfaces and cut sections with no oplog line and no status note (`ops_brp.rs:3486-3488`), and it can run Zen, whose status note Zen then folds.
+**Problem.** The Night Shift can hide surfaces and cut sections with no oplog line and no status note (`ops_brp.rs:3486-3488`, `ops_brp.rs:3524`), and it can run Zen, whose status note Zen then folds.
 A person finds terrain missing and nothing says why.
 
 **Mechanism and source.** Users must be able to hand tasks to agents but must never feel out of control (Shneiderman and Maes 1997, `10.1145_267505.267514`); hidden, non-default state costs hours (Price 2024, `d1318cd4497f89aab66ece47e4b798de`).

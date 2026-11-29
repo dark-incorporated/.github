@@ -138,7 +138,7 @@ It bends your rule that Look keeps only the Art control, though the chip already
 Evidence: measured in lab studies of peripheral cues, none with an agent in the same scene.
 Balance: trade-off: one cue in Look, against the empty screen you chose.
 
-<sub>Sources: research document, [I3. One Night Shift cue in Look](2026-11-29-diminutive-ui-design-in-game-editor.md#i3-one-night-shift-cue-in-look-the-look-chip-blank-at-rest-with-asking-and-refused); code `follow.rs:555-627`, `follow.rs:1196-1201`, `ops_notes.rs:695-738`, `shell_view.rs:479-486`, `shell_view.rs:558-561`; Baudisch et al. 2002, 10.1145/503376.503423; Maglio and Campbell 2000, 10.1145/332040.332438; Pu et al. 2025, 10.1145/3706598.3713357.</sub>
+<sub>Sources: research document, [I3. One Night Shift cue in Look](2026-11-29-diminutive-ui-design-in-game-editor.md#i3-one-night-shift-cue-in-look-the-look-chip-blank-at-rest-with-asking-and-refused); code `follow.rs:555-627`, `follow.rs:1196-1201`, `editor.rs:4046-4055`, `editor.rs:7288-7308`, `shell_view.rs:479-486`, `shell_view.rs:558-561`; Baudisch et al. 2002, 10.1145/503376.503423; Maglio and Campbell 2000, 10.1145/332040.332438; Pu et al. 2025, 10.1145/3706598.3713357.</sub>
 
 ## The Art share, net of what floats on it
 
@@ -325,4 +325,4 @@ Code locations at that commit, all under `crates/bevy_dark_factory/src/` unless 
 - `style/editor.yaml:97-108`: the room's floors and the 12 px divider.
 - `docs/ui/vision.md:22`, `:24`, `:31`: no overlapping regions, badges while a modifier is held, and the 24 px rule.
 - `keys.rs:1697-1698`: the badges are bound to K.
-- `ops.rs:126-128`, `session.rs:22-27`: the log's line numbers and the session file.
+- `ops.rs:126-128`, `session.rs:22-27`: the log's line numbers, and your session file, kept outside the repository.

@@ -201,9 +201,10 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "has led to the view that vision is usually limited by object spacing rather than size." (van den Berg et al. 2009, `10.1167_9.4.24`)
 - Clutter can be computed from a screenshot, so it can be watched like a regression (reasoned, measures validated on maps and object arrays; on photographs of scenes they explained little of the search time, Henderson et al. 2009).
   "Clutter is the state in which excess items, or their representation or organization, lead to a degradation of performance at some task." (Rosenholtz et al. 2007, `10.1167_7.2.17`)
-- Half-transparent chrome over content costs about as little as opaque chrome; very transparent chrome fails (measured, lab study).
+- Half-transparent chrome over content costs about as little as opaque chrome in most conditions, though opaque was fastest overall; very transparent chrome fails (measured, lab study).
   "In most cases transparency levels of 50% and 0% (opaque) seem to work about equally well, independent of icon type or background." (Harrison et al. 1995, `10.1145_215585.215669`)
   "Given the response time and error rates combined, 90% (highly transparent) palettes seem unusable." (Harrison et al. 1995, `10.1145_215585.215669`)
+  "For overall response time performance per transparency level (across all data points), the groupings were: 90% + 75% (slowest), 50%, and 0% (opaque - fastest)." (Harrison et al. 1995, `10.1145_215585.215669`)
 - Hiding the commands hides them from beginners (reasoned, review).
   "the corollary of making novice functionality visible is that expert functions are often suppressed, thus reducing the likelihood that they will be discovered" (Cockburn et al. 2014, `10.1145_2659796`)
 - Vendors ship two levels of hiding, each with a visible way back (reported, vendor docs).
@@ -606,7 +607,7 @@ If the owner picks the person first, a project layer that states a layout for th
 **Problem.** The Art control and the look chip float over whatever the map draws (`shell_view.rs:565-568`, `follow.rs:1256`), and I3, I8 and point-and-note's card add more.
 Both chips carry a backing today (`shell_view.rs:586-590`, `follow.rs:1261`), but nothing checks that a chip stays readable over bright and dark art at every text size.
 
-**Mechanism and source.** Picking from a half-transparent palette over content is about as fast as from an opaque one, and a very transparent palette fails (Harrison et al. 1995, `10.1145_215585.215669`).
+**Mechanism and source.** Picking from a half-transparent palette over content was in most conditions about as fast as from an opaque one, and a very transparent palette fails (Harrison et al. 1995, `10.1145_215585.215669`).
 The lower the contrast, the larger text must be (Cauz et al. 2024, `10.1007_s10055-024-00949-6`), and thin type needs more size (Apple, `fd378311ca9d79236d2ddad30a8d72ad`).
 
 **Sketch.**
@@ -747,7 +748,7 @@ Searched with `rg` in bevy_dark_factory, bevy_gooey and this repository's docs f
 Lines are at bevy_dark_factory origin/main `2ae918ea`, bevy_gooey origin/main `11e7339` and .github `c36ec39`.
 Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas are adopted.
 
-- `bevy_dark_factory/docs/ui/vision.md:22` — P2: regions do not overlap. — Picking from a half-transparent palette over the work is as fast as from an opaque one (Harrison et al. 1995, `10.1145_215585.215669`), tools that appear on demand take no permanent space (Bier et al. 1993, `10.1145_166117.166126`; Grossman et al. 2006, `10.1145_1124772.1124898`), and Blender's Region Overlap and Unity's overlays ship chrome over the view (`95b10d309ba391978ff2895bb5069c6d`, `231434f711dd8581d20a06451e81eefd`).
+- `bevy_dark_factory/docs/ui/vision.md:22` — P2: regions do not overlap. — Picking from a half-transparent palette over the work was in most conditions about as fast as from an opaque one (Harrison et al. 1995, `10.1145_215585.215669`), tools that appear on demand take no permanent space (Bier et al. 1993, `10.1145_166117.166126`; Grossman et al. 2006, `10.1145_1124772.1124898`), and Blender's Region Overlap and Unity's overlays ship chrome over the view (`95b10d309ba391978ff2895bb5069c6d`, `231434f711dd8581d20a06451e81eefd`).
   The editor already floats the Art control and the look chip over the art (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:565-568`, `bevy_dark_factory/crates/bevy_dark_factory/src/follow.rs:555-627`), and the adopted note card is an overlay too.
   P2 could say that regions do not overlap and that a transient mark at an object may.
 - `bevy_dark_factory/docs/ui/vision.md:142` and `bevy_gooey/docs/guide/docks.md:62` — there are no floating windows. — This research agrees for windows; it argues for cards pinned at an object, which these lines do not forbid but a reader may take them to.

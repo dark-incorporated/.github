@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
+home-still synthesis: store `syntheses`, `cf769641-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `94fc537d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, `288cf4ec-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh` and `0b39ceef-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, all saved before later review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question
@@ -176,7 +176,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 
 ### RQ1 Screen budget
 
-- A separate view costs time even when the pixels are the same, and the authors saw the cost in the glances between views (measured, two lab studies; the cause observed, not measured).
+- A separate view costs time even when the pixels are the same, and the authors saw the cost in the glances between views (measured, two lab studies; the cause is the authors' reading, so reasoned).
   "In the map task, task completion took 39% longer when subjects used the z+p interface and 27% longer when they used the o+d interface." (Baudisch et al. 2002, `10.1145_503376.503423`)
   "the switching effort between the two views seemed to be the major factor influencing the f+c interface performance advantage over o+d." (Baudisch et al. 2002, `10.1145_503376.503423`)
 - A standing second view costs room, and the standard remedy is a toggle the person controls (reasoned, review of lab studies).
@@ -288,10 +288,10 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "with completion rates of 10% for Help and 70% for ToolClip" (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "In this session, the completion rates were closer." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Just like traditional tooltips, ToolClips fade in when the cursor dwells over an associated visual user interface component for 400ms, providing a low transaction cost." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
-- Transient help must not cover the work it explains (reasoned and observed).
+- Transient help must not cover the work it explains (reasoned; readers in one study said so).
   "A contextual help system should not persistently occlude the user's working data, as users may want to visually compare provided examples to their own work [20]." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Readers reported that these tooltips occluded text that they wished to see (T4, T6, E7) without providing much value beyond the first definition (T1, T4-6)." (Fok et al. 2021, `10.1145_3411764.3445648`)
-- Showing what a control will change, only where it will change, cuts clicks but not time (measured, online study, n=94).
+- Showing what a control will change, only where it will change, cut clicks while completion times tended to rise, with people told to use as few clicks as possible (measured, online study, n=94).
   "In our evaluation, we found that users require less clicks to achieve tasks and are more confident about their actions when feedforward information was available." (Coppers et al. 2019, `10.1145_3331162`)
   "Completion times, on the other hand, tend to increase in the condition with the feedforward layer." (Coppers et al. 2019, `10.1145_3331162`)
 - Contextual commands are near the work but hard to discover (reasoned).
@@ -452,7 +452,7 @@ With the block answer on, the inline test checks that the block exists, not that
 
 **Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, by the earlier studies Iqbal and Bailey 2006 cite, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
 A message relevant to the current activity should come at a medium or fine breakpoint, between the smaller units of the task, rather than wait for a coarse one (Iqbal and Bailey 2008).
-An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help lost most people once it came sooner, offered more and dropped its guiding prompts (Chen et al. 2025, `10.1145_3706598.3714002`).
+An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and fewer than half of people preferred proactive help once it came sooner, offered more and dropped its guiding prompts (Chen et al. 2025, `10.1145_3706598.3714002`).
 
 **Sketch.**
 
@@ -575,7 +575,7 @@ A person who opens the terminal for a task drops the Art share from 41% to 29% a
 The project's layout replaces the person's whole when both state one (`settings.rs:914-919`), which no recorded decision chose.
 
 **Mechanism and source.** Most people lived in a small personal interface one click from the full one, and the toggle rated 4.5 out of 5 (McGrenere et al. 2002, `10.1145_503376.503406`).
-The adaptable menu beat both adaptive ones on time and satisfaction (Park et al. 2007, `10.1016_j.ergon.2007.04.006`), and machine-initiated changes trouble users (Shneiderman 2003, `10.1145_957205.957206`).
+The adaptable menu beat both adaptive ones on time and satisfaction, and three in four users found the adaptive split menu confusing once the selection frequencies changed (Park et al. 2007, `10.1016_j.ergon.2007.04.006`); machine-initiated changes seem to trouble users (Shneiderman 2003, `10.1145_957205.957206`).
 People seldom keep a customisation up to date, so saving must be cheap (Bunt et al. 2004, `10.1145_964442.964465`).
 
 **Sketch.**
@@ -663,7 +663,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 The stack position from `H` goes to the status line, also folded, and the gold marker is drawn for a locked target only (`editor.rs:17525-17541`).
 
 **Mechanism and source.** ToolClips fade in after a 400 ms dwell, a low transaction cost (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`).
-Showing what a control will change, where it will change, cut clicks though not time (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
+Showing what a control will change, where it will change, cut clicks while completion times tended to rise (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
 
 **Sketch.**
 
@@ -760,7 +760,7 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - `bevy_dark_factory/docs/ui/vision.md:31` — P11: a target is at least 24 px in compact density. — The cost of a small target is set by its smaller side (MacKenzie and Buxton 1992, `10.1145_142750.142794`) and by its angle at the eye, not its pixels (Song et al. 2012, `10.1080_10447318.2011.618096`); WCAG passes a smaller target with enough spacing (`0bc2230aa56987d4f2ad05e2786068a2`).
   The owner's own divider is 12 px (`bevy_dark_factory/crates/bevy_dark_factory/src/style/editor.yaml:105`), so the rule already has an unstated exception.
 - `bevy_gooey/docs/guide/skins.md:50` — compact density caps the least target at 24 px, called WCAG 2.2 SC 2.5.8's own floor. — In WCAG, 24 px is the size that needs no spacing check, not a floor; smaller targets pass with spacing or when essential (`0bc2230aa56987d4f2ad05e2786068a2`).
-- `bevy_dark_factory/crates/bevy_dark_factory/src/settings.rs:914-919` — a project's layout replaces the person's whole. — The adaptable menu beat the adaptive ones, and machine-initiated changes trouble users (Park et al. 2007, `10.1016_j.ergon.2007.04.006`; Shneiderman 2003, `10.1145_957205.957206`); people want to reshape the chrome themselves (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`).
+- `bevy_dark_factory/crates/bevy_dark_factory/src/settings.rs:914-919` — a project's layout replaces the person's whole. — The adaptable menu beat the adaptive ones, three in four users found the adaptive split menu confusing once selection frequencies changed, and machine-initiated changes seem to trouble users (Park et al. 2007, `10.1016_j.ergon.2007.04.006`; Shneiderman 2003, `10.1145_957205.957206`); people prefer interfaces they adapt themselves, by the studies one systems paper cites (Stuerzlinger et al. 2006, `10.1145_1166253.1166301`).
 - `bevy_dark_factory/docs/ui/vision.md:282` — docking, inspectors and settings rest on industry guidance only, with no indexed papers. — Partly out of date: this research reads ORC layout (`10.1145_3290605.3300643`), multi-layer and personal interfaces (`10.1145_957205.957206`, `10.1145_503376.503406`) and constant information density (`10.1145_948496.948505`).
 - `.github/docs/EDITOR-DESIGN.md:12` — the note card is non-modal and Zen keeps it. — Supported, not contradicted: it is the one adopted rule that already lets a transient card outlive Look.
 

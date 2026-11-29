@@ -108,6 +108,9 @@ Candidates are scored 0 to 2 on each of five items, and the highest total wins, 
 
 Scripted stills from [`art/diagrams.py`](art/diagrams.py) follow the same subsets, and their README caption says "schematic".
 
+Concept images in research guides are figures, not art: they come from [`art/guide_figure.py`](art/guide_figure.py) through OpenRouter, are snapped to one subset like every scripted image (§3), carry a CONCEPT band, and their caption names the model.
+The pick rubric does not apply to them, because a concept image of an interface has to carry its words.
+
 ## 5. Captions and alt text
 
 - **Alt text says what happens**, in one sentence, and never merely repeats the caption: "Walkers steer around each other through a gate, then rejoin the path".

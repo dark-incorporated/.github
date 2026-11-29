@@ -29,6 +29,7 @@ A document here that ends without a decision is a note, not research — say so 
 
 `/dark-inc-feature-research [--quick|--deep|--exhaustive] <subject | S-nnn>` researches one subject for the Dark Factory with the home-still corpus and the open web, and invents design ideas from it: it writes a findings-and-proposals document here and saves a cited synthesis in home-still.
 `/dark-inc-feature-backlog <doc>` adopts that document's recommended ideas: it files them as issues in the repositories that own the work, appends a `## Decision` to the document, updates `docs/EDITOR-DESIGN.md` (made on the first adoption) and the reference documents, and fixes the guidance they make stale across the family.
+The research command also writes an explanatory guide beside each document, `<stem>.guide.md` with its figures in `media/<stem>/`: what the decision is, why, and where it fits, for a reader who did not run the research; `/dark-inc-feature-research --guide <doc>` writes one for a document that has none, following the skill [`dark-inc-research-guide`](../../.omp/skills/dark-inc-research-guide/SKILL.md).
 Both commands live in [`.omp/commands/`](../../.omp/commands/), run from `~/dark-incorporated/.github`, and deliver through a worktree and a pull request.
 The owner's seed ideas live in [`ideas.md`](ideas.md).
 

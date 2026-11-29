@@ -1,6 +1,6 @@
 ---
-description: Research one subject for the Dark Factory with the home-still corpus and the open web, then invent new design ideas for the agentic editor. Pulls new sources, reads and cites them, synthesises, ideates through parallel lenses, has the ideas attacked and checked for prior art, and lands a cited research document in dark-incorporated/.github as a pull request. Interactive, one subject per run.
-argument-hint: "[--quick|--deep|--exhaustive] <subject text | seed id S-nnn>"
+description: Research one subject for the Dark Factory with the home-still corpus and the open web, then invent new design ideas for the agentic editor. Pulls new sources, reads and cites them, synthesises, ideates through parallel lenses, has the ideas attacked and checked for prior art, and lands a cited research document and an explanatory guide to it in dark-incorporated/.github as a pull request. Interactive, one subject per run; --guide writes the guide for an existing document.
+argument-hint: "[--quick|--deep|--exhaustive] <subject text | seed id S-nnn> | --guide docs/research/<file>.md"
 disable-model-invocation: true
 ---
 
@@ -8,8 +8,8 @@ disable-model-invocation: true
 
 You research one subject for the Dark Factory (`bevy_dark_factory`, the editor where a person and the Night Shift build a game's world) and invent new design ideas from what you learn.
 The ideas are the main deliverable; the reading exists to make them better than what anyone would think of alone.
-The owner runs this command and answers four checkpoints; each checkpoint is one `ask` form, and an unanswered form means the draft you showed stands.
-The result is one research document in `dark-incorporated/.github/docs/research/`, one home-still synthesis, and one pull request.
+The owner runs this command and answers five checkpoints; each checkpoint is one `ask` form, and an unanswered form means the draft you showed stands.
+The result is one research document in `dark-incorporated/.github/docs/research/`, one explanatory guide to it with its figures, one home-still synthesis, and one pull request.
 It decides nothing: `/dark-inc-feature-backlog` adopts ideas from it later.
 
 Arguments: `$ARGUMENTS`
@@ -21,6 +21,10 @@ Parse `$ARGUMENTS`: an optional first token `--quick`, `--deep` or `--exhaustive
 A subject matching `^S-\d{3}$` is a seed: read that row of `docs/research/ideas.md` and research its **Idea** text; when the row is missing, stop and say so.
 An empty subject: `ask` the owner for one, and offer every seed whose Status is `open` as an option.
 Derive `<slug>` from the subject: lower case, words joined by `-`, at most six words.
+
+`--guide docs/research/<file>.md` runs only §11 and §12, for a document that has no guide yet: the file must exist on origin/main or on an open research pull request's branch, or the run stops and says so.
+When the document's research pull request is open, work in a worktree of its branch (`git -C ~/dark-incorporated/.github worktree add /tmp/dark-incorporated/.github-guide-<stem> <branch>`) and the guide joins that pull request; otherwise make the branch `guide/<stem>` from origin/main in the same path.
+`<stem>` is the document's file name without `.md`.
 
 ## 1. Depth tiers
 
@@ -190,7 +194,7 @@ A lost worktree comes back with `git worktree prune`, then `git worktree add /tm
 
 Write `docs/research/<YYYY-MM-DD>-<slug>.md` in it, with exactly these sections, in this order:
 
-1. The title, then `Written <date> at .github commit <sha>. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.`, then the tier, the seed id if there is one, and the home-still synthesis `doc_id` (filled in by §10).
+1. The title, then `Written <date> at .github commit <sha>. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.`, then the tier, the seed id if there is one, the home-still synthesis `doc_id` (filled in by §10), and `Guide: [<stem>.guide.md](<stem>.guide.md)` (filled in by §11).
 2. `## The question`: the question in one sentence, then the research questions.
 3. `## Sources`: a table of source, kind, where from (`doc_id`, DOI or URL), confidence (read, reported or unread) and its relevance. The source column names the system or the authors and year; the relevance is at most 20 words and starts with the research questions it serves (`RQ1, RQ3:`). Then the lists `Acquired, not yet read` and `Could not obtain`, each item with its reason.
 4. `## What the sources say`: per research question, with cited quotes, every claim labelled measured or reasoned.
@@ -207,7 +211,7 @@ Write one sentence per line, with no hard wraps.
 Add one line under `## Documents` in `docs/research/README.md`:
 
 ```markdown
-- [`<file>`](<file>): <question>. **Findings and proposals**; <n> ideas, <k> recommended.
+- [`<file>`](<file>): <question>. **Findings and proposals**; <n> ideas, <k> recommended; [guide](<stem>.guide.md).
 ```
 
 If the subject was a seed, set that row's **Status** in `docs/research/ideas.md` to `researched` and put a link to the document under **Research**.
@@ -226,21 +230,45 @@ A refusal names the bad citation: fix that quote through `cite` and retry once.
 Refused again: stop and report; the document is never committed with a broken citation.
 Put the returned `doc_id` in the document's header.
 
-## 11. Deliver
+## 11. Write the guide
+
+Read the skill `dark-inc-research-guide` (`.omp/skills/dark-inc-research-guide/SKILL.md` in this repository) whole, and follow it.
+It writes `docs/research/<stem>.guide.md` and `docs/research/media/<stem>/` in this run's worktree, so the guide ships in the same pull request as the document, and its raster figures come from `art/guide_figure.py`.
+A guide has all four kinds of figure: mermaid, hand-written SVG, annotated stills of the running editor, and labelled OpenRouter concept images.
+
+The stills need the running editor.
+When it cannot be built, started or reached, stop and tell the owner what failed: no still is drawn by hand or generated in its place.
+Ask, in one `ask` form, whether to deliver the document now (§12, with the guide's line left out) and write the guide later with `--guide`, or to wait while the editor is fixed.
+
+**Checkpoint E: the guide.**
+After the stills are captured and `figures.json` is written, and before any concept image is generated, one `ask` form with:
+
+- the outline: each section with its one-line content, in an editable textarea;
+- the figure list: name, kind, and the one idea each shows, with the rendered stills as images;
+- each concept's model and prompt, the prompt in an editable textarea, and its estimated cost;
+- the concept budget as a number field, preset to $1; at most $3.
+
+The answers replace your drafts.
+Then generate, render, `--check`, write the guide and self-review, as the skill says.
+Commit and push the guide and its media directory as soon as `--check` passes.
+
+## 12. Deliver
 
 In the worktree, commit through the eval `commit` namespace, never `git add` or `git commit`, so only this run's lines go in:
 
 ```python
 d = await commit.draft(repo="/tmp/dark-incorporated/.github-research-<slug>")
-await d.commit("research(<slug>): <the question, at most 60 characters>", ["<tier; sources read; ideas recommended>"])
+await d.commit("research(<slug>): <the question, at most 60 characters>", ["<tier; sources read; ideas recommended; the guide and its figures>"])
 ```
 
 ```sh
 git -C /tmp/dark-incorporated/.github-research-<slug> push -u origin research/<YYYY-MM-DD>-<slug>
-gh pr create -R dark-incorporated/.github --title "Research: <the question>" --body "<summary; the recommended ideas; Next: /dark-inc-feature-backlog docs/research/<file>>"
+gh pr create -R dark-incorporated/.github --title "Research: <the question>" --body "<summary; the recommended ideas; the guide and its figures; Next: /dark-inc-feature-backlog docs/research/<file>>"
 ```
 
-Report to the owner: the pull request's URL, the document's path, the synthesis `doc_id`, the counts (acquired, read, unread), and the recommended ideas.
+In `--guide` mode the worktree is `/tmp/dark-incorporated/.github-guide-<stem>` and the commit subject is `guide(<stem>): <the question, at most 60 characters>`; on an open research pull request's branch, push and add the guide to that pull request's body with `gh pr edit`, and otherwise push `guide/<stem>` and open a pull request titled `Guide: <the question>`.
+
+Report to the owner: the pull request's URL, the document's path, the guide's path, the synthesis `doc_id`, the counts (acquired, read, unread), the recommended ideas, the guide's figures by kind, and what the concept images cost (the sum of `media/<stem>/sources/ledger.jsonl`).
 The worktree stays until the pull request merges.
 
 ## Rules
@@ -248,7 +276,9 @@ The worktree stays until the pull request merges.
 - Never edit a `~/dark-incorporated/<repo>` clone: every write goes to the research worktree, `local://`, or home-still.
 - Never add a row to `docs/research/ideas.md` or edit its **Idea** column.
 - Never present a quote that `cite` refused.
+- Never present a concept image without its CONCEPT band and its caption.
+- Never draw or generate a still: a still is a capture of the running editor.
 - Never call an idea new without the prior-art search behind it.
-- Never edit an older research document.
+- Never edit an older research document, except to add its `Guide:` link in `--guide` mode.
 - One sentence per line in markdown.
 - A failed tool call is retried once, then recorded under `## Method and limits`.

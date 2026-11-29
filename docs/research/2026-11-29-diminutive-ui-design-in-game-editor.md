@@ -189,21 +189,21 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - How big a game's overlay is barely mattered; what it carried did (measured, four experiments with commercial games).
   "The results did not show an effect of HUD size on players’ performance, regardless of their expertise" (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
   "Performance and experience were impaired when these elements were removed." (Caroux et al. 2023, `10.1080_0144929x.2022.2081609`)
-- Removing every overlay helped experts and not novices (measured, n=24, interaction p=.051).
+- Removing every overlay lowered experts' immersion and not novices' (measured, n=24, between-subjects; the interaction only approached significance, p=.051); in player interviews, removal alone did not raise involvement (reasoned, qualitative study).
   "The HUD may initially provide important information to players, but can later act as a barrier to deeper levels of involvement when the player has gained sufficient expertise to continue without it." (Iacovides et al. 2015, `10.1145_2793107.2793120`)
   "The data shows that removing the superimposed interface of Assassin’s Creed does not in and of itself positively affect the respondents’ sense of involvement." (Llanos and Jørgensen 2011, `10.26503_dl.v2011i1.514`)
 - Most people live in a small personal layer one click from the full one (measured, six-week field study, n=20).
   "During the four weeks that MSWord Personal was used, 14 out of 19 participants spent 50% or more of their word processing time in their Personal Interface" (McGrenere et al. 2002, `10.1145_503376.503406`)
   "The toggling mechanism had a mean rating of 4.5 out of 5 for its ease of use, indicating that a toggle is an effective way to switch between more than one interface." (McGrenere et al. 2002, `10.1145_503376.503406`)
-- Clutter is a real cost but a small one, and spacing matters more than size (measured, lab search tasks).
+- Clutter is a real cost but a small one (measured, lab search task in photographs, n=16), and crowding research holds that vision is limited by spacing more than by size (reasoned, a model paper's literature summary).
   "The influence of clutter in the present experiment, though statistically significant, generally accounted for a relatively small amount of the variance in each of the measures of search." (Henderson et al. 2009, `10.1167_9.1.32`)
   "has led to the view that vision is usually limited by object spacing rather than size." (van den Berg et al. 2009, `10.1167_9.4.24`)
-- Clutter can be computed from a screenshot, so it can be watched like a regression (reasoned, measures validated on maps and photographs).
+- Clutter can be computed from a screenshot, so it can be watched like a regression (reasoned, measures validated on maps and object arrays; on photographs of scenes they explained little of the search time, Henderson et al. 2009).
   "Clutter is the state in which excess items, or their representation or organization, lead to a degradation of performance at some task." (Rosenholtz et al. 2007, `10.1167_7.2.17`)
 - Half-transparent chrome over content costs about as little as opaque chrome; very transparent chrome fails (measured, lab study).
   "In most cases transparency levels of 50% and 0% (opaque) seem to work about equally well, independent of icon type or background." (Harrison et al. 1995, `10.1145_215585.215669`)
   "Given the response time and error rates combined, 90% (highly transparent) palettes seem unusable." (Harrison et al. 1995, `10.1145_215585.215669`)
-- Hiding the commands hides them from beginners (reasoned, a game-tools book and a review).
+- Hiding the commands hides them from beginners (reasoned, review).
   "the corollary of making novice functionality visible is that expert functions are often suppressed, thus reducing the likelihood that they will be discovered" (Cockburn et al. 2014, `10.1145_2659796`)
 - Vendors ship two levels of hiding, each with a visible way back (reported, vendor docs).
   "A hidden region leaves a little arrow sign." (Blender Foundation 2026, `abe52834aeb957cad9a3fcf6cb7b5936`)
@@ -231,7 +231,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Bigger toolbar buttons were faster, and compact grids beat spread-out ones (measured, 22, 30 and 38 px buttons).
   "They clearly show that the bigger the target stimuli are, the shorter acquisition times are obtained." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
   "As for the layout variable, the efficiency results showed the superiority of more compact arrangements (e.g., squares) over the more dispersed layouts." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
-- A control can be drawn small and hit large (measured, several lab studies).
+- A control can be drawn small and hit large (measured, two lab studies; reported, Material guideline).
   "The overall mean movement times were 1.250 seconds for the point cursor and 0.879 seconds for the bubble cursor." (Grossman and Balakrishnan 2005, `10.1145_1054972.1055012`)
   "DynaSpot provides an average speed-up of 18% over a conventional point cursor" (Chapuis et al. 2009, `10.1145_1518701.1518911`)
   "For example, an icon may appear to be 24 x 24dp, but the padding surrounding it comprises the full 48 x 48dp touch target." (Google 2026, `93068ee45e4d13413160ebe02efb18f9`)
@@ -253,14 +253,15 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "If you use a custom font with a thin weight, aim for larger than the recommended sizes to increase legibility." (Apple 2026, `fd378311ca9d79236d2ddad30a8d72ad`)
   "The lower the contrast, the larger the font-size needs to be." (Cauz et al. 2024, `10.1007_s10055-024-00949-6`)
 - Shipped editors sit between 18 and 26 px per control (measured from code): egui's interact height is 20 px, Blender's widget unit is 20 px at scale 1, the Bevy prototypes draw 18 px buttons and Fyrox 26 px icon buttons (pinned rows in Sources).
-- Handles in the viewport are hard to grab and grew bigger in practice (reported, talk).
+- Handles in the viewport are hard to grab; one studio flipped the axes toward the camera rather than enlarge them, and Maya and Blender let a person resize the gizmo (reported, talk).
   "It can be hard to grab the correct gizmo axis" (Storm 2018, `eeba4fcbcc192cc20f027885b5c4037e`)
+  "So no changes are necessary here at all." (Storm 2018, `eeba4fcbcc192cc20f027885b5c4037e`)
 - A rarely wanted, harmful target may be small on purpose (reasoned, game-tools book).
   "By comparison, the close button for a sequence is only a few pixels across, making it difficult to click by accident." (Lightbown 2015, `lightbown_designing_ux_of_game_dev_tools_2015`)
 
 ### RQ3 On demand
 
-- Menus that appear on demand cost no standing room (reasoned, review and lab system).
+- Menus that appear on demand cost no standing room (reasoned, review and field study).
   "Menus do not require permanent screen space because they appear on demand and are closed immediately after the selection of an item." (Bailly et al. 2017, `10.1145_3002171`)
   "A user is not delayed by the display of the menu, and a mark obscures very little of the screen." (Kurtenbach and Buxton 1994, `10.1145_191666.191759`)
 - A learnt mark is several times faster than the same menu, and people drift to marks with use (measured, field study).
@@ -282,14 +283,16 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "Overall movement times were 2.19s for Icon, and 1.76s for Hover Widget." (Grossman et al. 2006, `10.1145_1124772.1124898`)
   "The data shows that users have the ability to maintain their focus of attention on the grid while activating the Hover Widget, while selecting the icon causes divided attention." (Grossman et al. 2006, `10.1145_1124772.1124898`)
   "The error rate was 5.6% with the Hover Widgets, and 1.3% with the icon." (Grossman et al. 2006, `10.1145_1124772.1124898`)
-- A tooltip that grows into help raised task completion sevenfold (measured, lab study with novices).
+- A tooltip that grows into help raised first-session task completion sevenfold; a week later, against help rewritten to match it, the gap was smaller and not significant (measured, lab study with novices).
   "with completion rates of 10% for Help and 70% for ToolClip" (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
+  "In this session, the completion rates were closer." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Just like traditional tooltips, ToolClips fade in when the cursor dwells over an associated visual user interface component for 400ms, providing a low transaction cost." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
 - Transient help must not cover the work it explains (reasoned and observed).
   "A contextual help system should not persistently occlude the user's working data, as users may want to visually compare provided examples to their own work [20]." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Readers reported that these tooltips occluded text that they wished to see (T4, T6, E7) without providing much value beyond the first definition (T1, T4-6)." (Fok et al. 2021, `10.1145_3411764.3445648`)
-- Showing what a control will change, only where it will change, cuts clicks (measured, lab study).
+- Showing what a control will change, only where it will change, cuts clicks but not time (measured, online study, n=94).
   "In our evaluation, we found that users require less clicks to achieve tasks and are more confident about their actions when feedforward information was available." (Coppers et al. 2019, `10.1145_3331162`)
+  "Completion times, on the other hand, tend to increase in the condition with the feedforward layer." (Coppers et al. 2019, `10.1145_3331162`)
 - Contextual commands are near the work but hard to discover (reasoned).
   "Contextual menus have a small spatial offset and are therefore more efficient than toolbars and menu bars." (Beaudouin-Lafon 2000, `10.1145_332040.332473`)
   "Because contextual menus are not always visible, they are difficult to discover for beginners." (Lightbown 2015, `lightbown_designing_ux_of_game_dev_tools_2015`)
@@ -308,9 +311,9 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 - Motion is the expensive part of a peripheral display (measured, three experiments).
   "Taken together, these results demonstrate that motion of a scrolling display dominates performance on concurrent tasks." (Maglio and Campbell 2000, `10.1145_332040.332438`)
   "Motion or animation (when used) should not be continuous." (Maglio and Campbell 2000, `10.1145_332040.332438`)
-- Show what is relevant to the task in a form that is read at a glance (measured, lab study).
+- Show what is relevant to the task (measured, an earlier lab study a thesis proposal reports); a form read at a glance is that proposal's next study, not yet measured (reasoned).
   "Results show that task-relevant information gives the most benefit and that task-relevant information plus change detection adds slightly more benefit." (Matthews 2006, `10.1145_1142405.1142457`)
-- Interrupting at random costs time and errors; waiting for a break pays (measured, lab studies).
+- Interrupting at random costs time and errors, by the count of earlier studies Iqbal and Bailey 2006 cite; waiting for a break pays (measured, lab studies and field logs of busy states).
   "interrupting tasks at random moments can cause users to take up to 30% longer to resume the tasks, commit up to twice the errors" (Iqbal and Bailey 2006, `10.1145_1124772.1124882`)
   "Results showed that scheduling notifications at breakpoints reduces frustration and reaction time relative to delivering them immediately." (Iqbal and Bailey 2008, `10.1145_1357054.1357070`)
   "For Scheduled notifications that were delivered, the mean deferral time (the time from when they were generated to when they were delivered) was 88.6s (S.D. 139.3s)." (Iqbal and Bailey 2008, `10.1145_1357054.1357070`)
@@ -319,8 +322,10 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "The key implication of these results is that notifications deemed relevant to the ongoing activity should be scheduled at Medium or Fine, while notifications of general interest should be scheduled at Coarse." (Iqbal and Bailey 2008, `10.1145_1357054.1357070`)
 - An agent should model attention and defer what can wait (reasoned, principles).
   "Agents should employ models of the attention of users and consider the costs and benefits of deferring action to a time when action will be less distracting." (Horvitz 1999, `10.1145_302979.303030`)
-- Proactive AI help divides people, and timing decides it (measured, lab studies).
+- Most people wanted proactive AI help, but under half once it came sooner, offered more and dropped its guiding prompts (measured, online study); its salience should match the action (reasoned, in-person study).
   "less than half of participants (47%) in the Persistent Suggest proactive condition preferred having the proactive assistant." (Chen et al. 2025, `10.1145_3706598.3714002`)
+  "We find that the vast majority of participants prefer the proactive variant over the baseline for both the Suggest and Suggest and Preview proactive assistants (90% and 80% of participants respectively)." (Chen et al. 2025, `10.1145_3706598.3714002`)
+  "reducing the amount of time that an assistant waits to provide a suggestion (from 20 seconds to 5 seconds), increasing the number of suggestions shown (from 3 to 5), and removing guiding prompts." (Chen et al. 2025, `10.1145_3706598.3714002`)
   "participants reported that the salience of the AI presence should match the significance of the action" (Pu et al. 2025, `10.1145_3706598.3713357`)
 - Showing what the agent does helps awareness without adding load, but text adds reading (measured, systematic review).
   "Our data suggests a promising effect of automation transparency on Situation Awareness and operator performance, without the cost of added mental workload" (van de Merwe et al. 2024, `10.1177_00187208221077804`)
@@ -344,7 +349,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "machine initiated changes to user interface features seem to be troubling to users." (Shneiderman 2003, `10.1145_957205.957206`)
   "The results showed that the adaptable menu was the best in terms of both performance and satisfaction." (Park et al. 2007, `10.1016_j.ergon.2007.04.006`)
   "three-fourths of the subjects (75%) complained that it was confusing when the selection frequency changed" (Park et al. 2007, `10.1016_j.ergon.2007.04.006`)
-- Yet people rarely customise (reported in a review; measured in a field study).
+- Yet people seldom keep a customisation up to date: in a field study they added functions but never removed any (measured, field study), and one paper states, citing others, that people rarely customise at all (reasoned).
   "Furthermore, even when given the opportunity, people do not customize [50,63,65], and even more rarely re-customize as their work habits change [52]." (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`)
   "in the field study, users never removed functions from their Personal Interfaces and those users who adopted the As You Go strategy often had trouble continuing to customize as the study progressed." (Bunt et al. 2004, `10.1145_964442.964465`)
 - People may not notice an adaptation at all (measured, field study).
@@ -354,10 +359,11 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "In row 5, we observe that users are also significantly faster (W(22)=4.17, p=.0003) in Control condition (μ=3.40, σ=1.07) than in Cloud condition with low prediction (P–: μ=5.60, σ=1.65)." (Vanderdonckt et al. 2018, `10.1145_3172944.3172975`)
 - Automatic changes cause a performance dip while the person learns them (reasoned, review).
   "automatic adaptations are likely to cause a temporary performance dip (Section 5) due to the need for the user to identify and comprehend the interface adaptation." (Cockburn et al. 2014, `10.1145_2659796`)
-- Reduced layers speed learning when they keep the real layout (measured, lab study).
+- A reduced layer built from the real system speeds learning (measured, lab study, n=12); layers for novices and experts are proposed beyond that (reasoned, essay).
+  "Training wheels users took an average of 92 minutes to complete the letter-typing task; complete system users took 116 minutes." (Carroll and Carrithers 1984, `10.1145_358198.358218`)
   "First-time and novice users can start at layer 1 and move on to higher layers at any time." (Shneiderman 2003, `10.1145_957205.957206`)
   "Even expert users might appreciate lower layers since frequent operations might be accomplished with fewer steps." (Shneiderman 2003, `10.1145_957205.957206`)
-- Experts given a reduced Blender fell back to their shortcuts (measured, lab study).
+- Experts given a reduced Blender fell back to their shortcuts (reasoned, an observation of four experts in a lab study).
   "Instead, they accessed tools via keyboard shortcuts or the default Blender interface—the operations they were familiar with." (Liu and Sra 2026, `10.1145_3800645.3813081`)
 - Expert methods hidden for beginners slow experts later (reasoned, review).
   "Making an interface method visually salient can improve initial performance. However, long-term performance with advanced methods (e.g., shortcuts) will be impaired if they are removed from the display to raise the prominence of novice methods." (Cockburn et al. 2014, `10.1145_2659796`)
@@ -366,9 +372,9 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "The size adaptation of the Microsoft Ribbon is not automatic—versions for different window widths were designed by hand." (Gajos et al. 2010, `10.1016_j.artint.2010.05.005`)
 - What people say before using a layout misleads (measured).
   "Before the experimental trials more compact layouts were rated lower, which was in contradiction with the objective results." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
-- People want more transparency as a layout grows familiar (measured, prototype study).
+- People want more transparency as a layout grows familiar (reasoned, an informal prototype observation without numbers).
   "Results from a prototype system suggest that as familiarity with the interactive window layout improved, users preferred corresponding increases in transparency." (Harrison et al. 1995, `10.1145_215585.215669`)
-- Game editors look crowded to newcomers, who get used to them (measured, n=7).
+- Game editors look crowded to newcomers, who get used to them (reasoned, think-aloud remarks of the four novices among seven developers).
   "Novice developers reported that Unity user interface seemed crowded at first sight." (Mercan and Onay Durdu 2017, `10.1109_icaict.2017.8687303`)
 - Adaptive interfaces are seldom tested well, and predictability and control are the gaps (reasoned, review of 63 studies).
   "Comparing a personalized system with one where the personalization has been removed is deemed a false comparison." (Van Velsen et al. 2008, `10.1017_s0269888908001379`)
@@ -441,9 +447,9 @@ The modal's Yes is Undo (`present.rs:6-12`), and `Y` on the Map is Tip about x (
 A modal that opens mid-stroke can turn the person's next `Y` into an undo of the Night Shift's whole task.
 With the block answer on, the inline test checks that the block exists, not that it is visible (`ops_brp.rs:4309`), so in Look a hand-back waits in a folded block nobody sees.
 
-**Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
+**Mechanism and source.** Interrupting at a random moment costs up to 30% longer resumption and twice the errors, by the earlier studies Iqbal and Bailey 2006 cite, and scheduling at breakpoints cut frustration and reaction time (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
 A message relevant to the current activity should wait only for a fine breakpoint, the end of the current subtask (Iqbal and Bailey 2008).
-An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help divides people by its timing (Chen et al. 2025, `10.1145_3706598.3714002`).
+An agent should model attention and defer what can wait (Horvitz 1999, `10.1145_302979.303030`), and proactive help lost most people once it came sooner, offered more and dropped its guiding prompts (Chen et al. 2025, `10.1145_3706598.3714002`).
 
 **Sketch.**
 
@@ -505,7 +511,7 @@ Bigger toolbar buttons were faster in a lab study of 22, 30 and 38 px buttons (M
 The band's agent light is the self-test (`terminal_agent.rs:576-584`), and the band is folded anyway.
 Each idea that wants a Look-time mark (a glyph, a card, a lease chip, a job chip) adds its own survivor, and together they rebuild the chrome the owner removed.
 
-**Mechanism and source.** A cue inside the field of view is seen while working; a second surface led to a 254% higher collision rate (Baudisch et al. 2002, `10.1145_503376.503423`).
+**Mechanism and source.** A cue inside the field of view is seen while working; a second screen led to 254% more rock hits and more than twice the nail hits (Baudisch et al. 2002, `10.1145_503376.503423`).
 Motion is the expensive part of a peripheral display, so the cue appears and stays still (Maglio and Campbell 2000, `10.1145_332040.332438`), and an abrupt onset draws the eye without a banner (Findlater et al. 2009, `10.1145_1518701.1518956`).
 The salience of the AI's presence should match the significance of the action (Pu et al. 2025, `10.1145_3706598.3713357`), and salient cues are spent sparingly (MacIntyre et al. 2001, `10.1145_502348.502355`).
 
@@ -567,7 +573,7 @@ The project's layout replaces the person's whole when both state one (`settings.
 
 **Mechanism and source.** Most people lived in a small personal interface one click from the full one, and the toggle rated 4.5 out of 5 (McGrenere et al. 2002, `10.1145_503376.503406`).
 The adaptable menu beat both adaptive ones on time and satisfaction (Park et al. 2007, `10.1016_j.ergon.2007.04.006`), and machine-initiated changes trouble users (Shneiderman 2003, `10.1145_957205.957206`).
-People rarely customise, so saving must be cheap (Bunt et al. 2004, `10.1145_964442.964465`).
+People seldom keep a customisation up to date, so saving must be cheap (Bunt et al. 2004, `10.1145_964442.964465`).
 
 **Sketch.**
 
@@ -654,7 +660,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 The stack position from `H` goes to the status line, also folded, and the gold marker is drawn for a locked target only (`editor.rs:17525-17541`).
 
 **Mechanism and source.** ToolClips fade in after a 400 ms dwell, a low transaction cost (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`).
-Showing what a control will change, where it will change, cut clicks (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
+Showing what a control will change, where it will change, cut clicks though not time (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
 
 **Sketch.**
 
@@ -746,7 +752,7 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - `bevy_dark_factory/docs/ui/vision.md:28` — P8 says where low-priority news goes (the status bar), not when anything may interrupt. — The cost of an interruption depends on when it lands: at a task boundary resumption is faster and frustration lower (Iqbal and Bailey 2006, `10.1145_1124772.1124882`; Iqbal and Bailey 2008, `10.1145_1357054.1357070`).
   The default hand-back modal opens the moment the agent asks (`bevy_dark_factory/crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`), and Look hides the status bar P8 names.
 - `bevy_dark_factory/docs/ui/vision.md:29` — P9: the UI says whether an agent is connected and what it is doing. — In Look the status band is folded (`bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:8-10`), and its agent light shows the self-test, not the Night Shift's work (`bevy_dark_factory/crates/bevy_dark_factory/src/terminal_agent.rs:576-584`).
-  Peripheral cues in the field of view keep awareness where a separate panel loses it (Baudisch et al. 2002, `10.1145_503376.503423`; Pu et al. 2025, `10.1145_3706598.3713357`).
+  A cue in the field of view keeps awareness where a second screen loses it (Baudisch et al. 2002, `10.1145_503376.503423`), and an agent acting with no presence cues lowered people's awareness of it (Pu et al. 2025, `10.1145_3706598.3713357`).
 - `bevy_dark_factory/crates/bevy_dark_factory/src/shell_view.rs:558-561` — the owner's Look: everything hidden except the Art control. — The look chip already survives Look (`bevy_dark_factory/crates/bevy_dark_factory/src/follow.rs:555-627`), and the evidence above says a person in Look still needs one cue for an ask or a refusal; I3 proposes the smallest such cue for the owner to decide.
 - `bevy_dark_factory/docs/ui/vision.md:31` — P11: a target is at least 24 px in compact density. — The cost of a small target is set by its smaller side (MacKenzie and Buxton 1992, `10.1145_142750.142794`) and by its angle at the eye, not its pixels (Song et al. 2012, `10.1080_10447318.2011.618096`); WCAG passes a smaller target with enough spacing (`0bc2230aa56987d4f2ad05e2786068a2`).
   The owner's own divider is 12 px (`bevy_dark_factory/crates/bevy_dark_factory/src/style/editor.yaml:105`), so the rule already has an unstated exception.

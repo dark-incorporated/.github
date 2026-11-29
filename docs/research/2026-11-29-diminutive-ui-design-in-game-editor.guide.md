@@ -291,9 +291,9 @@ A line number (l.N) is the line of the source's text in home-still, where `cite`
 
 | Finding | Number | Source | Label |
 |---|---|---|---|
-| Interrupting at random costs time and errors: "interrupting tasks at random moments can cause users to take up to 30% longer to resume the tasks, commit up to twice the errors" (l.89) | up to 30% longer to resume, up to twice the errors | Iqbal and Bailey 2006, [10.1145/1124772.1124882](https://doi.org/10.1145/1124772.1124882) | measured |
+| Interrupting at random costs time and errors, by the earlier studies this paper cites: "interrupting tasks at random moments can cause users to take up to 30% longer to resume the tasks, commit up to twice the errors" (l.89) | up to 30% longer to resume, up to twice the errors | Iqbal and Bailey 2006, [10.1145/1124772.1124882](https://doi.org/10.1145/1124772.1124882) | measured |
 | Holding a notification for a break cuts frustration and reaction time (l.1) | mean deferral 88.6 s (l.268) | Iqbal and Bailey 2008, [10.1145/1357054.1357070](https://doi.org/10.1145/1357054.1357070) | measured |
-| A cue in the field of view is seen while working: "The two-monitor setup provided much less support for peripheral vision and which led to a 254% higher collision rate." (l.325) | 254% more collisions | Baudisch et al. 2002, [10.1145/503376.503423](https://doi.org/10.1145/503376.503423) | measured |
+| A cue in the field of view is seen while working: "The two-monitor setup provided much less support for peripheral vision and which led to a 254% higher collision rate." (l.325) | 254% more rock hits, over twice the nail hits (l.305) | Baudisch et al. 2002, [10.1145/503376.503423](https://doi.org/10.1145/503376.503423) | measured |
 | Motion is the expensive part of a peripheral display (l.243) | none | Maglio and Campbell 2000, [10.1145/332040.332438](https://doi.org/10.1145/332040.332438) | measured |
 | For a wide, short control the smaller side sets the difficulty (l.143) | none | MacKenzie and Buxton 1992, [10.1145/142750.142794](https://doi.org/10.1145/142750.142794) | measured |
 | The limit on shrinking is an angle at the eye, not a pixel count | 17.1 minutes of arc (l.488) | Song et al. 2012, [10.1080/10447318.2011.618096](https://doi.org/10.1080/10447318.2011.618096) | measured |
@@ -304,7 +304,7 @@ A line number (l.N) is the line of the source's text in home-still, where `cite`
 | A layout can say which widgets go first as the window shrinks (l.342) | none | Jiang et al. 2019, [10.1145/3290605.3300643](https://doi.org/10.1145/3290605.3300643) | reasoned and reported |
 | Most people live in a small personal layer one click from the full one | 14 of 19 spent half their time or more in it (l.170); the toggle rated 4.5 of 5 (l.255) | McGrenere et al. 2002, [10.1145/503376.503406](https://doi.org/10.1145/503376.503406) | measured |
 | The menu people adapted beat the menus that adapted themselves | 75% found changing frequencies confusing (l.494) | Park et al. 2007, [10.1016/j.ergon.2007.04.006](https://doi.org/10.1016/j.ergon.2007.04.006) | measured |
-| Task-relevant information helps most, and change detection adds a little (l.43) | none | Matthews 2006, [10.1145/1142405.1142457](https://doi.org/10.1145/1142405.1142457) | measured |
+| Task-relevant information helps most, and change detection adds a little, in an earlier study this thesis proposal reports (l.43) | none | Matthews 2006, [10.1145/1142405.1142457](https://doi.org/10.1145/1142405.1142457) | measured |
 | Showing what automation did helps awareness without adding load (l.15) | systematic review | van de Merwe et al. 2024, [10.1177/00187208221077804](https://doi.org/10.1177/00187208221077804) | measured |
 
 The stills are bevy_dark_factory `2ae918ea`, captured with the editor's own still tool on big under Xvfb 1280×720, map bedroom, on 2026-11-29.

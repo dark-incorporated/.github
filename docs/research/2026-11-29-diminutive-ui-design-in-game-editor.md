@@ -176,7 +176,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
 
 ### RQ1 Screen budget
 
-- A separate view costs time even when the pixels are the same, and the authors saw the cost in the glances between views (measured, two lab studies; the cause observed, not measured).
+- A separate view costs time even when the pixels are the same, and the authors saw the cost in the glances between views (measured, two lab studies; the cause is the authors' reading, so reasoned).
   "In the map task, task completion took 39% longer when subjects used the z+p interface and 27% longer when they used the o+d interface." (Baudisch et al. 2002, `10.1145_503376.503423`)
   "the switching effort between the two views seemed to be the major factor influencing the f+c interface performance advantage over o+d." (Baudisch et al. 2002, `10.1145_503376.503423`)
 - A standing second view costs room, and the standard remedy is a toggle the person controls (reasoned, review of lab studies).
@@ -288,10 +288,10 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "with completion rates of 10% for Help and 70% for ToolClip" (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "In this session, the completion rates were closer." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Just like traditional tooltips, ToolClips fade in when the cursor dwells over an associated visual user interface component for 400ms, providing a low transaction cost." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
-- Transient help must not cover the work it explains (reasoned and observed).
+- Transient help must not cover the work it explains (reasoned; readers in one study said so).
   "A contextual help system should not persistently occlude the user's working data, as users may want to visually compare provided examples to their own work [20]." (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`)
   "Readers reported that these tooltips occluded text that they wished to see (T4, T6, E7) without providing much value beyond the first definition (T1, T4-6)." (Fok et al. 2021, `10.1145_3411764.3445648`)
-- Showing what a control will change, only where it will change, cuts clicks but not time (measured, online study, n=94).
+- Showing what a control will change, only where it will change, cut clicks while completion times tended to rise, with people told to use as few clicks as possible (measured, online study, n=94).
   "In our evaluation, we found that users require less clicks to achieve tasks and are more confident about their actions when feedforward information was available." (Coppers et al. 2019, `10.1145_3331162`)
   "Completion times, on the other hand, tend to increase in the condition with the feedforward layer." (Coppers et al. 2019, `10.1145_3331162`)
 - Contextual commands are near the work but hard to discover (reasoned).
@@ -663,7 +663,7 @@ Owner's annotation: none (not selected at Checkpoint D).
 The stack position from `H` goes to the status line, also folded, and the gold marker is drawn for a locked target only (`editor.rs:17525-17541`).
 
 **Mechanism and source.** ToolClips fade in after a 400 ms dwell, a low transaction cost (Grossman and Fitzmaurice 2010, `10.1145_1753326.1753552`).
-Showing what a control will change, where it will change, cut clicks though not time (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
+Showing what a control will change, where it will change, cut clicks while completion times tended to rise (Coppers et al. 2019, `10.1145_3331162`), and a preview shown only on hesitation cut errors (Kristensson and Zhai 2007, `10.1145_1240624.1240797`).
 
 **Sketch.**
 

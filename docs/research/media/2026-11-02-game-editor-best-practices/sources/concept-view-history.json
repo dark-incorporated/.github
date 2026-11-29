@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept for an undo history that also holds the editor's view and panel layout. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Replace the rows under the 'history' heading with these rows, light monospace text on the dark panel, one per line: 'the original map'; 'turned pouffe to 45 deg \u00b7 the Night Shift'; 'turned armchair to 185 deg \u00b7 you'; 'turned sofa to 150 deg \u00b7 the Night Shift'; 'turned desk_chair to 135 deg \u00b7 the Night Shift'; 'widened the inspector panel \u00b7 you' with a small grey tag 'layout' at its right end; and, highlighted with the same orange-yellow bar as the current row, 'now: framed the whole map \u00b7 the Night Shift' with a small grey tag 'view' at its right end. Match the editor's flat look. Do not add any other text, icon, logo or object.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept for an undo history that also holds the editor's view and panel layout. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Replace the rows under the 'history' heading with these rows, light monospace text on the dark panel, one per line: 'the original map'; 'turned pouffe to 45 deg \u00b7 the Night Shift'; 'turned armchair to 185 deg \u00b7 you'; 'turned sofa to 150 deg \u00b7 the Night Shift'; 'turned desk_chair to 135 deg \u00b7 the Night Shift'; 'widened the inspector panel \u00b7 you' with a small grey tag 'layout' at its right end; and, highlighted with the same orange-yellow bar as the current row, 'now: framed the whole map \u00b7 the Night Shift' with a small grey tag 'view' at its right end. Match the editor's flat look. Do not add any other text, icon, logo or object. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/still-one-history.png",
+      "sha256": "7d16678b2f3e930bf9f5fe7728d1b35ecd0cbefe28e11049de9c00812d00f0cd"
+    }
+  ],
+  "cost_usd": 0.13956,
+  "generated": "2026-11-29T14:17:18Z",
+  "output_sha256": "1de944cf9890ffcb5e89080734a69773952191fd322a26ee0c26c58368f758ab"
+}

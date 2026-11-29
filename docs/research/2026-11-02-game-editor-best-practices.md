@@ -1,6 +1,6 @@
 # What game editors and agent interfaces teach, measured against the Cauldron
 
-Written 2026-11-02. **Status: findings, not a decision.** Nothing here changes code.
+Written 2026-11-02. **Status: findings, not a decision.** Nothing here changes code. Guide: [2026-11-02-game-editor-best-practices.guide.md](2026-11-02-game-editor-best-practices.guide.md).
 
 ## The question
 

@@ -226,8 +226,9 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "We find that quantization is not a problem, but both motor and visual sizes are limiting factors." (Chapuis and Dragicevic 2011, `10.1145_1993060.1993063`)
 - The limit is an angle at the eye, not a pixel count (measured, lab study).
   "Thus, our results show that Fitts' law begins to breakdown when the VAS of W is smaller than 17.1', which is close to the minimum recommended visual angle, 16'" (Song et al. 2012, `10.1080_10447318.2011.618096`)
-- For a wide, short control the smaller side sets the difficulty (measured, lab study).
+- For a wide, short control the smaller side sets the difficulty, and the width along the approach predicts it as well (measured, lab study).
   "This pragmatic approach has intuitive appeal in that the smaller of the two dimensions seems more indicative of the accuracy demands of the task." (MacKenzie and Buxton 1992, `10.1145_142750.142794`)
+  "The SMALLER-OF model had the highest correlation and the lowest standard error, while the STATUS QUO model (W) had the lowest r and the highest SE." (MacKenzie and Buxton 1992, `10.1145_142750.142794`)
 - Bigger toolbar buttons were faster, and compact grids beat spread-out ones (measured, 22, 30 and 38 px buttons).
   "They clearly show that the bigger the target stimuli are, the shorter acquisition times are obtained." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
   "As for the layout variable, the efficiency results showed the superiority of more compact arrangements (e.g., squares) over the more dispersed layouts." (Michalski 2012, `10.1016_j.chb.2011.07.010`)
@@ -235,7 +236,7 @@ Labels: **measured** (a number from a study, benchmark or the running editor), *
   "The overall mean movement times were 1.250 seconds for the point cursor and 0.879 seconds for the bubble cursor." (Grossman and Balakrishnan 2005, `10.1145_1054972.1055012`)
   "DynaSpot provides an average speed-up of 18% over a conventional point cursor" (Chapuis et al. 2009, `10.1145_1518701.1518911`)
   "For example, an icon may appear to be 24 x 24dp, but the padding surrounding it comprises the full 48 x 48dp touch target." (Google 2026, `93068ee45e4d13413160ebe02efb18f9`)
-- These tricks weaken where targets crowd (reasoned, review).
+- These tricks weaken where targets crowd (reasoned: a review, and one lab paper's future work).
   "In particular, those techniques that attempt to facilitate pointing by increasing W do not scale well to selection from multiple targets." (Balakrishnan 2004, `10.1016_j.ijhcs.2004.09.002`)
   "The presence of a potential target on the path of a pointing movement increases the distance to the real target, thus reducing the benefit of semantic pointing." (Blanch et al. 2004, `10.1145_985692.985758`)
 - Labels set a floor that icons do not (reasoned, lab system and guideline).

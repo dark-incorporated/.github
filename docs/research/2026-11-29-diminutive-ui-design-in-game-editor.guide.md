@@ -12,7 +12,7 @@ The options are:
 - Also take three ideas ranked lower: a card at the piece under the cursor, a time budget for things that appear on demand, and a view the Night Shift may borrow.
 
 The recommendation is the seven, because Look already hides nearly everything; what is missing is when the Night Shift may interrupt, one place for its cue, and tests that keep small chrome honest.
-How sure: the timing rests on measured interruption studies; the rest is reasoned from studies of menus, pointing and maps, not editors.
+How sure: every change rests on measured studies of interruptions, pointing, menus and peripheral cues, but none of those studies was run in an editor, so carrying them over is reasoned.
 Recorded sessions showing that a hand-back almost never arrives mid-gesture would demote the first change.
 
 ## The problem, in one scene

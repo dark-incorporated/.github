@@ -121,6 +121,26 @@ before and after, and `flow` is a schematic. The captures are in
 fails on a colour outside the subset, a label or leader over the interface,
 sources that disagree, or a figure that differs from the committed one.
 
+A research guide (`docs/research/<stem>.guide.md`) gets its raster figures from
+one script, driven by the guide's `docs/research/media/<stem>/figures.json`:
+
+```sh
+python3 art/guide_figure.py <spec>                     # render every figure
+python3 art/guide_figure.py <spec> --generate <name>   # one concept, OPENROUTER_API_KEY
+python3 art/guide_figure.py <spec> --check             # measure them instead
+```
+
+A `still` is a capture of the running editor, cropped, snapped to the spec's
+subset, with up to six numbered boxes and a key under it; its provenance
+(commit, host, project, map, tool, time, sha256) is required. A `concept` is an
+image of a proposed interface from an OpenRouter image model, made from a real
+still as its reference, with a band reading CONCEPT, NOT THE EDITOR and the
+model's id. Each call is recorded in `sources/ledger.jsonl`; a guide may spend
+$1 by default and a call at most $0.50. `--check` fails on a colour outside the
+subset, a still whose source changed, a concept whose image, prompt, model or
+references changed since it was generated, an SVG colour outside the subset,
+or a figure that differs from the committed one.
+
 ## Formerly
 
 Before 2026-11-21 this directory held two earlier sets, both kept under

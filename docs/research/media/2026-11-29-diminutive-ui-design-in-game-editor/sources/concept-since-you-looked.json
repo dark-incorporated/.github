@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor in its distraction-free Look mode as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo at the bottom left and the small 'Art 100%' label at the bottom right exactly as they are: do not add, remove or move any object. Add one small flat interface chip at the top left of the window, one line of text high, in the same style as the 'Art 100%' label: a near-black rounded backing with light monospace text reading '3 Night Shift changes since you looked', then a small amber button reading 'L'. Draw thin cyan outlines around three pieces, each with a small cyan numbered tag: the teal armchair '1', the zigzag pouffe '2', the green potted tree '3'. Add nothing else: no panels, no menus, no toolbars, no glow, no motion lines, no extra text.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor in its distraction-free Look mode as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo at the bottom left and the small 'Art 100%' label at the bottom right exactly as they are: do not add, remove or move any object. Add one small flat interface chip at the top left of the window, one line of text high, in the same style as the 'Art 100%' label: a near-black rounded backing with light monospace text reading '3 Night Shift changes since you looked', then a small amber button reading 'L'. Draw thin cyan outlines around three pieces, each with a small cyan numbered tag: the teal armchair '1', the zigzag pouffe '2', the green potted tree '3'. Add nothing else: no panels, no menus, no toolbars, no glow, no motion lines, no extra text. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-look-wide.png",
+      "sha256": "8091e1060107e93e29af479950e4f82b680b042153468490052c4434e419d264"
+    }
+  ],
+  "cost_usd": 0.139798,
+  "generated": "2026-11-29T21:13:59Z",
+  "output_sha256": "cd1c60d88bbdd1100e240135d854297705b24ed790a43b811ebe6c89ffa5dbd0"
+}

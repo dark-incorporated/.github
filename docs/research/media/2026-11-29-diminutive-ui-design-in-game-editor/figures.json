@@ -1,0 +1,146 @@
+{
+  "subset": "house",
+  "figures": [
+    {
+      "name": "today-work",
+      "kind": "still",
+      "source": "sources/today-work.png",
+      "crop": [0, 0, 1280, 720],
+      "reduce": 1,
+      "marks": [
+        {"rect": [44, 125, 351, 673], "name": "A DOCK", "lines": ["FOLDED IN LOOK"]},
+        {"rect": [393, 128, 845, 158], "name": "THE LOOK CHIP", "lines": ["A NIGHT SHIFT CHANGE", "NOT YET SHOWN"]},
+        {"rect": [1052, 125, 1266, 673], "name": "ANOTHER DOCK", "lines": ["FOLDED IN LOOK"]},
+        {"rect": [243, 694, 325, 714], "name": "THE AGENT LIGHT", "lines": ["THE SELF-TEST,", "NOT THE WORK"]},
+        {"rect": [1056, 693, 1121, 716], "name": "THE ART CONTROL", "lines": ["HOW MUCH OF THE WINDOW", "THE WORLD GETS"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after placement_set_yaw on the armchair while a key was held",
+        "captured": "2026-11-29T21:03:25Z",
+        "sha256": "dd81f8adfbed4771e5c665167a19f797f15e4a6fef6f188374c789d29b0f8fc6"
+      }
+    },
+    {
+      "name": "today-look-wide",
+      "kind": "still",
+      "source": "sources/today-look-wide.png",
+      "crop": [0, 0, 1280, 720],
+      "reduce": 1,
+      "marks": [
+        {"rect": [1191, 681, 1266, 706], "name": "THE ART CONTROL", "lines": ["THE ONLY CHROME LEFT"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after Shift+Ctrl+M",
+        "captured": "2026-11-29T16:12:00Z",
+        "sha256": "8091e1060107e93e29af479950e4f82b680b042153468490052c4434e419d264"
+      }
+    },
+    {
+      "name": "today-handback",
+      "kind": "still",
+      "source": "sources/today-handback.png",
+      "crop": [0, 0, 1280, 720],
+      "reduce": 1,
+      "marks": [
+        {"rect": [427, 429, 854, 456], "name": "UNDO BOTH TURNS", "lines": ["THE HIGHLIGHTED ANSWER"]},
+        {"rect": [427, 463, 854, 490], "name": "KEEP", "lines": []},
+        {"rect": [426, 499, 612, 516], "name": "Y PROCEEDS", "lines": ["ON THE MAP, Y IS", "ALSO TIP ABOUT X"]},
+        {"rect": [1191, 681, 1266, 706], "name": "STILL IN LOOK", "lines": ["THE QUESTION OPENS", "WHEN THE AGENT ASKS"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after blueprint_present for two placement_set_yaw operations, in Look",
+        "captured": "2026-11-29T21:03:54Z",
+        "sha256": "06844f76cebf96271b06b305bbec0df0fc13c0d131ac1d06b5dd555bcaa632b1"
+      }
+    },
+    {
+      "name": "share-net",
+      "kind": "still",
+      "source": "sources/today-look.png",
+      "crop": [0, 0, 1280, 720],
+      "reduce": 1,
+      "marks": [
+        {"rect": [14, 14, 457, 49], "name": "THE LOOK CHIP", "lines": ["COVERS ART"]},
+        {"rect": [1191, 681, 1266, 706], "name": "THE ART CONTROL", "lines": ["COUNTS THE REGION,", "NOT WHAT FLOATS ON IT"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, in Look, after placement_set_yaw on the pouffe while a key was held",
+        "captured": "2026-11-29T21:03:42Z",
+        "sha256": "108ec57b46655d97d1e78f8b0589e4427f3c21264122fe4207202d973e5764a0"
+      }
+    },
+    {
+      "name": "chip-over-art",
+      "kind": "still",
+      "source": "sources/today-look.png",
+      "crop": [0, 0, 1040, 280],
+      "reduce": 1,
+      "marks": [
+        {"rect": [14, 14, 390, 49], "name": "THE CHIP", "lines": ["LIGHT TEXT, DARK BACKING"]},
+        {"rect": [393, 18, 449, 46], "name": "LOOK", "lines": ["AN AMBER BUTTON"], "badge": "right"},
+        {"rect": [24, 100, 450, 232], "name": "THE ART UNDER IT", "lines": ["CHANGES WITH THE MAP", "AND THE CAMERA"], "badge": "right"}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, in Look, after placement_set_yaw on the pouffe while a key was held",
+        "captured": "2026-11-29T21:03:42Z",
+        "sha256": "108ec57b46655d97d1e78f8b0589e4427f3c21264122fe4207202d973e5764a0"
+      }
+    },
+    {
+      "name": "today-terminal",
+      "kind": "still",
+      "source": "sources/today-terminal.png",
+      "crop": [0, 0, 1280, 720],
+      "reduce": 1,
+      "marks": [
+        {"rect": [0, 527, 1280, 688], "name": "THE TERMINAL", "lines": ["OPENED FOR ONE TASK"]},
+        {"rect": [1056, 693, 1121, 716], "name": "THE ART CONTROL", "lines": ["29 PER CENT, FROM 41"]}
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after Ctrl+J",
+        "captured": "2026-11-29T16:12:10Z",
+        "sha256": "e4d33ccccda3d488c542570971b14de71200dd7ee698e2d360ec76ab274d6763"
+      }
+    },
+    {
+      "name": "concept-cue-asking",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": ["sources/today-look-wide.png"],
+      "parameters": {"aspect_ratio": "16:9", "resolution": "2K"},
+      "prompt": "Redraw this screenshot of a 3D level editor in its distraction-free Look mode as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo at the bottom left and the small 'Art 100%' label at the bottom right exactly as they are: do not add, remove or move any object. Add one small flat interface chip at the top left of the window, one line of text high, in the same style as the 'Art 100%' label: a near-black rounded backing with light monospace text. At the chip's left put a small amber question mark inside a circle, then the text 'Night Shift asks: square to the sofa, or angled?', then a small amber button reading 'Look'. Draw a thin amber outline around the teal armchair, the piece the question is about. Add nothing else: no panels, no menus, no toolbars, no glow, no motion lines, no extra text."
+    },
+    {
+      "name": "concept-since-you-looked",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": ["sources/today-look-wide.png"],
+      "parameters": {"aspect_ratio": "16:9", "resolution": "2K"},
+      "prompt": "Redraw this screenshot of a 3D level editor in its distraction-free Look mode as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo at the bottom left and the small 'Art 100%' label at the bottom right exactly as they are: do not add, remove or move any object. Add one small flat interface chip at the top left of the window, one line of text high, in the same style as the 'Art 100%' label: a near-black rounded backing with light monospace text reading '3 Night Shift changes since you looked', then a small amber button reading 'L'. Draw thin cyan outlines around three pieces, each with a small cyan numbered tag: the teal armchair '1', the zigzag pouffe '2', the green potted tree '3'. Add nothing else: no panels, no menus, no toolbars, no glow, no motion lines, no extra text."
+    }
+  ]
+}

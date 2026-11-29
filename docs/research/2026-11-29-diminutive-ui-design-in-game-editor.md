@@ -397,10 +397,11 @@ Read at bevy_dark_factory origin/main `2ae918ea` through `git show`, and seen ru
 - The editor's own research gap names docking, inspectors and settings UIs as resting on industry guidance only (`docs/ui/vision.md:282`).
 - The editor follows the Night Shift: after an agent's change the camera eases to it, unless the person used the view in the last 2 s (`crates/bevy_dark_factory/src/follow.rs:57-63`).
   A look chip over the viewport names the change not yet shown, and `L` looks at it (`crates/bevy_dark_factory/src/follow.rs:555-627`, `crates/bevy_dark_factory/src/keys.rs:2055-2059`).
-  The chip is not one of the parts Zen folds, so it should survive Look (read, not run).
+  The chip survives Look: seen running at the same commit, after a change the Night Shift made while the person held a key.
   The person's first gesture clears the queue of unshown changes (`crates/bevy_dark_factory/src/follow.rs:487-499`).
 - A hand-back is a modal by default: answering in the AGENT block is off unless the person turns it on for the sitting (`crates/bevy_dark_factory/src/night_shift.rs:62-66`, `crates/bevy_dark_factory/src/ops_brp.rs:4305-4311`).
   The modal's Yes is Undo, and `Y` is also Tip about x on the Map (`docs/guide/keys.md:98`).
+  Seen running in Look: the question covers the room, its highlighted button is Undo 2 operations, and its hint reads Y proceeds, N stops.
 - The status band's agent light shows the self-test connection, not what the Night Shift is doing (`crates/bevy_dark_factory/src/terminal_agent.rs:576-584`).
 - The agent can run any registered command, `shell.zen` included; the status note it writes is folded by the Zen it reports (`crates/bevy_dark_factory/src/ops_brp.rs:3562-3650`).
 - Open notes are drawn as rectangles on the ground in every Map state, Look included; the notes list and its asks sit in the left Inspector, which Look folds (`crates/bevy_dark_factory/src/editor.rs:2321-2346`, `crates/bevy_dark_factory/src/shell_view.rs:479-486`).

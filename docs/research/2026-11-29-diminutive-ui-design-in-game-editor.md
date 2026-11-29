@@ -3,7 +3,7 @@
 Written 2026-11-29 at .github commit c36ec3979cdc158fbfc5e8011824a6ba38c7ee70. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 Tier: --exhaustive.
 Seed: none.
-home-still synthesis: store `syntheses`, `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`.
+home-still synthesis: store `syntheses`, `51b69cca-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`; it supersedes `3433b58d-how-small-and-how-hidden-can-the-dark-factory-s-chrome-be-wh`, saved before the review corrections.
 Guide: [2026-11-29-diminutive-ui-design-in-game-editor.guide.md](2026-11-29-diminutive-ui-design-in-game-editor.guide.md).
 
 ## The question

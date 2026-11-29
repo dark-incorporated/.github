@@ -12,7 +12,7 @@ The options are:
 - Also take three ideas ranked lower: a card at the piece under the cursor, a time budget for things that appear on demand, and a view the Night Shift may borrow.
 
 The recommendation is the seven, because Look already hides nearly everything; what is missing is when the Night Shift may interrupt, one place for its cue, and tests that keep small chrome honest.
-How sure: every change rests on measured studies of interruptions, pointing, menus and peripheral cues, but none of those studies was run in an editor, so carrying them over is reasoned.
+How sure: each change rests on measured studies, none run in an editor, so carrying them over is reasoned.
 Recorded sessions showing that a hand-back almost never arrives mid-gesture would demote the first change.
 
 ## The problem, in one scene
@@ -29,7 +29,7 @@ After your drag, nothing lists what it changed while your hands were busy.
 ## Today's editor
 
 In Work, the room gets 41% of the window; two docks, a toolbar and a status band take the rest.
-A small chip over the room names the Night Shift's latest change that you have not seen, with a Look button.
+A small chip over the room names the oldest Night Shift change you have not seen, and how many more wait, with a Look button.
 The status band's agent light says whether the editor's self-test reached an agent, not what the Night Shift is doing.
 
 <img src="media/2026-11-29-diminutive-ui-design-in-game-editor/today-work.png" alt="The bedroom in Work: the Inspector and Place docks on either side, the look chip naming the armchair's turn above the room, the agent light and the Art 41% control in the status band.">
@@ -44,16 +44,17 @@ It folds everything except the Art control, so the room gets the whole window.
 *Look at rest: the Art control is the only chrome left; still, map bedroom.*
 
 The look chip survives Look, and so does the hand-back question; nothing else from the Night Shift does.
-Opening the terminal for a task takes the room from 41% to 29%, and only Reset layout brings back the docks you had.
+Opening the terminal for a task takes the room from 41% to 29%.
+Each workspace keeps one layout, and Reset layout returns its default, not the docks you had.
 
-<sub>Sources: research document, [The Dark Factory today](2026-11-29-diminutive-ui-design-in-game-editor.md#the-dark-factory-today); the stills were seen running; the rest is read in the code at the stills' commit: `shell_view.rs:1-11`, `shell_view.rs:552-590`, `follow.rs:555-627`, `terminal_agent.rs:576-584`, `settings.rs:483`.</sub>
+<sub>Sources: research document, [The Dark Factory today](2026-11-29-diminutive-ui-design-in-game-editor.md#the-dark-factory-today); the stills were seen running; the rest is read in the code at the stills' commit: `shell_view.rs:1-11`, `shell_view.rs:552-590`, `follow.rs:555-627`, `terminal_agent.rs:576-584`, `settings.rs:483`, `docs/ui/vision.md:145-146`.</sub>
 
 ## Words you need
 
 - **Chrome**: everything the editor draws that is not your map: menus, panels, toolbars, the status band, and chips over the room.
 - **Work and Look**: the two states of the Art control. Work is today's layout; Look folds all chrome but that control.
 - **Art share**: how much of the window the room gets, shown on the Art control as a percentage.
-- **Look chip**: the small label over the room that names a Night Shift change you have not seen yet; L shows it to you.
+- **Look chip**: the small label over the room that names a Night Shift change you have not seen yet; its Look button, or Shift+Cmd+L, shows it to you.
 - **Hand-back**: the Night Shift's question at the end of a task: keep its work, or undo all of it.
 
 ## Asks wait for a break
@@ -83,7 +84,7 @@ flowchart TD
 
 **What it costs.**
 The editor already knows when your hands are on the view, because the camera waits the same two seconds before following the Night Shift.
-The question reads that signal; nothing new is stored, and the Night Shift learns nothing about your gestures.
+The question reads that signal and waits in the existing hand-back slot; the Night Shift learns nothing about your gestures.
 If you keep working without a pause, the question waits until you stop.
 
 **How sure.**
@@ -96,9 +97,9 @@ Balance: net gain.
 
 **What you would see.**
 Nothing changes on screen until a control shrinks too far.
-A test lays the editor out at each interface size and measures every control it actually draws.
+A test lays the editor out at each interface size and measures every control it draws.
 A control under 24 px fails only when a 24 px circle centred on it touches another control, which is the accessibility standard's own rule.
-The 12 px divider between docks fails that rule today, so it goes on a list you keep, with your reason.
+The 12 px divider between docks is under 24 px, so it goes first on a list you keep, with your reason.
 
 <img src="media/2026-11-29-diminutive-ui-design-in-game-editor/target-audit.svg" alt="Four cases at four times size: a 24 px control passes, a 16 px control with a clear circle passes, a 16 px control whose circle touches its neighbour fails, and the 12 px divider passes because the list names it.">
 
@@ -106,7 +107,7 @@ The 12 px divider between docks fails that rule today, so it goes on a list you 
 
 **What it costs.**
 One headless test and one list in the repository; the Night Shift is not involved.
-It rules out a floor in millimetres and a screen-density setting, since the interface size setting already serves a dense screen.
+It rules out a floor in millimetres and a density setting; the interface size already serves a dense screen.
 
 **How sure.**
 Evidence: measured in pointing studies, with the spacing rule taken from the standard.
@@ -117,11 +118,11 @@ Balance: trade-off: a list you must keep, in exchange for a floor that cannot dr
 ## One Night Shift cue in Look
 
 **What you would see.**
-The look chip becomes the only place the Night Shift speaks in Look.
+The look chip becomes the one Night Shift mark in Look; a held question still opens its box when you pause.
 It has three states, each with its own word and shape: a change you have not seen, a question waiting for you, and a write refused while you paused the Night Shift.
 When nothing waits, there is no chip at all.
 
-<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/concept-cue-asking.png" alt="A concept of the bedroom in Look with one small chip at the top left, a question mark and the words Night Shift asks: square to the sofa, or angled?, and a thin outline round the armchair.">
+<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/concept-cue-asking.png" alt="A concept of the bedroom in Look with one small chip at the top left, a question mark, the words Night Shift asks: square to the sofa, or angled?, and a Look button, and a thin outline round the armchair.">
 
 *The chip asking about the armchair, in Look; concept, google/gemini-3-pro-image, not the editor.*
 
@@ -154,7 +155,7 @@ It checks that the room never shrinks past its floor, and that the Art control, 
 
 **What it costs.**
 One number in the state report and one sweep test.
-The label you see stays as it is, and the four rules that fold panels as the window shrinks stay too.
+The label you see stays as it is, and the rules that fold panels stay too.
 
 **How sure.**
 Evidence: measured, for the finding that what an overlay carries matters more than its size; the sweep is reasoned.
@@ -166,10 +167,10 @@ Balance: net gain.
 
 **What you would see.**
 You open the terminal for a task, and the room drops from 41% to 29%.
-Today only Reset layout brings back your docks.
+Today Reset layout gives you the default, not your docks.
 With this change, you save your usual layout under a name, switch to another for the task, and one command swaps back.
 
-<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/today-terminal.png" alt="The bedroom in Work with the terminal open across the bottom third of the window and the Art control reading 29%.">
+<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/today-terminal.png" alt="The bedroom in Work with the terminal open across the bottom quarter of the window and the Art control reading 29%.">
 
 *The terminal takes the room from 41% to 29%; still, map bedroom.*
 
@@ -191,7 +192,7 @@ Nothing new on screen.
 A test opens a bright map and a dark one, in Work and in Look, at the smallest, default and largest text sizes.
 It measures each floating chip's text against its backing, and the backing against the art behind it.
 
-<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/chip-over-art.png" alt="A close view of the look chip in Look: light text on a dark backing and an amber Look button, over the red sofa and the room behind it.">
+<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/chip-over-art.png" alt="A close view of the look chip in Look: light text on a dark backing and an amber Look button, over the orange sofa and the room behind it.">
 
 *The chip's backing over bright, changing art; still, map bedroom.*
 
@@ -209,10 +210,10 @@ Balance: net gain.
 
 **What you would see.**
 You come back from Look, or from a long drag, and the chip says how many Night Shift changes you have not seen.
-L walks them, oldest first, and frames each placement; a change with nothing to frame, such as a terrain edit, is named in the chip.
+Shift+Cmd+L walks them, oldest first, and frames each placement; a change with nothing to frame, such as a terrain edit, is named in the chip.
 Looking at the last one clears the count, and your drag no longer throws the list away.
 
-<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/concept-since-you-looked.png" alt="A concept of the bedroom in Look with a chip reading 3 Night Shift changes since you looked, and the armchair, pouffe and potted tree outlined and numbered 1 to 3.">
+<img src="media/2026-11-29-diminutive-ui-design-in-game-editor/concept-since-you-looked.png" alt="A concept of the bedroom in Look with a chip reading 3 Night Shift changes since you looked and a blank amber button, and the armchair, pouffe and potted tree outlined and numbered 1 to 3.">
 
 *Three unseen changes, counted and numbered; concept, google/gemini-3-pro-image, not the editor.*
 
@@ -233,23 +234,23 @@ Balance: uncertain trade-off: a remembered place in the log, against a list that
 |---|---|---|---|
 | Asks wait for a break | 2, one vocabulary: the same question for every door | none | authoring: the editor |
 | Target audit | 6, the record is in the repository: the exceptions and their reasons | the editor's 24 px rule as written | authoring: the editor; Interface: the toolkit's skins |
-| One cue in Look | 7, automation is observable | your rule that Look keeps only the Art control | authoring: the editor |
-| Art share, net | 5, claims checked at a glance | none | authoring: the editor and its agent door |
+| One cue in Look | 7, one loop per repository, whose automation is bounded and observable | your rule that Look keeps only the Art control | authoring: the editor |
+| Art share, net | 5, every visible change ships a picture, so a claim is checked at a glance | none | authoring: the editor and its agent door |
 | Arrangements | 2, one vocabulary: commands for keys, palette and agent alike | a project's layout no longer wins by default | authoring: the editor's settings |
 | Legibility | 5, every visible change ships a picture | none | authoring: the editor's capture test |
-| Since you looked | 6 and 7, read from the log, not from memory | none | authoring: the editor |
+| Since you looked | 6, the record is in the repository, and 7, nobody trusts an agent's memory: it reads the log | none | authoring: the editor |
 
-The target audit and arrangements depend on nothing and can start the same day.
+The target audit, arrangements and the legibility test depend on nothing and can start the same day.
 The cue comes before the ideas that read it.
 
 ```mermaid
 flowchart LR
     W["Asks wait for a break"] -. "gives it a question to show" .-> C["One cue in Look"]
     C --> S["Since you looked"]
-    C --> L["Legibility over the art"]
     C --> N["Art share, net, and the sweep"]
     T["Target audit"]
     A["Arrangements"]
+    L["Legibility over the art"]
 ```
 
 *The order to build them in; schematic.*
@@ -265,13 +266,14 @@ flowchart LR
 - **A count kept for each person, or one for the repository.** One for the repository would let the Night Shift read what you have seen.
 - **Leaving it as it is.** It costs nothing now, and the hand-back keeps arriving mid-gesture.
 
-Three more ideas were ranked and not recommended: a card at the piece under the cursor, a time budget for overlays, and a view the Night Shift may borrow ([the ranked ideas](2026-11-29-diminutive-ui-design-in-game-editor.md#i8-a-dwell-card-at-the-piece-which-one-the-verbs-will-move-and-their-keys)).
+The three ranked lower are in [the ranked ideas](2026-11-29-diminutive-ui-design-in-game-editor.md#i8-a-dwell-card-at-the-piece-which-one-the-verbs-will-move-and-their-keys).
 
 ## Open questions and what is not yet true
 
-- None of the seven is in the editor; each idea section describes a proposal, in the present tense only so the scene reads plainly.
+- None of the seven is in the editor; the idea sections describe proposals.
 - No issue is filed for any of the seven yet; each gets one once you decide it.
 - The two concept images are made by an image model from a real still; the editor does not look like that.
+  The asking concept was redrawn, since its first button read L, not Look; a redraw of the other dropped a chair, so its first, with a blank button, stays.
 - Not yet true today: nothing measures the 24 px rule, the look chip has no asking or refused state, and its list of unseen changes is cleared by your first gesture.
 - No source measured an agent working in the same 3D scene as a person, and only one study measured a game editor's usability, with seven developers.
 - Four questions are open for you:
@@ -306,7 +308,7 @@ A line number (l.N) is the line of the source's text in home-still, where `cite`
 | Showing what automation did helps awareness without adding load (l.15) | systematic review | van de Merwe et al. 2024, [10.1177/00187208221077804](https://doi.org/10.1177/00187208221077804) | measured |
 
 The stills are bevy_dark_factory `2ae918ea`, captured with the editor's own still tool on big under Xvfb 1280×720, map bedroom, on 2026-11-29.
-Three were taken after the Night Shift turned the armchair and the pouffe while a key was held, and one after it handed the two turns back in Look.
+Two were taken after the Night Shift turned the armchair or the pouffe while a key was held, one after it handed both turns back in Look, and two before either turn.
 
 Code locations at that commit, all under `crates/bevy_dark_factory/src/` unless named:
 
@@ -314,7 +316,7 @@ Code locations at that commit, all under `crates/bevy_dark_factory/src/` unless 
 - `follow.rs:57-63`, `:188-195`: the two-second wait while your hands are on the view.
 - `follow.rs:487-499`: your first gesture clears the list of unseen changes.
 - `follow.rs:555-627`, `:1196-1201`, `:1256-1261`: the look chip, made only when needed, and its backing.
-- `night_shift.rs:62-66`, `ops_brp.rs:4305-4311`: the hand-back opens as a box unless you chose to answer in the Agent workspace.
+- `night_shift.rs:62-66`, `ops_brp.rs:4305-4311`: the hand-back opens as a box unless the AGENT block is open and you turned on answering hand-backs there.
 - `ops_brp.rs:4254-4258`: a second hand-back is refused while one waits.
 - `present.rs:6-12`, `docs/guide/keys.md:98`: the box's Yes is Undo, and Y also tips a piece.
 - `terminal_agent.rs:576-584`: the agent light is the self-test.

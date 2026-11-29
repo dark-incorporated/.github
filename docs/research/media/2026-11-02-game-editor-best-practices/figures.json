@@ -1,0 +1,116 @@
+{
+  "subset": "house",
+  "figures": [
+    {
+      "name": "today-one-history",
+      "kind": "still",
+      "source": "sources/still-one-history.png",
+      "crop": [
+        44,
+        124,
+        1040,
+        620
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            68,
+            446,
+            486,
+            560
+          ],
+          "name": "ONE HISTORY FOR BOTH",
+          "lines": [
+            "EACH ROW SAYS YOU",
+            "OR THE NIGHT SHIFT"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            56,
+            345,
+            472,
+            365
+          ],
+          "name": "ONE UNDO FOR BOTH",
+          "lines": [
+            "NEWEST ROW, ANY AUTHOR"
+          ],
+          "badge": "right"
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after placement_set_yaw pouffe 45 (agent), R over the armchair (person, via bevy_fairy/input), placement_set_yaw sofa 150 and desk_chair 135 (agent)",
+        "captured": "2026-11-29T03:15:06Z",
+        "sha256": "7d16678b2f3e930bf9f5fe7728d1b35ecd0cbefe28e11049de9c00812d00f0cd"
+      }
+    },
+    {
+      "name": "today-palette",
+      "kind": "still",
+      "source": "sources/still-command-palette.png",
+      "crop": [
+        44,
+        92,
+        1040,
+        420
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            382,
+            139,
+            898,
+            165
+          ],
+          "name": "A VERB AND ITS KEY",
+          "lines": [
+            "AN AGENT RUNS IT BY ID"
+          ],
+          "badge": "right"
+        },
+        {
+          "rect": [
+            758,
+            254,
+            898,
+            366
+          ],
+          "name": "REFUSED HERE",
+          "lines": [
+            "EACH WITH ITS REASON"
+          ]
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory 2ae918eabb7a182711fefe91cb8e80ec365b6006",
+        "host": "big, Xvfb 1280x720",
+        "project": "a scratch copy of the bevy_dark_factory assets",
+        "map": "bedroom",
+        "tool": "blueprint_capture_still, after Ctrl+K and the text 'turn' (person, via bevy_fairy/input) on the state after an undo",
+        "captured": "2026-11-29T03:17:27Z",
+        "sha256": "4f9bac96ebbbbd308eb895da5b77ce8cb8aef452a89e9c27147877542ed2825a"
+      }
+    },
+    {
+      "name": "concept-view-history",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": [
+        "sources/still-one-history.png"
+      ],
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "2K"
+      },
+      "prompt": "Redraw this screenshot of a 3D level editor as a design concept for an undo history that also holds the editor's view and panel layout. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Replace the rows under the 'history' heading with these rows, light monospace text on the dark panel, one per line: 'the original map'; 'turned pouffe to 45 deg \u00b7 the Night Shift'; 'turned armchair to 185 deg \u00b7 you'; 'turned sofa to 150 deg \u00b7 the Night Shift'; 'turned desk_chair to 135 deg \u00b7 the Night Shift'; 'widened the inspector panel \u00b7 you' with a small grey tag 'layout' at its right end; and, highlighted with the same orange-yellow bar as the current row, 'now: framed the whole map \u00b7 the Night Shift' with a small grey tag 'view' at its right end. Match the editor's flat look. Do not add any other text, icon, logo or object."
+    }
+  ]
+}

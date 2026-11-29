@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept for undoing an agent's whole turn when part of it is blocked. Keep the room, every piece of furniture, the camera angle and the inspector panel on the left exactly as they are: do not add, remove or move any object. Keep the dark hand-back card in the middle with its title 'Sitting area turned to face the room', its summary and its three step lines; make the card taller if it needs room. Directly above the red button, add a small table with two columns headed 'step' and 'undo', three rows: 'turned desk_chair to 135 deg' / 'will undo'; 'turned sofa to 150 deg' / 'will undo'; 'turned pouffe to 45 deg' / 'stays: your armchair turn came after it'. Change the red button's text to 'Undo 2 of 3; 1 stays because you turned the armchair after it'. Keep the 'Keep' button and the line 'Y proceeds \u00b7 N stops'. Match the editor's flat look: dark panels, light monospace text, thin outlines. Do not add any other text, icon, logo or object.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept for undoing an agent's whole turn when part of it is blocked. Keep the room, every piece of furniture, the camera angle and the inspector panel on the left exactly as they are: do not add, remove or move any object. Keep the dark hand-back card in the middle with its title 'Sitting area turned to face the room', its summary and its three step lines; make the card taller if it needs room. Directly above the red button, add a small table with two columns headed 'step' and 'undo', three rows: 'turned desk_chair to 135 deg' / 'will undo'; 'turned sofa to 150 deg' / 'will undo'; 'turned pouffe to 45 deg' / 'stays: your armchair turn came after it'. Change the red button's text to 'Undo 2 of 3; 1 stays because you turned the armchair after it'. Keep the 'Keep' button and the line 'Y proceeds \u00b7 N stops'. Match the editor's flat look: dark panels, light monospace text, thin outlines. Do not add any other text, icon, logo or object. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/still-handback-card.png",
+      "sha256": "bfbdf98c095125f86841e2b151ab86e5de044d1c2e00d7f955bcfd1b4676a4b0"
+    }
+  ],
+  "cost_usd": 0.141122,
+  "generated": "2026-11-29T14:17:15Z",
+  "output_sha256": "aa591b890013931486c61b4548c06ce1b566f49c43d046cf05023e89b93dba54"
+}

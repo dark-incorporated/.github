@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a history panel that opens an agent's turn. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Change the text after 'UNDO' to 'turned desk_chair to 135 deg, +1 more'. Replace the rows under the 'history' heading with this indented list, light monospace text on the dark panel, one item per line: 'the original map'; then, highlighted with the same orange-yellow bar as the current row, 'Sitting area turned to face the room \u00b7 the Night Shift' with a small open-triangle marker; indented under it 'step 1 of 1'; indented further, four rows: 'turned pouffe to 45 deg', 'turned armchair to 185 deg \u00b7 mine, during turn' drawn with a thin cyan outline, 'turned sofa to 150 deg', 'turned desk_chair to 135 deg'. Match the editor's flat look. Do not add any other text, icon, logo or object.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept for a history panel that opens an agent's turn. Keep the room, every piece of furniture, the camera angle and the panels exactly as they are: do not add, remove or move any object. Change the text after 'UNDO' to 'turned desk_chair to 135 deg, +1 more'. Replace the rows under the 'history' heading with this indented list, light monospace text on the dark panel, one item per line: 'the original map'; then, highlighted with the same orange-yellow bar as the current row, 'Sitting area turned to face the room \u00b7 the Night Shift' with a small open-triangle marker; indented under it 'step 1 of 1'; indented further, four rows: 'turned pouffe to 45 deg', 'turned armchair to 185 deg \u00b7 mine, during turn' drawn with a thin cyan outline, 'turned sofa to 150 deg', 'turned desk_chair to 135 deg'. Match the editor's flat look. Do not add any other text, icon, logo or object. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/still-turn-kept.png",
+      "sha256": "9c5d5a9367059e7da0e48f09b672af7523530fbe77a1d0c49afec72a3ad70a73"
+    }
+  ],
+  "cost_usd": 0.141262,
+  "generated": "2026-11-29T14:17:48Z",
+  "output_sha256": "78ffa90c5b86c0ed39efb6dc0ac2a7a860d2c08228d7b757091c4e3439c2a595"
+}

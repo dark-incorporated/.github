@@ -58,3 +58,46 @@ Each row names who made the change and the note that caused it, and can be undon
 Research: [I5](research/2026-11-28-point-and-note-agentic-editor-ui.md#i5-each-objects-own-history-for-the-person-and-the-night-shift).
 Issues: [#712](https://github.com/dark-incorporated/bevy_dark_factory/issues/712), [#716](https://github.com/dark-incorporated/bevy_dark_factory/issues/716).
 **Not yet true.**
+
+## A question from the Night Shift waits for a break, and Undo is never one key away
+
+A hand-back is asked when the person's gesture ends, not the moment the Night Shift calls for it.
+It is asked in the answer block only when that block is visible, and in the modal otherwise.
+`Y` never answers it: its Undo is a button, never a single key.
+Research: [I1](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i1-asks-wait-for-a-break-the-hand-back-is-held-until-the-persons-gesture-ends).
+Issues: [#719](https://github.com/dark-incorporated/bevy_dark_factory/issues/719), [#720](https://github.com/dark-incorporated/bevy_dark_factory/issues/720).
+**Not yet true.**
+
+## In Look, one cue speaks for the Night Shift
+
+The look chip says what changed since the person looked, what the Night Shift asks, and what was refused while writes were paused.
+It shows one of the three at a time, and at rest it is not drawn.
+Research: [I3](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i3-one-night-shift-cue-in-look-the-look-chip-blank-at-rest-with-asking-and-refused) and [I7](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i7-since-you-looked-a-watermark-replaces-the-look-chips-volatile-queue).
+Issues: [#723](https://github.com/dark-incorporated/bevy_dark_factory/issues/723), [#724](https://github.com/dark-incorporated/bevy_dark_factory/issues/724).
+**Not yet true.**
+
+## The Night Shift reads a bounded editor
+
+The state says whether the Night Shift's writes are paused and how many were refused.
+The operation index is compact, and parameters come from one operation's help.
+The operations that fit what the person pointed at come with the note.
+Research: SWE-agent (10.48550/arXiv.2405.15793), RAG-MCP (10.48550/arXiv.2505.03275) and the MCP metadata study (10.48550/arXiv.2610.14334), all in home-still.
+Issues: [#721](https://github.com/dark-incorporated/bevy_dark_factory/issues/721), [#722](https://github.com/dark-incorporated/bevy_dark_factory/issues/722), [#725](https://github.com/dark-incorporated/bevy_dark_factory/issues/725).
+**Not yet true.**
+
+## The chrome is measured, not assumed
+
+A target is 24 px, or spaced as WCAG SC 2.5.8 allows, or named in the owner's allow-list.
+The art's share is reported net of what floats over it, and the floors hold at every window size.
+Floating chips stay legible over bright and dark art.
+Research: [I2](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i2-a-target-audit-of-the-rendered-layout-with-an-allow-list-the-owner-writes), [I4](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i4-art-share-net-of-overlays-and-one-sweep-over-window-sizes) and [I6](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i6-legibility-over-the-art-for-every-floating-chip).
+Issues: [#726](https://github.com/dark-incorporated/bevy_dark_factory/issues/726), [#727](https://github.com/dark-incorporated/bevy_dark_factory/issues/727), [#728](https://github.com/dark-incorporated/bevy_dark_factory/issues/728).
+**Not yet true.**
+
+## The person's arrangement is the person's
+
+A layout is saved by name and swapped back in one command.
+A project's layout never overrides the person's.
+Research: [I5](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i5-arrangements-named-layouts-with-one-swap-back-slot-and-the-persons-layout-first).
+Issues: [#729](https://github.com/dark-incorporated/bevy_dark_factory/issues/729).
+**Not yet true.**

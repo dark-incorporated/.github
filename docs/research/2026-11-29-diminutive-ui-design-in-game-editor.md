@@ -794,3 +794,23 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - Web: 26 vendor pages, 17 standards and guideline pages, four talk transcripts and two forum threads captured to the `web` store; two Hacker News threads and two patent families read in place and labelled reported.
 - Code: Blender, Godot, bevy_editor_prototypes, Fyrox and egui at pinned commits; bevy_dark_factory at origin/main `2ae918ea`, read through `git show` and run from a detached worktree for the stills, leaving the loop's clone untouched.
 - Limits: only one study measures a game editor's usability (Unity, seven developers); most evidence comes from lab studies of menus, pointing and maps, not editors; no source measures an agent working in the same 3D scene as the person.
+
+## Decision (2026-11-30)
+
+- The owner adopted I1 to I7, as selected at Checkpoint D, in the session that planned the NS series. I8, I9 and I10 are not adopted.
+- The owner's answers to the open questions: the amendment of P2 for anchored cards; the person's layout over the project's; badges on `K`, with P4's wording fixed; the hand-back's Undo off `Y`; the net art share kept.
+- Adopted, as rows of the series [#730](https://github.com/dark-incorporated/bevy_dark_factory/issues/730):
+
+  | Idea | Row |
+  |---|---|
+  | I1 | [#720](https://github.com/dark-incorporated/bevy_dark_factory/issues/720) (the hand-back waits for the gesture) and [#719](https://github.com/dark-incorporated/bevy_dark_factory/issues/719) (`Y` answers nothing on a hand-back) |
+  | I2 | [#726](https://github.com/dark-incorporated/bevy_dark_factory/issues/726) (the target audit) |
+  | I3 | [#723](https://github.com/dark-incorporated/bevy_dark_factory/issues/723) (one cue in Look) |
+  | I4 | [#727](https://github.com/dark-incorporated/bevy_dark_factory/issues/727) (the net art share and the window sweep) |
+  | I5 | [#729](https://github.com/dark-incorporated/bevy_dark_factory/issues/729) (arrangements) |
+  | I6 | [#728](https://github.com/dark-incorporated/bevy_dark_factory/issues/728) (legible chips) |
+  | I7 | [#724](https://github.com/dark-incorporated/bevy_dark_factory/issues/724) (since you looked) |
+  | guidance | [#718](https://github.com/dark-incorporated/bevy_dark_factory/issues/718) (P4 and the research gap) and [bevy_gooey#131](https://github.com/dark-incorporated/bevy_gooey/issues/131) (shortcuts.md and skins.md) |
+
+- The agent-side rows [#721](https://github.com/dark-incorporated/bevy_dark_factory/issues/721) (the pause in `blueprint_state`), [#722](https://github.com/dark-incorporated/bevy_dark_factory/issues/722) (the compact operation index) and [#725](https://github.com/dark-incorporated/bevy_dark_factory/issues/725) (operations by target kind), and [#703](https://github.com/dark-incorporated/bevy_dark_factory/issues/703) to [#716](https://github.com/dark-incorporated/bevy_dark_factory/issues/716), are worked in the series [#730](https://github.com/dark-incorporated/bevy_dark_factory/issues/730).
+- The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).

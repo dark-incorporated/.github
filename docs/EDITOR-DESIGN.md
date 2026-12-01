@@ -157,3 +157,94 @@ The editor's panel for a family crate draws that crate's own reflected settings 
 Research: none; this is the family's "configure, don't fork" rule (goal 1 of [`VISION.md`](../VISION.md)).
 Issues: [bevy_elements#57](https://github.com/dark-incorporated/bevy_elements/issues/57) and [#746](https://github.com/dark-incorporated/bevy_dark_factory/issues/746).
 **Not yet true.**
+
+## The shell has three scopes, and each says what it keeps
+
+Work shows every region.
+The bands scope folds the menu bar, the chrome bar, the status band and the toolbar and leaves both docks as they were.
+Look folds everything but the Art chip, the compass, the Night Shift cue, the toasts, the notes' pills and cards and a dwell card, and it names the workspace you are in with a 24 px mark that carries its chord.
+Cmd+B folds the left panel and Cmd+J cycles the terminal; one list in the code and in `docs/guide/keys.md` says what each scope folds and keeps.
+The bands scope is one fixed chord and one command, the same verb for an agent through `run_command`.
+Research: [I6](research/2026-12-01-viewport-first-editor-shell.md#i6-a-lighter-scope-between-work-and-look-fold-the-bands) and [I4](research/2026-12-01-viewport-first-editor-shell.md#i4-look-names-the-workspace-you-are-in).
+Issues: [#747](https://github.com/dark-incorporated/bevy_dark_factory/issues/747), [#749](https://github.com/dark-incorporated/bevy_dark_factory/issues/749).
+**Not yet true.**
+
+## A committed shell press lands in its own frame
+
+A press on the Look chord or the Art chip puts the whole shell back in the frame of the press, and the Art share reads its Work number at once.
+A drag on the divider, the peek under the pointer and Cmd+B keep their glide.
+Research: [I3](research/2026-12-01-viewport-first-editor-shell.md#i3-the-way-back-from-look-is-one-frame).
+Issues: [#748](https://github.com/dark-incorporated/bevy_dark_factory/issues/748).
+**Not yet true.**
+
+## A picture says which shell it was taken in
+
+The editor's state names its scope, what is folded and what is drawn over the room.
+Every still the editor writes for the Night Shift carries a 22 px caption with the same words, added to the file and never to the screen.
+Research: [I9](research/2026-12-01-viewport-first-editor-shell.md#i9-the-shells-state-is-readable-by-the-agent-and-written-on-every-still).
+Issues: [#750](https://github.com/dark-incorporated/bevy_dark_factory/issues/750).
+**Not yet true.**
+
+## What the Night Shift changed is marked where it stands, and so is what it holds
+
+A piece the Night Shift changed that you have not looked at carries a thin mark at its foot until you edit it or look at it.
+A note the Night Shift holds rings the pieces it declared it will write and names who holds it.
+Neither adds to the window's layout, and the editor's state lists the marked pieces.
+Research: [I1](research/2026-12-01-viewport-first-editor-shell.md#i1-a-mark-on-every-piece-the-night-shift-changed-that-you-have-not-looked-at) and [I2](research/2026-12-01-viewport-first-editor-shell.md#i2-a-ring-on-what-a-held-note-declares-it-will-write-and-who-holds-it).
+Issues: [#752](https://github.com/dark-incorporated/bevy_dark_factory/issues/752), [#753](https://github.com/dark-incorporated/bevy_dark_factory/issues/753).
+**Not yet true.**
+
+## The Night Shift reads the person's attention before it moves the view
+
+The editor's state publishes the camera, the lock, the selection and whether the person's hands are on the view.
+A request to frame a piece waits two seconds after the person's hands stop and says what it deferred.
+The other camera verbs stay immediate.
+Research: [I5](research/2026-12-01-viewport-first-editor-shell.md#i5-the-agent-reads-the-persons-attention-before-it-moves-the-view).
+Issues: [#751](https://github.com/dark-incorporated/bevy_dark_factory/issues/751).
+**Not yet true.**
+
+## A kept turn can be looked at again, and shows its before and after
+
+An answered hand-back stays in a list, a Look on a kept turn frames the pieces it changed, and a turn whose changes were later undone reads as taken back.
+The hand-back card draws the turn's two pictures side by side with a caption that says when the camera moved, and reads as its caption where no picture could be taken.
+Research: [I8](research/2026-12-01-viewport-first-editor-shell.md#i8-a-kept-hand-back-can-be-looked-at-again-turn-by-turn) and [I13](research/2026-12-01-viewport-first-editor-shell.md#i13-the-hand-back-card-shows-the-turns-before-and-after).
+Issues: [#759](https://github.com/dark-incorporated/bevy_dark_factory/issues/759), [#761](https://github.com/dark-incorporated/bevy_dark_factory/issues/761).
+**Not yet true.**
+
+## A refused undo shows its blocker where it stands
+
+When an undo is refused, the message can select the piece in the way and ring it, and offer to undo that line first by an existing verb.
+Research: [I12](research/2026-12-01-viewport-first-editor-shell.md#i12-a-refused-undo-names-and-rings-its-blocker).
+Issues: [#760](https://github.com/dark-incorporated/bevy_dark_factory/issues/760).
+**Not yet true.**
+
+## A skin is checked before it is shown, and type is stated as an angle
+
+A skin written as three seeds is derived, checked pair by pair, and refused by name when a pair would not read; the last skin that worked stays on screen, and the three shipped skins stay hand-written.
+The editor states the angle of its smallest type, in arc minutes, at a viewing distance it names.
+Research: [I11](research/2026-12-01-viewport-first-editor-shell.md#i11-a-skin-derived-from-three-seeds-and-refused-by-name) and [I14](research/2026-12-01-viewport-first-editor-shell.md#i14-the-smallest-type-is-stated-in-arc-minutes).
+Issues: [#754](https://github.com/dark-incorporated/bevy_dark_factory/issues/754), [#755](https://github.com/dark-incorporated/bevy_dark_factory/issues/755).
+**Not yet true.**
+
+## The bars and the divider follow the style file live
+
+A change to the bar height or the divider width in a style file shows in the next frame, with nothing rebuilt.
+A dock's height still asks for a rebuild.
+Research: [I15](research/2026-12-01-viewport-first-editor-shell.md#i15-the-bars-and-the-divider-follow-the-sheet-live).
+Issues: [#756](https://github.com/dark-incorporated/bevy_dark_factory/issues/756).
+**Not yet true.**
+
+## Map and World keep the camera the person left them at
+
+A workspace switch saves the camera of Map and World, keyed to the open map, and brings it back on return.
+A first arrival frames the map once.
+Research: [I7](research/2026-12-01-viewport-first-editor-shell.md#i7-map-and-world-keep-the-camera-the-person-left-them-at).
+Issues: [#757](https://github.com/dark-incorporated/bevy_dark_factory/issues/757).
+**Not yet true.**
+
+## Inspect reports the art under a chip's words
+
+View ▸ Inspect on a chip reports the patch behind its words, the luminance at the darkest and the brightest one per cent and the mean, and a verdict from the contrast of its ink against the worse of the two.
+Research: [I10](research/2026-12-01-viewport-first-editor-shell.md#i10-inspect-reports-the-art-under-a-chips-words).
+Issues: [#758](https://github.com/dark-incorporated/bevy_dark_factory/issues/758).
+**Not yet true.**

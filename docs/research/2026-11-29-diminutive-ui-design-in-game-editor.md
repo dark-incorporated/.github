@@ -814,3 +814,17 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 
 - The agent-side rows [#721](https://github.com/dark-incorporated/bevy_dark_factory/issues/721) (the pause in `blueprint_state`), [#722](https://github.com/dark-incorporated/bevy_dark_factory/issues/722) (the compact operation index) and [#725](https://github.com/dark-incorporated/bevy_dark_factory/issues/725) (operations by target kind), and [#703](https://github.com/dark-incorporated/bevy_dark_factory/issues/703) to [#716](https://github.com/dark-incorporated/bevy_dark_factory/issues/716), are worked in the series [#730](https://github.com/dark-incorporated/bevy_dark_factory/issues/730).
 - The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).
+
+## Decision (2026-12-01)
+
+- Checkpoint 1 of `/dark-inc-feature-backlog` (which ideas to adopt): the owner adopted I8, I9 and I10, which the 2026-11-30 decision had left out, in the decision form of the session that planned the UX series. The 2026-11-30 decision stands for I1 to I7.
+- Adopted, as rows of the UX series [#736](https://github.com/dark-incorporated/bevy_dark_factory/issues/736):
+
+  | Idea | Row |
+  |---|---|
+  | I8 | [#740](https://github.com/dark-incorporated/bevy_dark_factory/issues/740) (a dwell card at the piece) |
+  | I9 | [#741](https://github.com/dark-incorporated/bevy_dark_factory/issues/741) (reveal latency in milliseconds) |
+  | I10 | [#742](https://github.com/dark-incorporated/bevy_dark_factory/issues/742) (a view the Night Shift changed is a lease) |
+
+- The owner also answered the two questions the first audit left open. The skin's control height becomes 24 px and every `decided: first audit 2026-11-30` row of the allow-list is deleted ([#731](https://github.com/dark-incorporated/bevy_dark_factory/issues/731)); the docks' room at 1024 x 640 is worked in [#733](https://github.com/dark-incorporated/bevy_dark_factory/issues/733).
+- The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).

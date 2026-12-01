@@ -496,3 +496,10 @@ Nothing here was edited; `/dark-inc-feature-backlog` fixes guidance when ideas a
 - Prerequisites P0 and P1 come from [undo grouping for agent edits](2026-11-28-undo-grouping-for-agent-edits.md) and are filed here as dark-incorporated/bevy_dark_factory#704 and dark-incorporated/bevy_dark_factory#703; that document has no Decision section and no issues of its own.
 - No equivalent issue was open; these closed `bevy_dark_factory` issues built the features the new ones extend and are named for the owner: dark-incorporated/bevy_dark_factory#92, dark-incorporated/bevy_dark_factory#93, dark-incorporated/bevy_dark_factory#135, dark-incorporated/bevy_dark_factory#173, dark-incorporated/bevy_dark_factory#207, dark-incorporated/bevy_dark_factory#269, dark-incorporated/bevy_dark_factory#442, dark-incorporated/bevy_dark_factory#460, dark-incorporated/bevy_dark_factory#461, dark-incorporated/bevy_dark_factory#530 and dark-incorporated/bevy_dark_factory#667.
 - The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).
+
+## Decision (2026-12-01)
+
+- Checkpoint 1 of `/dark-inc-feature-backlog` (which ideas to adopt): the owner adopted I8, candidates at the object with leave-as-is as candidate zero, in the decision form of the session that planned the UX series, although this document had not recommended it. I7 is not adopted (owner, 2026-12-01; no reason given). I6 had been adopted on 2026-11-30 as [#725](https://github.com/dark-incorporated/bevy_dark_factory/issues/725), and I8's own caveat stands: only operations whose footprint is declared can be candidates.
+- Adopted, in `bevy_dark_factory`: I8 as [#745](https://github.com/dark-incorporated/bevy_dark_factory/issues/745), which waits for [#737](https://github.com/dark-incorporated/bevy_dark_factory/issues/737) (every operation declares its footprint).
+- The owner decided [#732](https://github.com/dark-incorporated/bevy_dark_factory/issues/732), which #709 left open: a note's anchor may name a library (Kit) piece, through `Subject::LibraryPiece`.
+- The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).

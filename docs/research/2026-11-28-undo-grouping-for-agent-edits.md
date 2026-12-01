@@ -687,3 +687,24 @@ The prior-art searchers captured 24 more pages into home-still, listed under Sou
 - The cap stopped discovery while round 2 was still finding relevant work.
   The ten papers not obtained or not usable include three that bear directly on RQ2: *Detecting local undo conflicts in multi-user CAD* (2016, the wrong file), *Using Task Models for Cascading Selective Undo* (2006) and a 2026 selective undo algorithm for dependency-constrained histories; and two on version control of 3D scenes, VRGit (2023) and SceneGit (2019).
 - Forum, issue, vendor-blog and patent sources are labelled reported throughout, and the claim that reverts silently take a person's edits rests mostly on them.
+
+## Decision (2026-12-01)
+
+- Checkpoint 1 of `/dark-inc-feature-backlog` (which ideas to adopt): the owner adopted I3, I4, I5 and I6, as Checkpoint D had recommended all six, in the decision form of the session that planned the UX series. I1 and I2 were filed on 2026-11-28 as prerequisites of the point-and-note research.
+- Checkpoint 2 (the issue drafts): the series plan, approved by the owner on 2026-12-01, held the drafts; the issues were filed from it.
+- Adopted, all in `bevy_dark_factory`, as rows of the UX series [#736](https://github.com/dark-incorporated/bevy_dark_factory/issues/736):
+
+  | Idea | Issue |
+  |---|---|
+  | I1, the turn stamp and Cmd+Z in real-time order | [#703](https://github.com/dark-incorporated/bevy_dark_factory/issues/703) (shipped in 0.8.9) |
+  | I2, one atomic undo of a set of ids | [#704](https://github.com/dark-incorporated/bevy_dark_factory/issues/704) (shipped in 0.8.9) |
+  | I3, stage 1: the turn opens into its steps in the history and on the card | [#739](https://github.com/dark-incorporated/bevy_dark_factory/issues/739) |
+  | I3, stage 2: undo a step, and a jump shows what it will take | [#743](https://github.com/dark-incorporated/bevy_dark_factory/issues/743) |
+  | I4, standing: the agent reads what a person took back | [#738](https://github.com/dark-incorporated/bevy_dark_factory/issues/738) |
+  | I5, the footprint declared by every operation | [#737](https://github.com/dark-incorporated/bevy_dark_factory/issues/737) |
+  | I6, `undo_ask` | [#744](https://github.com/dark-incorporated/bevy_dark_factory/issues/744) |
+
+- Order of work: I5 ([#737](https://github.com/dark-incorporated/bevy_dark_factory/issues/737)) first. [#743](https://github.com/dark-incorporated/bevy_dark_factory/issues/743), [#744](https://github.com/dark-incorporated/bevy_dark_factory/issues/744) and the point-and-note candidates ([#745](https://github.com/dark-incorporated/bevy_dark_factory/issues/745)) need its declared footprints; [#743](https://github.com/dark-incorporated/bevy_dark_factory/issues/743) also needs [#739](https://github.com/dark-incorporated/bevy_dark_factory/issues/739).
+- The scope question under "Alternatives and what would decide them" (one shared undo, or each actor's own) is not decided here: the "Guidance this contradicts" lines that wait for it stay as they are.
+- The two lines of that list that are plainly stale since #530 (`docs/guide/agents.md:328` and the `blueprint_undo_operation` description in `crates/dark_factory_mcp`) are corrected in the same change as [#738](https://github.com/dark-incorporated/bevy_dark_factory/issues/738), which already edits what the agent reads after an undo.
+- The rules these issues make true: [`EDITOR-DESIGN.md`](../EDITOR-DESIGN.md).

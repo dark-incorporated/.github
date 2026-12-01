@@ -353,12 +353,12 @@ What survives Look includes the toast layer, the compass and the dwell card, so 
   The pinned art-share test cannot see it because the headless harness starts with motion off (`harness.rs:702`).
   The adopted reveal budget for overlays is 41 ms (`10.1145/3290605.3300438`), which the shell's own return exceeds several times over, and UX-12 covers four overlays and not the shell.
 - **Mechanism.** Declé 2009 (`10.1145_1613858.1613899`, measured): an animation after a committed stroke cost 19 s and 18% of completion time; adapted so that a committed shell press lands in its own frame as reduced motion already does, while a drag still glides.
-- **Sketch.** A press on `shell.zen`, the Art chip or the left-pane key sets the split's fraction and floor without `SplitGlide`; a drag on the divider, the peek and the person's own Enter keep the glide.
+- **Sketch.** A press on `shell.zen` or the Art chip sets the split's fraction and floor without `SplitGlide`; Cmd+B keeps its slide, which `the_left_dock_slides_and_peeks_under_the_pointer` pins; a drag on the divider, the peek and the person's own Enter keep the glide.
   The critic's precision: say it as a committed shell press landing as reduced motion does for that press and use gooey's own path (`CollapseSplit` is gooey's, so this is either a gooey flag or a direct write, which is a second collapse path to avoid).
 - **Why new.** Read `look_or_work`, `collapse_the_left_pane`, `slide_split`, `update_split_glides` and the sheet's motion block: the shell's view changes ride the travel spring.
 - **Test.** Headless editor with `MotionSettings::default()` and a manual 1/60 s clock; press the Art chip to Look and back; on the first frame after each press the viewport equals the Work or Look rect and no `SplitGlide` exists; a drag on the divider still creates one.
 - **Prior art.** The timing rule is canonical (https://www.nngroup.com/articles/response-times-3-important-limits/) and reduced motion is a platform setting (Apple HIG accessibility, `b5ffb926a63838f785c30e2bb54d8c9b`; Material motion speed, https://m2.material.io/design/motion/speed.html, `64cdbdb8b21db33c9ec9c779912f3ef6`); applying it per input kind inside an editor shell is not shipped.
-- **Critic's verdict.** Keep: the best-shaped of its group, and it needs an owner-approved change to `the_left_dock_slides_and_peeks_under_the_pointer::cmd_b_slides_the_left_pane_shut_and_open_and_the_viewport_follows_it`, which asserts the slide, or a second test that proves the drag still glides.
+- **Critic's verdict.** Keep: the best-shaped of its group. The one pinned test, `the_left_dock_slides_and_peeks_under_the_pointer::cmd_b_slides_the_left_pane_shut_and_open_and_the_viewport_follows_it`, asserts that Cmd+B slides, so the first release lands the Look chord and the Art chip in one frame and leaves Cmd+B's slide as it is; whether Cmd+B should land in one frame too is a separate decision that needs that test changed, which the owner would approve.
 - **Scores.** Evidence 4, Novelty 3, Vision fit 4, Leverage 4, Cost 3; sum 18.
 - **Owner's annotation.** None.
 
@@ -533,7 +533,7 @@ What survives Look includes the toast layer, the compass and the dwell card, so 
 - **Problem.** The seven type roles are pixels (15, 13, 11, 11, 10, 10, 9) and nothing in the crate computes an angle, so the shell cannot say whether its own smallest words are legible.
   The one display-specific target in the sources gives at least 25 arc minutes of character height at a contrast of at least 3 and 35 cd/m2, and calls 23 arc minutes "slightly deficient" (Ayama 2007, four observers, a CRT of at most 82 cd/m2); the evidence is thin, and it is the only checkable one.
 - **Mechanism.** Ayama 2007's checkable triple, adapted as a sheet value: `metrics.type.viewing_distance_mm` (nobody has stated one, so stating it is the first act) and one Settings line giving the smallest role's angle in amber.
-  The critic's narrowing: no Fit press, no `docs/ui/type-allow.yaml` and no change to the type scale in this series, because raising `body` from 11 to 13 grows every panel and the 153 px (now stale) of fixed chrome, and the map's share at every window in the sweep, and that is a design decision the test would be handed.
+  The critic's narrowing: no Fit press, no `docs/ui/type-allow.yaml` and no change to the type scale in this series, because raising `body` from 11 to 13 grows every panel, the fixed chrome (the earlier 153 px figure is stale) and the map's share at every window in the sweep, and that is a design decision the test would be handed.
   Also: `surface.rs` multiplies `ui_scale` by `scale_factor`, so the same window on a 2x display draws larger words, which the first draft omitted.
 - **Why new.** ISO 9241-303 states 16 to 22 arc minutes and a UX audit tool prints each element's angle (https://uxma.com/en/insights/tool-based-accessibility, `72d15cc0ba0c79836322b1e87daefe6e`); no shipped editor makes it a runtime figure.
 - **Test.** `the_smallest_type_reports_its_angle.rs`: at the shipped sheet, 100% text and a 1600 px window the Settings row reads under 25 arc minutes in amber and names the shortfall at the stated distance; at interface 2.0 the figure grows; no existing test changes.
@@ -548,7 +548,7 @@ What survives Look includes the toast layer, the compass and the dwell card, so 
 - **Problem.** `bar_h` and `divider_w` are read once at spawn, so a person editing them in `style.yaml` sees every colour and size change at once and the bands stay 26 px until a respawn, which only a workspace switch does at 205 to 275 ms (`docs/loop/iterations/2026-11-27-review.md:106`).
 - **Mechanism.** Linear's small token set regenerates the theme (reported); the editor's own P3 says a file change shows in the UI live.
 - **Sketch.** `StyleRevision.metrics_revision` already drives label resize; the bars rewrite their `Sizing.height` and the split rewrites `SplitThickness` on it, with no respawn.
-  The critic's narrowing: `bar_h` and `divider_w` only; the existing test `the_style_sheet_reloads_live::a_layout_measure_asks_for_a_rebuild_and_a_type_size_does_not` asserts the opposite of this idea, so a worker may not edit it and the owner must approve the change; drop the Settings group, the agent proposal path (not possible for `editor_style.yaml`), `controls_w`, `list_w` (the wish and answer pair the split exists for) and `viewport_min_w` (#733 just made it per-dock arithmetic).
+  The critic's narrowing: `bar_h` and `divider_w` only; the existing test `the_style_sheet_reloads_live::a_layout_measure_asks_for_a_rebuild_and_a_type_size_does_not` uses `bottom_dock_h` as its layout measure (`tests/the_style_sheet_reloads_live.rs:186-189`), so it stays true while only `bar_h` and `divider_w` go live, and the new test keeps `bottom_dock_h` as the case that still asks for a rebuild; drop the Settings group, the agent proposal path (not possible for `editor_style.yaml`), `controls_w`, `list_w` (the wish and answer pair the split exists for) and `viewport_min_w` (#733 just made it per-dock arithmetic).
 - **Why new.** Blender's themes change live for colours; live structural measures without a rebuild in a native renderer are not shipped.
 - **Test.** Headless editor settled on Map at 1600 x 1000; write `metrics: {layout: {bar_h: 40.0}}` to the user style file; within the index wait the chrome bar and the status band measure 40 px, the `Frame` entity and the outliner's node count are unchanged, and `rects.art_share` equals the newly measured share.
 - **Prior art.** Figma variables update everywhere on change (https://figma.com/resource-library/design-tokens); Penpot and Token Ignite do the same on the web.
@@ -666,8 +666,8 @@ Searched with `rg` over `~/dark-incorporated/*/` and `~/dark-incorporated/.githu
 
 **Pinned tests and guidance the ideas themselves change** (read by the critics, on the integration branch)
 
-- `crates/bevy_dark_factory/tests/the_left_dock_slides_and_peeks_under_the_pointer.rs` (`cmd_b_slides_the_left_pane_shut_and_open_and_the_viewport_follows_it`) — asserts the slide ("two frames after Cmd+B the pane is on its way") — I3 changes its meaning; the plan's rules forbid a worker editing it, so the owner approves the change or a second test proves a drag still glides.
-- `crates/bevy_dark_factory/tests/the_style_sheet_reloads_live.rs` (`a_layout_measure_asks_for_a_rebuild_and_a_type_size_does_not`) — asserts the rebuild is the mechanism for a layout measure — I15 asserts the opposite for `bar_h` and `divider_w`.
+- `crates/bevy_dark_factory/tests/the_left_dock_slides_and_peeks_under_the_pointer.rs` (`cmd_b_slides_the_left_pane_shut_and_open_and_the_viewport_follows_it`) — asserts the slide ("two frames after Cmd+B the pane is on its way") — I3 leaves Cmd+B's slide alone and lands only the Look chord and the Art chip in one frame; landing Cmd+B in one frame too would change this test, which only the owner may approve.
+- `crates/bevy_dark_factory/tests/the_style_sheet_reloads_live.rs` (`a_layout_measure_asks_for_a_rebuild_and_a_type_size_does_not`) — asserts that a dock's height (`bottom_dock_h`) asks for a rebuild and a type size does not — I15 makes `bar_h` and `divider_w` live and leaves this test true; the critics' pinned-test list read it as asserting the opposite for every layout measure, and the file's own line 186 shows it does not.
 - `crates/bevy_dark_factory/tests/floating_chips_stay_legible_over_any_art.rs:6-8` — "the chip's own `BackgroundColor` (alpha included) is laid over pure black and over pure white" — I10 measures the pair over a real map, which makes this a special case and its header comment wrong.
 - `crates/bevy_dark_factory/src/chords.rs:299-317` (`reaches_the_shell`, `SKIPPED_BY_THE_SHELL`) — a chord not listed is sent to a focused terminal as bytes (the bug #667 fixed for `Ctrl+B` and `Ctrl+Shift+M`) — I6's new chord must be added.
 - `docs/guide/keys.md`, pinned by `tests/the_documents_state_the_codes_own_counts.rs:775` — every fixed chord is named — I6.
@@ -693,7 +693,7 @@ Searched with `rg` over `~/dark-incorporated/*/` and `~/dark-incorporated/.githu
 - **I11: seed or editing the sheet by hand.** Whether anyone writes a fourth skin decides it; if only the three ship, the check alone (`problems()` on the running skin) is the value.
 - **I12: toast action or a card.** The toast stands in Look already; a person told "Show" and "Undo that line" in the same words decides whether a card adds anything.
 - **I13: a pair or three alternatives.** OptiMuse's three outcomes are for choosing; a hand-back is for keeping or taking back, so one pair is enough unless a turn offers alternatives.
-- **I14: state the angle or raise the type.** A reading test at the stated distance, at 11 px and at 13 px body text, with the 153 px (stale) question answered by a fresh measure of the fixed chrome, decides whether the scale should move.
+- **I14: state the angle or raise the type.** A reading test at the stated distance, at 11 px and at 13 px body text, decides whether the scale should move; a fresh measure of the fixed chrome, which the earlier figure of 153 px no longer describes, comes first.
 - **I15: live bars or a respawn that is fast.** If the respawn can be made one frame the idea is moot; the 205 to 275 ms figure is the baseline.
 
 ## Method and limits
@@ -721,3 +721,30 @@ Searched with `rg` over `~/dark-incorporated/*/` and `~/dark-incorporated/.githu
 - **Not read.** Thirteen selected papers could not be obtained (listed above); no talk was read; no source measures a desktop editor around a 3D viewport for a long session, so every claim about the shell is transferred from lab tasks, head-worn displays, groupware, documents and vendor documentation.
   The Blender, Houdini and Godot pages are the vendors' own descriptions; none states a measurement.
 - **What would change the findings.** A timed study of a world author using an editor with the bands folded; any measurement of an agent's cursor, selection or hold in a 3D scene; a long-session comparison of two skins with an image in the viewport.
+
+## Decision (2026-12-01)
+
+Adopted by the owner on 2026-12-01 through `/dark-inc-feature-backlog`: all fifteen recommended ideas, as issues in `dark-incorporated/bevy_dark_factory`, rows UX-26 to UX-40 of the UX series (tracking issue [#736](https://github.com/dark-incorporated/bevy_dark_factory/issues/736)).
+Not adopted: none.
+
+- I1, a mark on every piece the Night Shift changed that you have not looked at: [#752](https://github.com/dark-incorporated/bevy_dark_factory/issues/752) (UX-31).
+- I2, a ring on what a held note declares it will write: [#753](https://github.com/dark-incorporated/bevy_dark_factory/issues/753) (UX-32).
+- I3, the way back from Look is one frame: [#748](https://github.com/dark-incorporated/bevy_dark_factory/issues/748) (UX-27).
+- I4, Look names the workspace you are in: [#749](https://github.com/dark-incorporated/bevy_dark_factory/issues/749) (UX-28).
+- I5, the agent reads the person's attention before it moves the view: [#751](https://github.com/dark-incorporated/bevy_dark_factory/issues/751) (UX-30).
+- I6, a lighter scope between Work and Look: [#747](https://github.com/dark-incorporated/bevy_dark_factory/issues/747) (UX-26).
+- I7, Map and World keep the camera the person left them at: [#757](https://github.com/dark-incorporated/bevy_dark_factory/issues/757) (UX-36).
+- I8, a kept hand-back can be looked at again: [#759](https://github.com/dark-incorporated/bevy_dark_factory/issues/759) (UX-38).
+- I9, the shell's state is readable by the agent and written on every still: [#750](https://github.com/dark-incorporated/bevy_dark_factory/issues/750) (UX-29).
+- I10, Inspect reports the art under a chip's words: [#758](https://github.com/dark-incorporated/bevy_dark_factory/issues/758) (UX-37).
+- I11, a skin derived from three seeds and refused by name: [#754](https://github.com/dark-incorporated/bevy_dark_factory/issues/754) (UX-33).
+- I12, a refused undo names and rings its blocker: [#760](https://github.com/dark-incorporated/bevy_dark_factory/issues/760) (UX-39), with a comment on [#743](https://github.com/dark-incorporated/bevy_dark_factory/issues/743), whose blocker table it extends.
+- I13, the hand-back card shows the turn's before and after: [#761](https://github.com/dark-incorporated/bevy_dark_factory/issues/761) (UX-40).
+- I14, the smallest type is stated in arc minutes: [#755](https://github.com/dark-incorporated/bevy_dark_factory/issues/755) (UX-34).
+- I15, the bars and the divider follow the sheet live: [#756](https://github.com/dark-incorporated/bevy_dark_factory/issues/756) (UX-35).
+
+Two statements of this document were corrected while the issues were written, from the code itself.
+The pinned test for I3 is Cmd+B's slide, so the first release lands only the Look chord and the Art chip in one frame and leaves Cmd+B's slide alone.
+The existing test named for I15 uses `bottom_dock_h` as its layout measure, so it stays true while `bar_h` and `divider_w` go live.
+
+Related closed issues named in the issues: #332 (the editor's skin from three seeds, on the Desk preset), #728 and #734 (opaque chips), #460 (the turn record), #720, #703, #704, #707 and #708.

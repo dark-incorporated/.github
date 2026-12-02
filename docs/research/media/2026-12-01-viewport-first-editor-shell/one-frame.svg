@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>Two lines over the frames after a press that brings the shell back from Look. Today the bars return in the first frame and the left panel glides in over about eighteen frames; proposed, everything is back in the first frame. A dashed line marks the 41 millisecond budget, under three frames.</title>
+  <rect x="0" y="0" width="960" height="400" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">Pressing the Art control to leave Look: when the left panel arrives</text>
+  <text x="16" y="54" fill="#AAAAAA">One tick is one frame at 60 Hz, 16.7 ms. The vertical axis is how much of the left panel is back.</text>
+
+  <line x1="80" y1="300" x2="920" y2="300" stroke="#555555" stroke-width="2"/>
+  <line x1="80" y1="140" x2="80" y2="300" stroke="#555555" stroke-width="2"/>
+  <text x="68" y="146" fill="#AAAAAA" text-anchor="end">all</text>
+  <text x="68" y="304" fill="#AAAAAA" text-anchor="end">none</text>
+
+  <line x1="80" y1="300" x2="80" y2="308" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="80" y="326" fill="#AAAAAA" text-anchor="middle">0</text>
+  <line x1="290" y1="300" x2="290" y2="308" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="290" y="326" fill="#AAAAAA" text-anchor="middle">5</text>
+  <line x1="500" y1="300" x2="500" y2="308" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="500" y="326" fill="#AAAAAA" text-anchor="middle">10</text>
+  <line x1="710" y1="300" x2="710" y2="308" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="710" y="326" fill="#AAAAAA" text-anchor="middle">15</text>
+  <line x1="836" y1="300" x2="836" y2="308" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="836" y="326" fill="#AAAAAA" text-anchor="middle">18</text>
+  <text x="500" y="352" fill="#AAAAAA" text-anchor="middle">frames after the press</text>
+
+  <line x1="183" y1="96" x2="183" y2="300" stroke="#FFFF55" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="193" y="108" fill="#FFFF55">41 ms: the reveal budget</text>
+
+  <path d="M 122 300 C 420 300 580 142 878 142 L 920 142" fill="none" stroke="#FF5555" stroke-width="3"/>
+  <text x="560" y="250" fill="#FF5555">Today: the bars are back in frame 1,</text>
+  <text x="560" y="270" fill="#FF5555">the panel glides in for 0.3 s and the</text>
+  <text x="560" y="290" fill="#FF5555">share counts up through every number.</text>
+
+  <path d="M 80 300 L 122 300 L 122 134 L 920 134" fill="none" stroke="#55FFFF" stroke-width="3"/>
+  <text x="300" y="126" fill="#55FFFF">Proposed: everything is back in frame 1.</text>
+  <text x="210" y="220" fill="#AAAAAA">Dragging the divider</text>
+  <text x="210" y="240" fill="#AAAAAA">still glides.</text>
+</svg>

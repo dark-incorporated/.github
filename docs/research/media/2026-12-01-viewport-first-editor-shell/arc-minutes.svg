@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>An eye at the left looks at a letter of height h on a screen at distance d. The angle the letter fills at the eye, in arc minutes, is about 3438 times h divided by d. An example: 3 millimetres at 400 millimetres is 25.8 arc minutes.</title>
+  <rect x="0" y="0" width="960" height="400" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">Type size as an angle at the eye</text>
+  <text x="16" y="54" fill="#AAAAAA">The editor knows pixels. A reader's eye knows how much of its view a letter fills.</text>
+
+  <circle cx="110" cy="220" r="26" fill="#000055" stroke="#55FFFF" stroke-width="2"/>
+  <circle cx="122" cy="220" r="9" fill="#55FFFF"/>
+  <text x="110" y="276" fill="#55FFFF" text-anchor="middle">eye</text>
+  <line x1="136" y1="220" x2="560" y2="190" stroke="#FFFF55" stroke-width="2"/>
+  <line x1="136" y1="220" x2="560" y2="250" stroke="#FFFF55" stroke-width="2"/>
+  <line x1="560" y1="130" x2="560" y2="310" stroke="#555555" stroke-width="2"/>
+  <text x="560" y="332" fill="#555555" text-anchor="middle">the screen</text>
+  <rect x="556" y="190" width="8" height="60" fill="#FFFFFF"/>
+  <text x="576" y="226" fill="#FFFFFF">h</text>
+  <line x1="136" y1="290" x2="556" y2="290" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="346" y="312" fill="#AAAAAA" text-anchor="middle">d: how far you sit</text>
+  <path d="M 188 216 A 54 54 0 0 1 188 224" fill="none" stroke="#FFFF55" stroke-width="2"/>
+  <text x="206" y="186" fill="#FFFF55">the angle</text>
+  <text x="346" y="160" fill="#FFFFFF" text-anchor="middle">h: one letter's height</text>
+
+  <text x="700" y="110" fill="#FFFFFF">arc minutes</text>
+  <text x="700" y="132" fill="#FFFFFF">  = 3438 x h / d</text>
+  <text x="700" y="170" fill="#AAAAAA">3 mm at 400 mm</text>
+  <text x="700" y="192" fill="#AAAAAA">  = 25.8 arc minutes</text>
+  <text x="700" y="214" fill="#AAAAAA">  (arithmetic, not</text>
+  <text x="700" y="236" fill="#AAAAAA">  a measurement)</text>
+  <text x="700" y="274" fill="#FF55FF">The one display study:</text>
+  <text x="700" y="296" fill="#FF55FF">at least 25 is the</text>
+  <text x="700" y="318" fill="#FF55FF">target; 23 is slightly</text>
+  <text x="700" y="340" fill="#FF55FF">deficient.</text>
+</svg>

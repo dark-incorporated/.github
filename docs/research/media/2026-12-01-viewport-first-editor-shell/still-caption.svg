@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>A picture of the bedroom with a caption strip under it that names the map, the workspace, the scope, the window size and what was drawn over the room; to the right, the editor's own state says the same words.</title>
+  <rect x="0" y="0" width="960" height="440" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">A picture says which shell it was taken in</text>
+  <text x="16" y="54" fill="#AAAAAA">The strip is added to the file, never to the screen, so the room's share does not move.</text>
+
+  <rect x="40" y="80" width="560" height="300" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <rect x="150" y="150" width="110" height="70" fill="#5500AA" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="205" y="190" fill="#FFFFFF" text-anchor="middle">armchair</text>
+  <rect x="300" y="250" width="170" height="60" fill="#AA5500" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="385" y="285" fill="#FFFFFF" text-anchor="middle">sofa</text>
+  <rect x="440" y="140" width="70" height="60" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="475" y="175" fill="#FFFFFF" text-anchor="middle">pouffe</text>
+  <text x="320" y="110" fill="#AAAAAA" text-anchor="middle">the picture: unchanged pixels</text>
+
+  <rect x="40" y="380" width="560" height="34" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="52" y="402" fill="#FFFFFF">bedroom, Map, Look, 1280 x 720, drawn: Art chip, cue, compass</text>
+  <text x="320" y="434" fill="#AAAAAA" text-anchor="middle">22 px caption strip</text>
+
+  <line x1="610" y1="397" x2="660" y2="397" stroke="#FFFF55" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="665" y="378" fill="#FFFF55">the same words</text>
+  <text x="665" y="398" fill="#FFFF55">in the state an</text>
+  <text x="665" y="418" fill="#FFFF55">agent reads</text>
+
+  <rect x="640" y="90" width="300" height="190" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="656" y="116" fill="#55FFFF">the editor's state</text>
+  <text x="656" y="146" fill="#AAAAAA">scope</text>
+  <text x="760" y="146" fill="#FFFFFF">Look</text>
+  <text x="656" y="170" fill="#AAAAAA">folded</text>
+  <text x="760" y="170" fill="#FFFFFF">bars, docks,</text>
+  <text x="760" y="190" fill="#FFFFFF">toolbar</text>
+  <text x="656" y="214" fill="#AAAAAA">drawn</text>
+  <text x="760" y="214" fill="#FFFFFF">Art chip, cue,</text>
+  <text x="760" y="234" fill="#FFFFFF">compass</text>
+  <text x="656" y="262" fill="#AAAAAA">window</text>
+  <text x="760" y="262" fill="#FFFFFF">1280 x 720</text>
+</svg>

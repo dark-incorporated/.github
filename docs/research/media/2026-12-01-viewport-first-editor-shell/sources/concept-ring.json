@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Draw a thin amber ring on the floor around the teal armchair and another around the round teal side table. Add one small flat chip directly below the existing chip at the top left, one line high, in the same style: a near-black rounded backing with light monospace text reading 'Night Shift holds: tidy the bedroom'. Add nothing else.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Draw a thin amber ring on the floor around the teal armchair and another around the round teal side table. Add one small flat chip directly below the existing chip at the top left, one line high, in the same style: a near-black rounded backing with light monospace text reading 'Night Shift holds: tidy the bedroom'. Add nothing else. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-look.png",
+      "sha256": "fb923504a14e7ccf67f8f486d35de16d8e91786853cd64d533395b69ce3215ec"
+    }
+  ],
+  "cost_usd": 0.140024,
+  "generated": "2026-12-02T01:13:48Z",
+  "output_sha256": "a10a4a9591e88d62b1b50dbf442f331142392209c9d6a3e94d72de03420fc4a3"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add one small flat chip in the bottom-left corner of the window, immediately to the right of the axis gizmo, left-aligned and level with the gizmo's lower edge, not centred: one line high, a near-black rounded backing with light monospace text reading 'Map  Cmd+2' and a tiny map icon to the left of the text. Add nothing else.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add one small flat chip in the bottom-left corner of the window, immediately to the right of the axis gizmo, left-aligned and level with the gizmo's lower edge, not centred: one line high, a near-black rounded backing with light monospace text reading 'Map  Cmd+2' and a tiny map icon to the left of the text. Add nothing else. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-look-rest.png",
+      "sha256": "e88e8680017c0ec2deaa86f2b90dfe493dcd3e0084ca7c062adacd19ce681e37"
+    }
+  ],
+  "cost_usd": 0.140082,
+  "generated": "2026-12-02T01:16:28Z",
+  "output_sha256": "2df8192789ce57394b6e57e8e79530aaf258fee5c5c0766b9eab7f3e96dfe720"
+}

@@ -1,0 +1,328 @@
+{
+ "subset": "house",
+ "figures": [
+  {
+   "name": "today-work",
+   "kind": "still",
+   "source": "sources/today-work.png",
+   "crop": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "reduce": 1,
+   "marks": [
+    {
+     "rect": [
+      0,
+      0,
+      1280,
+      110
+     ],
+     "name": "THREE BARS",
+     "lines": [
+      "MENU, CHROME, TOOLS"
+     ]
+    },
+    {
+     "rect": [
+      44,
+      125,
+      247,
+      673
+     ],
+     "name": "A DOCK",
+     "lines": [
+      "FOLDED IN LOOK"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      290,
+      125,
+      625,
+      162
+     ],
+     "name": "THE CUE",
+     "lines": [
+      "A CHANGE NOT YET",
+      "LOOKED AT"
+     ]
+    },
+    {
+     "rect": [
+      948,
+      125,
+      1266,
+      673
+     ],
+     "name": "ANOTHER DOCK",
+     "lines": [
+      "FOLDED IN LOOK"
+     ]
+    },
+    {
+     "rect": [
+      1056,
+      693,
+      1122,
+      716
+     ],
+     "name": "THE ART CONTROL",
+     "lines": [
+      "41 PER CENT OF THE",
+      "WINDOW IS THE ROOM"
+     ]
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory 5a5279b3963d0289ff06cfad8ae86864f8fb4e67",
+    "host": "big, Xvfb 1280x720",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "Map workspace in the default layout; blueprint_apply_operation placement_set_yaw armchair 200 -> 245 (the Night Shift's, through the MCP server); three seconds; blueprint_frame_view on rect [-2.6, -2.1, 2.6, 2.1]; blueprint_capture_still; nothing selected, no pointer over a piece",
+    "captured": "2026-12-02T01:00:04Z",
+    "sha256": "88dfd25dad0bc25d960c129d59c9f0b36db766b4bf8667b0ca4f1cc60218aa92"
+   }
+  },
+  {
+   "name": "today-look",
+   "kind": "still",
+   "source": "sources/today-look.png",
+   "crop": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "reduce": 1,
+   "marks": [
+    {
+     "rect": [
+      14,
+      14,
+      348,
+      52
+     ],
+     "name": "THE CUE",
+     "lines": [
+      "THE ONE LINE ABOUT",
+      "THE NIGHT SHIFT"
+     ]
+    },
+    {
+     "rect": [
+      14,
+      604,
+      114,
+      706
+     ],
+     "name": "THE COMPASS",
+     "lines": [
+      "KEPT IN LOOK"
+     ]
+    },
+    {
+     "rect": [
+      1191,
+      681,
+      1266,
+      706
+     ],
+     "name": "THE ART CONTROL",
+     "lines": [
+      "ALL OF THE WINDOW",
+      "IS THE ROOM"
+     ]
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory 5a5279b3963d0289ff06cfad8ae86864f8fb4e67",
+    "host": "big, Xvfb 1280x720",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "the same state; Shift+Ctrl+M (shell.zen, Look); two seconds; blueprint_frame_view on the same rect; blueprint_capture_still",
+    "captured": "2026-12-02T01:00:23Z",
+    "sha256": "fb923504a14e7ccf67f8f486d35de16d8e91786853cd64d533395b69ce3215ec"
+   }
+  },
+  {
+   "name": "today-left-folded",
+   "kind": "still",
+   "source": "sources/today-left-folded.png",
+   "crop": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "reduce": 1,
+   "marks": [
+    {
+     "rect": [
+      0,
+      112,
+      44,
+      690
+     ],
+     "name": "THE LEFT DOCK",
+     "lines": [
+      "FOLDED BY CMD+B",
+      "TO ITS ICON RAIL"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      948,
+      125,
+      1266,
+      673
+     ],
+     "name": "THE RIGHT DOCK",
+     "lines": [
+      "STILL THERE"
+     ]
+    },
+    {
+     "rect": [
+      1056,
+      693,
+      1128,
+      716
+     ],
+     "name": "THE ART CONTROL",
+     "lines": [
+      "56 PER CENT NOW"
+     ]
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory 5a5279b3963d0289ff06cfad8ae86864f8fb4e67",
+    "host": "big, Xvfb 1280x720",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "Shift+Ctrl+M (leave Look); Ctrl+B (shell.left_panel) slides the left panel shut; two seconds; blueprint_frame_view; blueprint_capture_still",
+    "captured": "2026-12-02T01:01:20Z",
+    "sha256": "7f52e1067d1773d13a57d9775538c35cfd37a40b65169c768de6f9753a467077"
+   }
+  },
+  {
+   "name": "today-handback",
+   "kind": "still",
+   "source": "sources/today-handback.png",
+   "crop": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "reduce": 1,
+   "marks": [
+    {
+     "rect": [
+      402,
+      138,
+      878,
+      582
+     ],
+     "name": "THE HAND-BACK",
+     "lines": [
+      "KEEP IT OR UNDO ALL"
+     ]
+    },
+    {
+     "rect": [
+      414,
+      258,
+      866,
+      340
+     ],
+     "name": "THE STEPS",
+     "lines": [
+      "ONE LINE PER",
+      "OPERATION"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      414,
+      481,
+      866,
+      545
+     ],
+     "name": "TWO BUTTONS",
+     "lines": [
+      "UNDO 2 OPERATIONS",
+      "KEEP"
+     ],
+     "badge": "right"
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory 5a5279b3963d0289ff06cfad8ae86864f8fb4e67",
+    "host": "big, Xvfb 1280x720",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "Ctrl+B (left panel back); Shift+Ctrl+M (Look); placement_set_yaw armchair 245 -> 290 and pouffe 0 -> 45; blueprint_present for both, so the hand-back question card stands over the room; blueprint_capture_still",
+    "captured": "2026-12-02T01:01:56Z",
+    "sha256": "e120cb7346b72f5197ec57aae9d1c4cf090f9c15f551894c160b2f908115385b"
+   }
+  },
+  {
+   "name": "concept-marks",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-look.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add a thin cyan line, two pixels thick, lying on the floor along the near edge of the teal armchair, and the same along the near edge of the small zigzag-patterned cube beside it, each as long as that edge. The red sofa gets no line. Add no text and no other mark."
+  },
+  {
+   "name": "concept-ring",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-look.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Draw a thin amber ring on the floor around the teal armchair and another around the round teal side table. Add one small flat chip directly below the existing chip at the top left, one line high, in the same style: a near-black rounded backing with light monospace text reading 'Night Shift holds: tidy the bedroom'. Add nothing else."
+  },
+  {
+   "name": "concept-workspace",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-look-rest.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add one small flat chip in the bottom-left corner of the window, immediately to the right of the axis gizmo, left-aligned and level with the gizmo's lower edge, not centred: one line high, a near-black rounded backing with light monospace text reading 'Map  Cmd+2' and a tiny map icon to the left of the text. Add nothing else."
+  },
+  {
+   "name": "concept-pair",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-handback.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Replace the Steps list inside the question card with two small pictures of the room side by side, the left captioned 'Before' and the right 'After', and under them one caption 'camera moved'. Keep the card's two buttons, 'Undo 2 operations' and 'Keep', unchanged. Add nothing else."
+  }
+ ]
+}

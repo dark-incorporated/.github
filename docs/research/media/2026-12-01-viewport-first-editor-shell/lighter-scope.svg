@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>Two windows drawn as plain boxes, not to scale. Work today has a menu bar, a chrome bar and a toolbar at the top, a status band at the bottom, a dock on each side and the room between the docks. The lighter scope folds the four bands and keeps both docks, so the room and the docks grow by exactly the height of the bands that folded.</title>
+  <rect x="0" y="0" width="960" height="420" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">The lighter scope between Work and Look</text>
+  <text x="16" y="54" fill="#AAAAAA">Plain boxes, not to scale. The same window before and after the one new key.</text>
+
+  <rect x="40" y="90" width="400" height="290" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="56" y="112" fill="#FF5555" font-size="16">Work, today</text>
+  <rect x="56" y="122" width="368" height="16" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="56" y="140" width="368" height="16" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="56" y="158" width="368" height="16" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="240" y="135" fill="#FFFFFF" font-size="11" text-anchor="middle">menu bar</text>
+  <text x="240" y="153" fill="#FFFFFF" font-size="11" text-anchor="middle">chrome bar</text>
+  <text x="240" y="171" fill="#FFFFFF" font-size="11" text-anchor="middle">toolbar</text>
+  <rect x="56" y="180" width="76" height="150" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <text x="94" y="260" fill="#AAAAAA" font-size="12" text-anchor="middle">dock</text>
+  <rect x="348" y="180" width="76" height="150" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <text x="386" y="260" fill="#AAAAAA" font-size="12" text-anchor="middle">dock</text>
+  <rect x="140" y="180" width="200" height="150" fill="#000000" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="240" y="260" fill="#AAAAAA" text-anchor="middle">the room</text>
+  <rect x="56" y="334" width="368" height="16" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="240" y="347" fill="#FFFFFF" font-size="11" text-anchor="middle">status band</text>
+  <text x="56" y="370" fill="#AAAAAA" font-size="12">Four bands stand; the room is 41% of the window.</text>
+
+  <rect x="520" y="90" width="400" height="290" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="536" y="112" fill="#55FFFF" font-size="16">The lighter scope</text>
+  <rect x="536" y="122" width="76" height="228" fill="#000055" stroke="#55FFFF" stroke-width="2"/>
+  <text x="574" y="236" fill="#AAAAAA" font-size="12" text-anchor="middle">dock</text>
+  <rect x="828" y="122" width="76" height="228" fill="#000055" stroke="#55FFFF" stroke-width="2"/>
+  <text x="866" y="236" fill="#AAAAAA" font-size="12" text-anchor="middle">dock</text>
+  <rect x="620" y="122" width="200" height="228" fill="#000000" stroke="#55FFFF" stroke-width="2"/>
+  <text x="720" y="236" fill="#FFFFFF" text-anchor="middle">the room</text>
+  <text x="536" y="370" fill="#AAAAAA" font-size="12">The four bands are folded; both docks stay.</text>
+</svg>

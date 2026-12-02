@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>Two rows. A readable seed of three colours, base, accent and contrast, becomes a ladder of surfaces and the skin is used. A seed whose text on a surface would read at 3.9 to 1 is refused by name, and the last skin that worked stays.</title>
+  <rect x="0" y="0" width="960" height="440" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">A skin from three colours, checked before it is shown</text>
+  <text x="16" y="54" fill="#AAAAAA">The three skins that ship stay as written; the check runs on whatever skin you pick.</text>
+
+  <text x="16" y="96" fill="#55FFFF" font-size="16">A readable seed</text>
+  <rect x="16" y="112" width="70" height="70" fill="#000055" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="51" y="202" fill="#AAAAAA" text-anchor="middle">base</text>
+  <rect x="100" y="112" width="70" height="70" fill="#00AAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="135" y="202" fill="#AAAAAA" text-anchor="middle">accent</text>
+  <rect x="184" y="112" width="70" height="70" fill="#FFFFFF" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="219" y="202" fill="#AAAAAA" text-anchor="middle">contrast</text>
+  <line x1="274" y1="147" x2="330" y2="147" stroke="#FFFF55" stroke-width="3"/>
+  <text x="302" y="136" fill="#FFFF55" text-anchor="middle">derive</text>
+  <rect x="340" y="112" width="60" height="70" fill="#000000" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="400" y="112" width="60" height="70" fill="#000055" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="460" y="112" width="60" height="70" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="520" y="112" width="60" height="70" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="580" y="112" width="60" height="70" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="640" y="112" width="60" height="70" fill="#FFFFFF" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="520" y="202" fill="#AAAAAA" text-anchor="middle">a ladder of surfaces and inks</text>
+  <text x="720" y="140" fill="#55FFFF">every pair reads:</text>
+  <text x="720" y="162" fill="#55FFFF">the skin is used</text>
+
+  <text x="16" y="276" fill="#FF5555" font-size="16">A seed that fails</text>
+  <rect x="16" y="292" width="70" height="70" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="51" y="382" fill="#AAAAAA" text-anchor="middle">base</text>
+  <rect x="100" y="292" width="70" height="70" fill="#AA5500" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="135" y="382" fill="#AAAAAA" text-anchor="middle">accent</text>
+  <rect x="184" y="292" width="70" height="70" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="219" y="382" fill="#AAAAAA" text-anchor="middle">contrast</text>
+  <line x1="274" y1="327" x2="330" y2="327" stroke="#FFFF55" stroke-width="3"/>
+  <text x="302" y="316" fill="#FFFF55" text-anchor="middle">derive</text>
+  <rect x="340" y="292" width="60" height="70" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="400" y="292" width="60" height="70" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="460" y="292" width="60" height="70" fill="#555555" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="520" y="292" width="60" height="70" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="580" y="292" width="60" height="70" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <rect x="640" y="292" width="60" height="70" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="720" y="312" fill="#FF5555">refused: text on</text>
+  <text x="720" y="334" fill="#FF5555">surface reads 3.9 to 1.</text>
+  <text x="720" y="364" fill="#FFFFFF">The last skin that worked</text>
+  <text x="720" y="386" fill="#FFFFFF">stays on screen.</text>
+</svg>

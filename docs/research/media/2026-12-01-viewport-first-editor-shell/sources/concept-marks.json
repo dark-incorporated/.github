@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add a thin cyan line, two pixels thick, lying on the floor along the near edge of the teal armchair, and the same along the near edge of the small zigzag-patterned cube beside it, each as long as that edge. The red sofa gets no line. Add no text and no other mark.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept. Keep the room, every piece of furniture, the camera angle, the axis gizmo and every interface element that is not named below exactly as they are: do not add, remove or move any object. Add a thin cyan line, two pixels thick, lying on the floor along the near edge of the teal armchair, and the same along the near edge of the small zigzag-patterned cube beside it, each as long as that edge. The red sofa gets no line. Add no text and no other mark. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-look.png",
+      "sha256": "fb923504a14e7ccf67f8f486d35de16d8e91786853cd64d533395b69ce3215ec"
+    }
+  ],
+  "cost_usd": 0.13934,
+  "generated": "2026-12-02T01:13:21Z",
+  "output_sha256": "04902db61ca9d779dad6c13b7c93cba725006ef69c6041368447734fc0be63c4"
+}

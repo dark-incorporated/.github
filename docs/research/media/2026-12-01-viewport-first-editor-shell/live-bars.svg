@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>You edit the bar height in your style file from 26 to 40. Today the colours change at once and the bars stay 26 until a workspace switch rebuilds them in 205 to 275 milliseconds. Proposed, the bars measure 40 in the next frame and nothing is rebuilt.</title>
+  <rect x="0" y="0" width="960" height="420" fill="#000000"/>
+  <text x="16" y="30" fill="#FFFFFF" font-size="18">Editing the bar height in your style file</text>
+  <text x="16" y="54" fill="#AAAAAA">Bars drawn at twice their size. The file now says 40; before it said 26.</text>
+
+  <rect x="40" y="90" width="400" height="290" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="56" y="116" fill="#FF5555" font-size="16">Today, after the edit</text>
+  <rect x="64" y="140" width="352" height="52" fill="#005555" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="240" y="172" fill="#FFFFFF" text-anchor="middle">the bar: still 26</text>
+  <rect x="64" y="204" width="352" height="84" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <text x="240" y="252" fill="#AAAAAA" text-anchor="middle">the room</text>
+  <text x="56" y="322" fill="#AAAAAA">Colours changed at once.</text>
+  <text x="56" y="344" fill="#AAAAAA">The bar waits for a workspace</text>
+  <text x="56" y="366" fill="#AAAAAA">switch: a rebuild, 205 to 275 ms.</text>
+
+  <rect x="520" y="90" width="400" height="290" fill="#000000" stroke="#555555" stroke-width="2"/>
+  <text x="536" y="116" fill="#55FFFF" font-size="16">Proposed, the next frame</text>
+  <rect x="544" y="140" width="352" height="80" fill="#005555" stroke="#55FFFF" stroke-width="2"/>
+  <text x="720" y="186" fill="#FFFFFF" text-anchor="middle">the bar: 40</text>
+  <rect x="544" y="232" width="352" height="56" fill="#000055" stroke="#555555" stroke-width="2"/>
+  <text x="720" y="266" fill="#AAAAAA" text-anchor="middle">the room</text>
+  <text x="536" y="322" fill="#AAAAAA">Only the bars and the divider.</text>
+  <text x="536" y="344" fill="#AAAAAA">Nothing is rebuilt; the room's</text>
+  <text x="536" y="366" fill="#AAAAAA">share is measured again.</text>
+</svg>

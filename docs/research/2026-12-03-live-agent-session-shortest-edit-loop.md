@@ -4,8 +4,8 @@ Written 2026-12-03 at .github commit d543639. **Status: findings and proposals, 
 
 Tier: exhaustive (six lenses).
 Seed: none; the subject came from the owner's brief and is not in `ideas.md`.
-Synthesis: home-still `syntheses` doc_id `PENDING_SYNTHESIS_ID`.
-Guide: PENDING_GUIDE
+Synthesis: home-still `syntheses` doc_id `3d21b8a2-how-should-a-live-agent-session-omp-or-another-be-tied-into`.
+Guide: [2026-12-03-live-agent-session-shortest-edit-loop.guide.md](2026-12-03-live-agent-session-shortest-edit-loop.guide.md)
 Revisits [the point-and-note editor UI](2026-11-28-point-and-note-agentic-editor-ui.md), [diminutive UI design](2026-11-29-diminutive-ui-design-in-game-editor.md) and [undo grouping for agent edits](2026-11-28-undo-grouping-for-agent-edits.md); none of them is edited.
 
 The owner's brief, verbatim: "I want to design a system where the Oh My Pie [omp] or some other agent harness is tied into a live session of the Dark Editor. And kind of like the debug command that I have [Cmd+D], I can click on things and I can send notes to the agent and let it change things to my liking. The idea here is to make the absolute shortest feedback loop between the human seeing something in the game editor and an agent making that change and updating it so that the human can see it."

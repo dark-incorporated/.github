@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a bug-report dialog that already knows which style rule draws the thing you pointed at. Keep the room, every piece of furniture, the camera angle, the left toolbar and the dimmed overlay exactly as they are; do not add, remove or move any object. Keep the dialog's title 'Report to those who make Dark Factory', the field label 'What is wrong', the empty text field and the two buttons 'Cancel' and 'Save report'. Change the line under the title to 'Picked: the Look button, top left'. Add under it one line of smaller grey text: 'Drawn by style/editor.yaml, line 112. A change shows in about a second.' Add no other text, logo, watermark or caption.",
+  "sent_prompt": "Redraw this screenshot of a 3D level editor as a design concept for a bug-report dialog that already knows which style rule draws the thing you pointed at. Keep the room, every piece of furniture, the camera angle, the left toolbar and the dimmed overlay exactly as they are; do not add, remove or move any object. Keep the dialog's title 'Report to those who make Dark Factory', the field label 'What is wrong', the empty text field and the two buttons 'Cancel' and 'Save report'. Change the line under the title to 'Picked: the Look button, top left'. Add under it one line of smaller grey text: 'Drawn by style/editor.yaml, line 112. A change shows in about a second.' Add no other text, logo, watermark or caption. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-report-dialog.png",
+      "sha256": "312cfe80afba131f317601702102601bed2ccc085c5309af899518f839140c4c"
+    }
+  ],
+  "cost_usd": 0.1398,
+  "generated": "2026-12-03T18:36:43Z",
+  "output_sha256": "2dcd1f8ba57426723f95546174e6a2e5cb70c11f4ce2440984f123a7a86add95"
+}

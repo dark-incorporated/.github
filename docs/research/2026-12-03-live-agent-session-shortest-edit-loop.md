@@ -1,10 +1,10 @@
 # A live agent session in the running Dark Factory: the shortest loop from pointing at something to seeing it change
 
-Written 2026-12-03 at .github commit d543639. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
+Written 2026-12-03 at .github commit d543639; nine papers the owner supplied were read and added on 2026-12-04. **Status: findings and proposals, not a decision.** Adopted through /dark-inc-feature-backlog.
 
 Tier: exhaustive (six lenses).
 Seed: none; the subject came from the owner's brief and is not in `ideas.md`.
-Synthesis: home-still `syntheses` doc_id `3d21b8a2-how-should-a-live-agent-session-omp-or-another-be-tied-into`.
+Synthesis: home-still `syntheses` doc_id `3d21b8a2-how-should-a-live-agent-session-omp-or-another-be-tied-into`; the nine papers added on 2026-12-04 are in the addendum `1e66546e-addendum-nine-response-time-progress-and-interruption-papers`.
 Guide: [2026-12-03-live-agent-session-shortest-edit-loop.guide.md](2026-12-03-live-agent-session-shortest-edit-loop.guide.md)
 Revisits [the point-and-note editor UI](2026-11-28-point-and-note-agentic-editor-ui.md), [diminutive UI design](2026-11-29-diminutive-ui-design-in-game-editor.md) and [undo grouping for agent edits](2026-11-28-undo-grouping-for-agent-edits.md); none of them is edited.
 
@@ -25,7 +25,7 @@ The research questions:
 
 ## Sources
 
-68 papers were read (28 were already in the home-still corpus, 40 were acquired this run) and 129 web and code pages have notes (104 read, 25 reported from a captured page whose text was checked only in part).
+77 papers were read (28 were already in the home-still corpus, 40 were acquired this run and 9 were supplied by the owner on 2026-12-04, after the first draft) and 129 web and code pages have notes (104 read, 25 reported from a captured page whose text was checked only in part).
 `Confidence` is `read` when the passages used were read and cited, and `reported` when a note rests on a captured page read in part.
 Papers are named by first author and year, web pages by their title.
 
@@ -48,11 +48,15 @@ Papers are named by first author and year, web pages by their title.
 | Chen et al. 2026: Worth the Wait? How Response Time and Streaming Shape Judgments of Generative… | paper | doi:10.48550/arxiv.2611.33050 (`10.48550_arxiv.2611.33050`) | read | RQ1, RQ5: Shows streaming versus instant display involves trade-offs, so measure arrival speed and perceived progress separately. |
 | Choi et al. 2025: GenPara: Enhancing the 3D Design Editing Process by Inferring Users' Regions of… | paper | doi:10.1145/3706598.3713502 (`10.1145_3706598.3713502`) | read | RQ3, RQ5: Shows picks can carry intent without description, but fewer prompts doubled session time, so measure pixels not prompts. |
 | Cornejo et al. 2024: A family of experiments about how developers perceive delayed system response… | paper | doi:10.1007/s11219-024-09660-w (`10.1007_s11219-024-09660-w`) | read | RQ1, RQ4: Shows tolerable delay varies by operation, so one-second reloads need no progress indicator. |
+| Cutrell et al. 2001: Effects of instant messaging interruptions on computing tasks | paper | doi:10.1145/633292.633351 (`10.1145_633292.633351`) | read | RQ1, RQ5: Shows relevant messages cost less to read and resume from, and people finish typing before they switch, so a hand-back waits for the gesture. |
+| Dabrowski and Munson 2011: 40 Years of searching for the best computer system response time | paper | doi:10.1016/j.intcom.2011.05.008 (`10.1016_j.intcom.2011.05.008`) | read | RQ1, RQ4: Reviews forty years of studies and splits control tasks, which need an immediate response, from conversational ones, where feedback mitigates a wait. |
 | Dhanorkar et al. 2026: Human oversight of agentic systems in practice: Examining the oversight work… | paper | doi:10.1145/3805689.3812402 (`10.1145_3805689.3812402`) | read | RQ1, RQ5: Shows people will not watch continuously, so they need a reviewable plan up front and correction without restarting. |
+| Doherty and Sorenson 2015: Keeping users in the flow: Mapping system responsiveness with user experience | paper | doi:10.1016/j.promfg.2015.07.436 (`10.1016_j.promfg.2015.07.436`) | read | RQ1, RQ4: Proposes response-time bands in which waits of 10 s to 5 min lose attention and need progress feedback; a framework without data. |
 | Fan et al. 2026: An Empirical Study of Harness Design for Coding Agents | paper | doi:10.48550/arxiv.2609.20804 (`10.48550_arxiv.2609.20804`) | read | RQ1, RQ3: Reports planning cuts cost for strong models, and agents rarely fetch optional context, so push it. |
 | Ferdowsi et al. 2023: Validating AI-Generated Code with Live Programming | paper | doi:10.1145/3613904.3642495 (`10.1145_3613904.3642495`) | read | RQ2, RQ4, RQ5: Shows live feedback changes how people inspect and judge results rather than how quickly they finish. |
 | Grounded Copilot: How Programmers Interact with Code-Generating Models (Barke, James, Polikarpova… | paper | doi:10.1145/3586030 (`10.1145_3586030`) | read | RQ1, RQ5: Shows pointed requests are acceleration needing quiet application, while open remarks are exploration, and interruptions cost flow. |
 | Guzdial et al. 2019: Friend, Collaborator, Student, Manager: How Design of an AI-Driven Game Level… | paper | doi:10.1145/3290605.3300854 (`10.1145_3290605.3300854`) | read | RQ1, RQ5, RQ6: Shows how people experienced an AI working alongside them in a level editor, with cautions about control. |
+| Harrison et al. 2007: Rethinking the progress bar | paper | doi:10.1145/1294211.1294231 (`10.1145_1294211.1294231`) | read | RQ4: Shows pauses near the end make a wait feel longer and accelerating progress feels faster, so slow, variable stages go first. |
 | Heer 2019: Agency plus automation: Designing artificial intelligence into interactive… | paper | doi:10.1073/pnas.1807184115 (`10.1073_pnas.1807184115`) | read | RQ3, RQ5: Shows suggestions seeded from the current focus get used, so picks should resolve context. |
 | Horvitz 1999: Principles of mixed-initiative user interfaces | paper | doi:10.1145/302979.303030 (`10.1145_302979.303030`) | read | RQ2, RQ5: Gives a threshold rule for acting or asking first, weighing intent, value and attention cost. |
 | Hua et al. 2024: Interactive Speculative Planning: Enhance Agent Efficiency through Co-design of… | paper | doi:10.48550/arxiv.2410.00079 (`10.48550_arxiv.2410.00079`) | read | RQ1: Reports speculation cutting agent latency by roughly 19 to 42 percent, though a build-checked edit transfers imperfectly. |
@@ -69,9 +73,12 @@ Papers are named by first author and year, web pages by their title.
 | Liu et al. 2023: CoQuest: Exploring Research Question Co-Creation with an LLM-based Agent | paper | doi:10.48550/arxiv.2310.06155 (`10.48550_arxiv.2310.06155`) | read | RQ1, RQ4: Shows a long model wait need not be dead time if people can read, annotate and queue meanwhile. |
 | Liu et al. 2026: Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems | paper | doi:10.48550/arXiv.2604.14228 (`10.48550_arxiv.2604.14228`) | read | RQ2: Pushing notes into a live session needs the editor to be the parent process, with hooks as control points. |
 | Maglio and Campbell 2000: Tradeoffs in displaying peripheral information | paper | doi:10.1145/332040.332438 (`10.1145_332040.332438`) | read | RQ4, RQ5: Shows continuously animating agent status costs 26-43% of concurrent task throughput, while event-driven status changes cost less. |
+| Mark et al. 2008: The cost of interrupted work: more speed and stress | paper | doi:10.1145/1357054.1357072 (`10.1145_1357054.1357072`) | read | RQ1, RQ5: Shows interrupted people work faster at the price of stress and effort, so a clock alone misses the cost. |
 | Masson et al. 2023: DirectGPT: A Direct Manipulation Interface to Interact with Large Language… | paper | doi:10.1145/3613904.3642462 (`10.1145_3613904.3642462`) | read | RQ3, RQ5: Shows pre-resolved picks saved about 46 seconds, and that previewing targets, stopping and scoped undo worked well. |
 | Miller 1968: Response time in man-computer conversational transactions | paper | doi:10.1145/1476589.1476628 (`10.1145_1476589.1476628`) | read | RQ1, RQ4: Shows feedback budgets vary by action type, from two seconds to tens of seconds. |
 | Mozannar et al. 2025: Magentic-UI: Towards Human-in-the-loop Agentic Systems | paper | doi:10.48550/arXiv.2507.22358 (`10.48550_arxiv.2507.22358`) | read | RQ2, RQ5, RQ6: Shows leave-and-return agent sessions need status cues, sparing approvals and visible control handover. |
+| Myers 1985: The importance of percent-done progress indicators for computer-human interfaces | paper | doi:10.1145/1165385.317459 (`10.1145_1165385.317459`) | read | RQ4: Shows people prefer a progress indicator during waits, while constant and variable waits were not rated differently. |
+| Nah 2004: A study on tolerable waiting time: how long are Web users willing to wait? | paper | doi:10.1080/01449290410001669914 (`10.1080_01449290410001669914`) | read | RQ1, RQ4: Shows a moving sign of work nearly tripled how long people waited the first time, and without it no one waited past 15 s later. |
 | Ning et al. 2026: Code as Agent Harness | paper | doi:10.48550/arxiv.2605.18747 (`10.48550_arxiv.2605.18747`) | read | RQ2: Approvals should be treated as durable state on a two-way channel, with interrupt, checkpoint, delegate and defer controls. |
 | Pu et al. 2025: Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of… | paper | doi:10.1145/3706598.3713357 (`10.1145_3706598.3713357`) | read | RQ1, RQ5: Shows an agent should mark where it works, highlight what it touched, and interrupt only at task boundaries. |
 | Rein et al. 2018: Exploratory and Live, Programming and Coding: A Literature Study Comparing… | paper | doi:10.22152/programming-journal.org/2019/3/1 (`10.22152_programming-journal.org_2019_3_1`) | read | RQ1, RQ4, RQ6: Separates live programming into evolving, creating and causing effects, guiding the choice of reload route. |
@@ -83,6 +90,7 @@ Papers are named by first author and year, web pages by their title.
 | Tan and Nov 2026: Counting the Wait: Effects of Temporal Feedback on Downstream Task Performance… | paper | doi:10.1145/3772318.3790475 (`10.1145_3772318.3790475`) | read | RQ1, RQ4, RQ5: Shows countdowns worsen how a wait feels compared with elapsed time, without changing actual throughput. |
 | Tan et al. 2026: The Impact of Response Latency and Task Type on Human-LLM Interaction and… | paper | doi:10.1145/3772318.3790716 (`10.1145_3772318.3790716`) | read | RQ1, RQ4: Shows a one-second reload goes unnoticed while a 57-second model wait needs explicit framing. |
 | Tang et al. 2026: Programming by Chat: A Large-Scale Behavioral Analysis of 11,579 Real-World… | paper | doi:10.48550/arXiv.2604.00436 (`10.48550_arxiv.2604.00436`) | read | RQ1, RQ3, RQ5: Shows real sessions are short follow-ups needing the current object, supporting a pre-resolved pick. |
+| Tanimoto 2013: A perspective on the evolution of live programming | paper | doi:10.1109/live.2013.6617346 (`10.1109_live.2013.6617346`) | read | RQ4, RQ6: Grades liveness by whether the program keeps running through an edit, and adds levels at which the environment acts on its own. |
 | Tesone et al. 2020: Preserving instance state during refactorings in live environments | paper | doi:10.1016/j.future.2020.04.010 (`10.1016_j.future.2020.04.010`) | read | RQ4, RQ5: Shows style reloads are safe, schema changes need migration, and failed structural edits roll back. |
 | The Magic of Slow-to-Fast and Constant: Evaluating Time Perception of Progress Bars (Wang, Kang… | paper | doi:10.48550/arxiv.2211.13909 (`10.48550_arxiv.2211.13909`) | read | RQ1, RQ4: Shows decelerating progress bars make waits feel about 13% longer than constant ones. |
 | Wang et al. 2024: OpenHands: An Open Platform for AI Software Developers as Generalist Agents | paper | doi:10.48550/arXiv.2407.16741 (`10.48550_arxiv.2407.16741`) | read | RQ2, RQ5: Describes one shared log of actions and observations, making notes appends and undo anchored. |
@@ -95,6 +103,7 @@ Papers are named by first author and year, web pages by their title.
 | Yakushev et al. 2026: LLMs are General Asynchronous Agents | paper | doi:10.48550/arxiv.2609.35427 (`10.48550_arxiv.2609.35427`) | read | RQ1, RQ2: Shows writing notes into a memory block the agent reads avoids a new turn. |
 | Yan et al. 2026: From Watching to Steering: Enabling Human-Coding Agent Collaboration through… | paper | doi:10.48550/arxiv.2611.04466 (`10.48550_arxiv.2611.04466`) | read | RQ1, RQ5: Shows live per-step traces speed fault finding, and forking keeps validated progress during intervention. |
 | Yang et al. 2024: SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering | paper | doi:10.48550/arXiv.2405.15793 (`10.48550_arxiv.2405.15793`) | read | RQ3: Shows giving agents the right place in a compact window beats whole files. |
+| Yeh et al. 2009: Sikuli: using GUI screenshots for search and automation | paper | doi:10.1145/1622176.1622213 (`10.1145_1622176.1622213`) | read | RQ3, RQ6: Shows pointing at an interface element by its picture is quicker than naming it, and that matching by pixels fails on themes and hidden elements. |
 | Zhai et al. 2026: Revisable by Design: A Theory of Streaming LLM Agent Execution | paper | doi:10.48550/arxiv.2604.23283 (`10.48550_arxiv.2604.23283`) | read | RQ2, RQ5: Shows a second note mid-task costs a conflict scan and discarded steps, favouring reversible actions. |
 | Zhang et al. 2024: AutoCodeRover: Autonomous Program Improvement | paper | doi:10.1145/3650212.3680384 (`10.1145_3650212.3680384`) | read | RQ3, RQ4: Shows how localising the target before editing cuts the tokens and steps an agent needs. |
 | Ziegler et al. 2026: Direct Manipulation and Natural Language Programming, Together at Last? | paper | doi:10.1145/3839487 (`10.1145_3839487`) | read | RQ3: Shows pairing direct manipulation with language works best when the brief is a structured edit in the editor's operations. |
@@ -250,28 +259,21 @@ Papers are named by first author and year, web pages by their title.
 ### Could not obtain
 
 The owner said paywalled items are not to be chased, so none was pursued by another route.
+On 2026-12-04 the owner supplied nine of the twenty-one (Cutrell et al. 2001, Dabrowski and Munson 2011, Doherty and Sorenson 2015, Harrison et al. 2007, Mark et al. 2008, Myers 1985, Nah 2004, Tanimoto 2013 and Yeh et al. 2009); they were read and are in the table above.
+The owner decided the other twelve will not be pursued.
 
-- A study on tolerable waiting time: how long are Web users willing to wait? (`doi:10.1080/01449290410001669914`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - How fast is fast enough? a study of the effects of latency in direct-touch pointing tasks (`doi:10.1145/2470654.2481317`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- Keeping Users in the Flow: Mapping System Responsiveness with User Experience (`doi:10.1016/j.promfg.2015.07.436`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- The importance of percent-done progress indicators for computer-human interfaces (`doi:10.1145/1165385.317459`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Faster progress bars: manipulating perceived duration with visual augmentations (`doi:10.1145/1753326.1753556`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- 40 Years of Searching for the Best Computer System Response Time (`doi:10.1016/j.intcom.2011.05.008`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- Rethinking the progress bar (`doi:10.1145/1294211.1294231`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Liveness in the Age of Agents: Are We Back to Compile-and-Run Cycles? (`doi:10.1145/3801119.3801131`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Response time and display rate in human performance with computers (`doi:10.1145/2514.2517`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - How live coding affects developers' coding behavior (`doi:10.1109/vlhcc.2014.6883013`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Towards Liveness in Game Development (`doi:10.1109/cig.2019.8848092`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- A perspective on the evolution of live programming (`doi:10.1109/live.2013.6617346`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Live in the Loop: Rapid Run-time Feedback for Prompts (`doi:10.1145/3772318.3791731`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Stylette: Styling the Web with Natural Language (`doi:10.1145/3491102.3501931`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- Sikuli: using GUI screenshots for search and automation (`doi:10.1145/1622176.1622213`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- The cost of interrupted work: more speed and stress (`doi:10.1145/1357054.1357072`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - Direct Manipulation Interfaces (`doi:10.1207/s15327051hci0104_2`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - PixelTone: a multimodal interface for image editing (`doi:10.1145/2470654.2481301`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - The Design Space of LLM-Based AI Coding Assistants: An Analysis of 90 Systems in Academia and Industry (`doi:10.1109/vl-hcc65237.2025.00041`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 - How Much Faster is Fast Enough? (`doi:10.1145/2702123.2702300`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
-- Effects of instant messaging interruptions on computing tasks (`doi:10.1145/633292.633351`): no PDF could be downloaded; Unpaywall, PubMed Central, Semantic Scholar, Europe PMC and CORE offered no open copy.
 
 ## What the sources say
 
@@ -295,8 +297,21 @@ Sources are named by system or authors and year; the `doc_id` in backticks is th
 - **How a wait is shown costs more than its length** (measured).
   A moving peripheral display cost 26 to 43 percent of concurrent editing and an event-driven one 26 percent (Maglio and Campbell 2000, n = 40, `10.1145_332040.332438`): "display motion rather than update feedback dominates performance".
   The same text shown at once instead of streamed lost 25.8 points of decisive votes, and extra waiting bought no credit but cost follow-ups, with the loss concentrated above a median wait of about 55 s (Worth the Wait 2026, 1,005 decisive votes, `10.48550_arxiv.2611.33050`).
+- **A visible sign of work buys time, up to a point** (measured, n = 70).
+  Without a sign of work, people gave up on a page that never loaded after 13 s on average the first time (median 9 s) and 3.3 s by the third; with a moving bar that gave no estimate they waited 37.6 s (median 22.6 s), then 6.7 s (Nah 2004, `10.1080_01449290410001669914`).
+  On the later tries nobody without the bar waited past 15 s: "without indications from the system that it is working, Web users are not willing to wait for more than 15 s".
+  It is 2004 web retrieval by students, so it says that a note's turn needs a visible sign of work, not how long a person will wait on an agent (reasoned).
+- **The kind of task sets the budget** (reasoned, a review and a framework).
+  A review of forty years of studies splits control tasks, for which "immediate response times are necessary", from conversational ones, where "some delays may be necessary to maintain the optimal pacing of the on-going conversation", and reports that "if some type of feedback is provided as the user waits for the system to respond, most of the effects described above can be mitigated" (Dabrowski and Munson 2011, `10.1016_j.intcom.2011.05.008`).
+  An industry framework puts waits of 10 s to 5 min in a band where people disengage and switch tasks and progress feedback is necessary: "Flow is broken when there is an interruption to the user's interaction with a technology, such as when there is a system delay that is unacceptable to the user" (Doherty and Sorenson 2015, `10.1016_j.promfg.2015.07.436`).
+  For the editor: the camera, a pick and typing a note are control tasks, a note's turn is a conversation, and both drills fall in the band where a person leaves the thing.
 - **An interruption costs what its position costs** (measured).
   Resumption took 464, 1,012 and 1,702 ms by where the interruption landed (Iqbal and Bailey 2006, n = 134, `10.1145_1124772.1124882`), and "interrupting tasks at random moments can cause users to take up to 30% longer to resume the tasks".
+- **Interruption shows as strain, not time** (measured, n = 48).
+  People interrupted every two minutes finished an email task in 20.3 and 20.6 min against 22.8 min without interruption, with no loss of quality, and reported more stress, frustration, time pressure and effort: "people compensate for interruptions by working faster, but this comes at a price" (Mark et al. 2008, `10.1145_1357054.1357072`).
+  So a clock on the loop would miss what agent hand-backs cost a person who keeps working (reasoned).
+- **A relevant interruption costs less, and people finish typing first** (measured, n = 9).
+  Irrelevant instant messages took longer to read and to resume from, and people were slower to switch to a message that arrived while they typed: "interruptions that are relevant to ongoing tasks are less disruptive than those that are irrelevant" (Cutrell et al. 2001, `10.1145_633292.633351`).
 - **Showing the work halves "what did it do", and lowers awareness** (measured, n = 18).
   Interpretation fell from 34.5 to 18.7 s with a visible caret and a fading highlight, while reported awareness fell from 6.56 to 4.17 out of 7 (Codellaborator 2025, `10.1145_3706598.3713357`).
 - **A note is a follow-up** (measured, 74,998 messages).
@@ -365,6 +380,12 @@ Sources are named by system or authors and year; the `doc_id` in backticks is th
   Hot patching of the editor's own library crate reached the screen 0 of 4 times (measured, `hotpatch-spike.md`).
 - **A deterministic edit need not go through the model at all** (reasoned): the only way under 10 s on the style route is for the editor to apply the edit itself.
 - **Show the route as the kind of wait it is** (vendor claim): an acknowledgement at the next paint, then named steps that turn from indeterminate to determinate (`e0dac1b8`); a countdown raised frustration (Counting the Wait, N = 425), and an active progress bar broke even at about 36 s, with 70 percent wanting an automatic return.
+- **A progress display is preferred, and its shape sets how long a wait feels** (measured).
+  48 people preferred a query system with a percent-done indicator during 10 s or 1 to 17 s waits (86.1 percent liked it, p = 0.0006) and rated constant and variable waits no differently (p = 0.2046); Myers explains: "When people do not know how long the wait will be, it is impossible for them to schedule a different task of the appropriate duration, or even to relax effectively" (Myers 1985, `10.1145_1165385.317459`).
+  Among 22 people judging 5.5 s bars, "participants perceived progress bars with pauses as taking longer to complete", above all near the end, and "accelerating progress was strongly favored" (Harrison et al. 2007, `10.1145_1294211.1294231`); the authors put slow or variable stages first.
+  For a note (reasoned): the model's turn is the variable stage and comes first, and a rebuild after it is a long late stage, which the card should name before it starts.
+- **Liveness is graded by whether the program keeps running** (reasoned): "In level 4, the computer wouldn't wait but would keep running the program, modifying the behavior as specified by the programmer as soon as changes were made" (Tanimoto 2013, `10.1109_live.2013.6617346`).
+  The style route is that, for looks; the relaunch route is an edit, build and run cycle; Tanimoto's higher levels give the environment "one kind of agency", which an agent in the loop supplies at the person's request rather than by prediction.
 - **Agent tool calls are rarely the cost** (measured): in custom MCP clients 56 to 72 percent of tokens and 60 to 67 percent of latency went to planning and schema injection, not the call (ProMCP 2026, `10.18653_v1_2026.findings-acl.1967`).
 - **A warm session pays in the provider's prompt cache** (vendor claim).
   A 100k-token prompt's first token fell from 11.5 to 2.4 s with caching; the default cache lives 5 minutes and is refreshed on use (`9a3bbc4f`, `8716c9bb`); across 500 agent sessions caching cut cost 41 to 80 percent but the first token only 13 to 31 percent (measured, `9562918a`).
@@ -396,6 +417,8 @@ Sources are named by system or authors and year; the `doc_id` in backticks is th
   The VS Code extension for Claude Code runs a built-in IDE MCP server that "Reads your current selection for @ -mentions", and a message queued while Claude works "keeps the selection you had when you pressed Enter" (`29143b6f`): the selection is pinned at send, not at consumption.
 - **Scope is the selection, and one act is one revertible operation** (measured): see DirectGPT and Morai Maker above.
 - **Process-per-edit is the counter-example** (vendor claim): the Godot and Blender MCP servers run one tool call at a time on the main thread and give the editor no way to push (`70ec396b`, `71b2e5a1`, `4652003d`).
+- **Pointing at an interface element by its picture is older than agents** (measured, n = 12): Sikuli let a person drag a rectangle around an element to search for it or attach a note to it, and a query by picture took 4.02 s to make against 8.58 s by keywords, with no significant difference in relevance (Yeh et al. 2009, `10.1145_1622176.1622213`).
+  Matching by pixels is its limit: it suffers from theme changes and "is not applicable to invisible GUI elements"; a pick resolved to its entity and style rule (I1) does not depend on how the element looks (reasoned).
 
 *Still unanswered:* click to changed pixels for a note into a warm session on a current model; what accuracy a GPU-canvas pick reaches.
 
@@ -406,6 +429,9 @@ Sources are named by system or authors and year; the `doc_id` in backticks is th
 - Zed's statement and claude-code-acp's `_session/steering` are reconcilable: plain ACP has no steer verb, and an adapter that advertises one can.
 - The React Grab benchmark is the vendor's own and its accuracy does not rise with the form of resolution; read it as evidence that tooling dominates, not that `file:line` is strictly better.
 - Two premises of the lens ideas were shown wrong by the critic pass and are corrected in the Ideas section: the drills were not a fresh-process Send, and `build_view.rs:547` is the game's build, not the editor's.
+- On 2026-12-04, after the first draft, the owner supplied nine of the twenty-one papers that could not be obtained; they were read and added to RQ1, RQ4 and RQ6 above.
+  They add measured support for showing a wait (Nah 2004, Myers 1985, Harrison et al. 2007), the split between control and conversational tasks (Dabrowski and Munson 2011, Doherty and Sorenson 2015), the cost of interruption as strain (Mark et al. 2008, Cutrell et al. 2001), pointing by picture as older prior art (Yeh et al. 2009) and liveness levels (Tanimoto 2013).
+  None contradicts a finding, and no idea's score or rank changed; the ideas they bear on (I1, I2, I5) say so.
 
 ## The Dark Factory today
 
@@ -501,6 +527,7 @@ The owner ticked all eleven at Checkpoint D; both rivals stand as recommended an
   Premises hold: `feedback.rs:277-300`, `style_inspect.rs:98-108`, `report.rs:1504` (where the four files are written).
   Size S; owner `bevy_dark_factory` (`report.rs`, `style_inspect.rs`).
 - **Scores.** Evidence 4, Novelty 2, Vision fit 5, Leverage 4, Cost 4; sum 19.
+- **Read after scoring (2026-12-04).** Sikuli measured pointing at an interface element by its picture at 4.02 s against 8.58 s by keywords (n = 12) and named theme changes and hidden elements as its limits, which a pick resolved to its entity and rule avoids (`10.1145_1622176.1622213`); the score is unchanged.
 
 ### I2. The editor stamps the whole loop in the record, from the click to the verdict
 
@@ -521,6 +548,7 @@ The owner ticked all eleven at Checkpoint D; both rivals stand as recommended an
   Additive fields; first pixels use the frame fingerprint `blueprint_capture_still` already returns; premises hold.
   Size S to M; owners `blueprint_model` (note events) and `bevy_dark_factory` (oplog entry).
 - **Scores.** Evidence 4, Novelty 3, Vision fit 5, Leverage 3, Cost 4; sum 19.
+- **Read after scoring (2026-12-04).** Interrupted people worked faster and reported more stress (Mark et al. 2008, n = 48, `10.1145_1357054.1357072`), so the marks time the loop and not its strain; people finish typing before they switch to a message, and a relevant one costs less (Cutrell et al. 2001, n = 9, `10.1145_633292.633351`), which supports holding the card until the gesture ends; the score is unchanged.
 
 ### I3. Send posts the note into the omp already open in the terminal tab, through the extension the editor already writes
 
@@ -590,6 +618,7 @@ Rival of I9; the lens idea of an RPC-mode tab is dropped and its delivery rows a
   Declared files are advisory ("neither is enforced"), so an estimate is a label, "about".
   Size M; owner `bevy_dark_factory` (`note_card.rs`, `ops_notes.rs`).
 - **Scores.** Evidence 3, Novelty 4, Vision fit 4, Leverage 4, Cost 3; sum 18.
+- **Read after scoring (2026-12-04).** A moving bar with no estimate raised the first wait people tolerated from 13 to 37.6 s (Nah 2004, n = 70, `10.1080_01449290410001669914`), and 86.1 percent of 48 people preferred a progress indicator (Myers 1985, `10.1145_1165385.317459`); this is measured support for showing a wait, not for the card's sentence; the score is unchanged.
 
 ### I6. Send at the thing: a text field in the popover on the piece, and one chord to send
 
@@ -813,7 +842,7 @@ Searches: `rg` over `~/dark-incorporated/*/` and `.github/` docs, `AGENTS.md`, `
 
 **Scope.**
 Tier exhaustive, all six lenses, the subject taken from the owner's brief; no seed.
-The owner chose the plan (research, then the guide) at Checkpoint A, ticked all 60 papers and promoted 7 reserve items at Checkpoint B (and said paywalled items are not to be chased: "Just print out a list of the paywalled items at the end"), accepted the eleven findings at Checkpoint C with no corrections, and ticked all eleven ideas at Checkpoint D with no annotations.
+The owner chose the plan (research, then the guide) at Checkpoint A, ticked all 60 papers and promoted 7 reserve items at Checkpoint B (and said paywalled items are not to be chased: "Just print out a list of the paywalled items at the end"), accepted the eleven findings at Checkpoint C with no corrections, and ticked all eleven ideas at Checkpoint D with no annotations; on 2026-12-04 the owner supplied nine of the paywalled papers and decided not to pursue the other twelve.
 
 **Queries and providers.**
 **Corpus queries (home-still `recall`, 13):**
@@ -878,7 +907,7 @@ The owner chose the plan (research, then the guide) at Checkpoint A, ticked all 
 
 **Why the search stopped.**
 The 60-acquisition ceiling ended it, not saturation: the second round still found 298 new works and the second citation hop added 26 relevant ones.
-67 papers were tried: 46 stored, 21 not obtained.
+67 papers were tried: 46 stored, 21 not obtained; the owner later supplied 9 of the 21, and 12 stay unobtained.
 
 **Not read, not obtained, tool failures.**
 - Acquired, not yet read: five converted papers that arrived after the reading batches closed (OrcaLoca, AgentClick, Sketch-n-Sketch, GesPrompt, Intent Tagging) and one still unconverted (bidirectional evaluation with direct manipulation).
@@ -891,6 +920,7 @@ The 60-acquisition ceiling ended it, not saturation: the second round still foun
   The six convergent-pass agents (two critics, four prior-art searchers) and three probes all failed with HTTP 429, the subagent model's weekly usage limit, within a minute of starting; the parent did the critic and prior-art pass on twelve ideas.
   Limits of that: one reader of the code did every premise check, and the prior art leans on the pages already captured plus three searches.
 - The editor build for the stills took 4 min 06 s and ran on this Mac with the owner's approval, because the usual host had 4 to 5 GiB of memory free against the 14 GiB the build needs.
+- The nine papers the owner supplied on 2026-12-04 were read by the parent alone after the ideas were scored, from their stored conversions, since indexing was down ("embedder not on GPU"); every quotation taken from them passed `cite`, and no score was revisited.
 
 **What was run in this research and what it settles.**
 - *omp delivery experiment* (measured; the note, the throwaway extension and the four event logs are in `docs/research/media/2026-12-03-live-agent-session-shortest-edit-loop/experiment/`).
@@ -912,3 +942,4 @@ The 60-acquisition ceiling ended it, not saturation: the second round still foun
 - Many harness facts are read in vendor documents, not tried: Claude Code's wake hook, ACP v2, the Copilot SDK, Codex's app-server and OpenCode's server.
 - The Dark Factory's own timings are two drills by an agent on one machine; the style sheet's "about a second" is stated, not timed.
 - The scores are the parent's, from one critic pass; the owner's tick of all eleven ideas, including both rivals, overrode the advice to tick at most one of I3 and I9.
+- The nine late papers date from 1985 to 2015: the six with data test web pages, a query system, progress bars, email, instant messages and help search, not an editor or an agent, and three are a review, a framework and a position paper with no data of their own.

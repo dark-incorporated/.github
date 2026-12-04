@@ -82,7 +82,7 @@ What goes wrong:
 - Nobody stamps your click or Send, so your half has never been timed.
 - The before picture is taken at the claim, which can be minutes after Send.
 
-The two fixes an agent did time spent their seconds on the model and the build, not on starting.
+Two fixes an agent timed spent their seconds on the model and the build, not on starting.
 
 <img src="media/2026-12-03-live-agent-session-shortest-edit-loop/three-waits.svg" alt="Two timed fixes, drawn to scale. A fix through the style sheet took 72.6 seconds from report to proof: the model 57.1, editor queries 10.6, the rest 4.9. A fix that needed a build took 88.0 seconds: compile 47.8, the model 33.9, restart 4.5, the rest 1.8. Dashed boxes before and after each bar mark time that was never timed: your hands before Send and your verdict after it. A third, tiny bar shows that starting a fresh agent process takes 1.2 to 2.8 seconds before its model starts, which is not where the time goes.">
 
@@ -109,10 +109,10 @@ The dialog already says which style rule and file draw it, and whether a change 
 One call to the editor's own style inspector at the click, stored beside the pick; older reports read as unresolved.
 
 **How sure.**
-Evidence: *measured in studies*, one of 12 people, and a vendor's own benchmark.
+Evidence: *measured in studies*, two of 12 people each, and a vendor's own benchmark.
 Balance: *net gain*.
 
-<sub>Sources: research [I1](2026-12-03-live-agent-session-shortest-edit-loop.md#i1-a-pick-on-the-editors-own-interface-is-resolved-at-the-click-to-its-style-rule-file-line-and-route); code `feedback.rs:277-300`, `style_inspect.rs:98-108`, `report.rs:1504`; React Grab (`b98c0e99`), stagewise (`f98aabbc`), Unity's UI Toolkit Debugger (`3067988a`); DirectGPT 10.1145/3613904.3642462; issues: none yet.</sub>
+<sub>Sources: research [I1](2026-12-03-live-agent-session-shortest-edit-loop.md#i1-a-pick-on-the-editors-own-interface-is-resolved-at-the-click-to-its-style-rule-file-line-and-route); code `feedback.rs:277-300`, `style_inspect.rs:98-108`, `report.rs:1504`; React Grab (`b98c0e99`), stagewise (`f98aabbc`), Unity's UI Toolkit Debugger (`3067988a`); DirectGPT 10.1145/3613904.3642462; Sikuli 10.1145/1622176.1622213; issues: none yet.</sub>
 
 ## Stamp the whole loop, from the click to the verdict
 
@@ -133,13 +133,13 @@ A card held back while you drag is subtracted, so the clock does not bill the ag
 Evidence: *reasoned*.
 Balance: *net gain*.
 
-<sub>Sources: research [I2](2026-12-03-live-agent-session-shortest-edit-loop.md#i2-the-editor-stamps-the-whole-loop-in-the-record-from-the-click-to-the-verdict); code `ops.rs:10996-10999`, `notes.rs:300-304`, `docs/fix-loop.md:120-122`; W3C Event Timing (`da42ea88`), INP (`594b275d`); 10.1145/1124772.1124882; issues: none yet.</sub>
+<sub>Sources: research [I2](2026-12-03-live-agent-session-shortest-edit-loop.md#i2-the-editor-stamps-the-whole-loop-in-the-record-from-the-click-to-the-verdict); code `ops.rs:10996-10999`, `notes.rs:300-304`, `docs/fix-loop.md:120-122`; W3C Event Timing (`da42ea88`), INP (`594b275d`); 10.1145/1124772.1124882; 10.1145/1357054.1357072; 10.1145/633292.633351; issues: none yet.</sub>
 
 ## Send a note into the agent already open in your terminal
 
 **What you would see.**
 You press Send and the note arrives in the agent already open in your terminal tab, with no new process.
-In a test run for this research, an idle omp, the agent you run in the terminal tab, began its turn 4 to 15 milliseconds after the call; a hard mid-turn interrupt pushed the running command into the background, so the idea waits for the next step.
+In a test run for this research, an idle omp, the agent in your terminal tab, began its turn 4 to 15 milliseconds after the call; a hard mid-turn interrupt pushed the running command into the background, so the idea waits for the next step.
 
 <img src="media/2026-12-03-live-agent-session-shortest-edit-loop/concept-delivery.png" alt="A concept of the bedroom with a terminal pane docked at the bottom: its bar reads Terminal and omp connected, and its lines read note n1 delivered at the next step, reading the brief, turning the armchair; the card above the armchair reads n1 claimed and, under it, delivered to omp: next edit.">
 
@@ -191,10 +191,10 @@ The editor already keeps a table of how each file reloads and a rule that makes 
 Declared files are advisory, so every estimate says "about".
 
 **How sure.**
-Evidence: *reasoned*.
+Evidence: *measured in studies* of progress displays in other tools, not of this card.
 Balance: *net gain*.
 
-<sub>Sources: research [I5](2026-12-03-live-agent-session-shortest-edit-loop.md#i5-the-card-says-what-the-note-waits-at-and-the-route-it-will-take-before-the-first-write); code `note_card.rs:677`, `notes.rs:1330-1346`, `reload.rs:35-41`, `reload.rs:128`; Copilot CLI (`8a2649e3`), Vite (`8b9ed702`), Unity (`d5f8d04a`); issues: none yet.</sub>
+<sub>Sources: research [I5](2026-12-03-live-agent-session-shortest-edit-loop.md#i5-the-card-says-what-the-note-waits-at-and-the-route-it-will-take-before-the-first-write); code `note_card.rs:677`, `notes.rs:1330-1346`, `reload.rs:35-41`, `reload.rs:128`; Copilot CLI (`8a2649e3`), Vite (`8b9ed702`), Unity (`d5f8d04a`); tolerable waiting time 10.1080/01449290410001669914; progress indicators 10.1145/1165385.317459; progress bars 10.1145/1294211.1294231; issues: none yet.</sub>
 
 ## Write and send at the thing
 
@@ -230,7 +230,6 @@ A camera you orbited since is labelled, not refused.
 
 **What it costs.**
 It reverses a deliberate rule that one frame is never read twice.
-If the gap between Send and claim stays under about two seconds, leave things alone.
 
 **How sure.**
 Evidence: *reasoned*.
@@ -281,7 +280,7 @@ sequenceDiagram
 
 **What it costs.**
 A parked agent makes a model call over its whole context about every 55 seconds, some 65 an hour, and its session is busy.
-It suits any agent that can hold one call, but the research does not recommend it while delivery is built.
+It suits any agent that can hold one call.
 
 **How sure.**
 Evidence: *reasoned*, from a web tool that does the same.
@@ -392,6 +391,7 @@ Nothing here is adopted, so no issue exists yet; adoption goes through the featu
 - The four concept images are made by an image model from real stills; the editor does not look like that.
 - What a Cmd+D click picks was seen with an injected pointer only.
 - Delivery was measured with one model, a trivial prompt and one or two runs per case; the interactive screen and a build in flight were not tried.
+- The clock would time the loop, not its strain: interrupted people work faster and feel more stressed.
 - Eight of twenty merged ideas were not reviewed; the review agents hit a usage limit.
 - For you: which agent do you keep in the terminal tab, given that delivery into it works only for omp?
 - For you: you ticked both rivals; one path allows one, and the research recommends the open terminal.
@@ -403,11 +403,17 @@ Labels are the research document's: *measured* is a number from a study or a tes
 | Finding | Number | Source | Label |
 |---|---|---|---|
 | Pointing at an object and writing beside it closes most of the gap between seeing and prompting (send at the thing, correction, resolved click) | tasks took 56 s against 117 s for chat, 46 s of the 61 s gap outside the model, n = 12 and 288 trials; "this whole interaction is considered as one revertible operation" | DirectGPT, [10.1145/3613904.3642462](https://doi.org/10.1145/3613904.3642462), l.175 | measured |
+| Pointing at an interface element by its picture is quicker than naming it (resolved click) | a query took 4.02 s by picture against 8.58 s by keywords, with no difference in relevance, 12 people | Sikuli, [10.1145/1622176.1622213](https://doi.org/10.1145/1622176.1622213), l.175 | measured |
 | An agent's additions in a level editor are often thrown away (correction) | "on average participants deleted 60% of all the agent's additions" | Friend, Collaborator, Student, Manager, [10.1145/3290605.3300854](https://doi.org/10.1145/3290605.3300854), l.215 | measured |
 | Later turns of a chat session are corrections (correction) | 8.40 percent of later turns and 0.73 percent of openers, 74,998 messages | Programming by Chat, [10.48550/arxiv.2604.00436](https://doi.org/10.48550/arxiv.2604.00436); research document, RQ3 | measured |
 | Where an interruption lands decides what it costs (the clock holds the card) | "interrupting tasks at random moments can cause users to take up to 30% longer to resume the tasks"; 464, 1,012 or 1,702 ms | [10.1145/1124772.1124882](https://doi.org/10.1145/1124772.1124882), l.89 | measured |
+| Interrupted people work faster and pay in strain (what the clock misses) | "people compensate for interruptions by working faster, but this comes at a price"; 20.3 and 20.6 against 22.8 min, 48 people | The cost of interrupted work, [10.1145/1357054.1357072](https://doi.org/10.1145/1357054.1357072), l.1 | measured |
+| A relevant message costs less, and people finish typing before they switch (the card is held during your gesture) | "interruptions that are relevant to ongoing tasks are less disruptive than those that are irrelevant"; 9 people | Instant messaging interruptions, [10.1145/633292.633351](https://doi.org/10.1145/633292.633351), l.49 | measured |
 | People stop an agent mid-run (what you can see and stop) | "Participants stopped the agent's execution prematurely in 39% of the responses in which the agent performed more than 3 actions" | [10.1109/ase63991.2025.00043](https://doi.org/10.1109/ase63991.2025.00043), l.302 | measured |
 | A harness accepts a message before it consumes it (the card names the wait) | "Returns once the message is queued, not when the agent finishes" | [OpenCode server](https://opencode.ai/docs/server/), l.535 | vendor document |
+| A moving sign of work keeps people waiting longer (the card names the wait) | first wait 13 s without it and 37.6 s with it, 70 people; "without indications from the system that it is working, Web users are not willing to wait for more than 15 s" | Tolerable waiting time, [10.1080/01449290410001669914](https://doi.org/10.1080/01449290410001669914), l.436 | measured |
+| People prefer a progress display during a wait (the card names the wait) | 86.1 percent of 48 people, p = 0.0006, waits of 10 s or 1 to 17 s | Percent-done progress indicators, [10.1145/1165385.317459](https://doi.org/10.1145/1165385.317459), l.168 | measured |
+| A pause near the end makes a wait feel longer (name a rebuild before it starts) | "participants perceived progress bars with pauses as taking longer to complete"; 22 people, 5.5 s bars | Rethinking the progress bar, [10.1145/1294211.1294231](https://doi.org/10.1145/1294211.1294231), l.116 | measured |
 | Rapid steering degrades a turn (delivery is gentle by default) | "Multiple rapid steering messages can degrade turn quality" | [Copilot SDK](https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/steering-and-queueing), l.409 | vendor claim |
 | omp's documentation says a steered message arrives "at the next agent step boundary without interrupting the current tool batch"; in the test run for this research it moved a running command to the background | 31 to 33 ms | [omp extensions](https://raw.githubusercontent.com/can1357/oh-my-pi/main/docs/extensions.md), l.391; the test under `experiment/` | vendor document; measured here |
 | Steering needs the harness's cooperation (delivery is omp only) | "Steering is only available for the Zed Agent, since Zed can't detect turn boundaries for external agents" | [Zed](https://zed.dev/docs/ai/agent-panel), l.64 | vendor document |
@@ -417,7 +423,7 @@ Labels are the research document's: *measured* is a number from a study or a tes
 | Starting a fresh agent process and delivering into a running one | fresh start 1.22, 1.83, 2.78, 1.64, 1.32 s; idle delivery 4 to 15 ms; mid-turn hard interrupt 31 to 33 ms, gentle 2.81 s, after the run 14.96 s | this research's test (omp 19.4.1, Haiku 4.5; one or two runs per case) | measured here |
 | Two timed fixes | 72.6 s (style sheet) and 88.0 s (build and relaunch); build 54.8 s median, restart 0.9 s median | the workbench's `iterations.tsv` and `baseline.md`; research document, "What the loop costs, measured" | measured |
 
-No source measured a person pointing at a thing in a game editor and an agent changing it live; the studies are of chat tools, other editors and agents with no person in the loop (research document, "Limits of the evidence").
+No source measured a person pointing at a thing in a game editor and an agent changing it live; the studies are of chat tools, other editors, web pages, email, and agents with no person in the loop (research document, "Limits of the evidence").
 
 Code locations, as the research document read them at `bevy_dark_factory` `f07a676b`:
 

@@ -1,0 +1,366 @@
+{
+ "subset": "house",
+ "figures": [
+  {
+   "name": "today-note-draft",
+   "kind": "still",
+   "source": "sources/today-note-draft.png",
+   "crop": [
+    860,
+    940,
+    1960,
+    1340
+   ],
+   "reduce": 1,
+   "marks": [
+    {
+     "rect": [
+      1118,
+      1070,
+      1192,
+      1138
+     ],
+     "name": "THE PILL",
+     "lines": [
+      "D MEANS A DRAFT"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      1124,
+      1146,
+      1816,
+      1194
+     ],
+     "name": "THE WORDS YOU TYPED",
+     "lines": [
+      "SAVED AS A DRAFT"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      1138,
+      1203,
+      1445,
+      1258
+     ],
+     "name": "AN OFFER",
+     "lines": [
+      "TO WIDEN THE NOTE"
+     ],
+     "badge": "right"
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+    "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window on the owner's desktop, scratch HOME, BRP port 15790)",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "blueprint_capture_still, after note_add on the armchair, note_edit, a click on the note's pill",
+    "captured": "2026-12-03T17:17:24Z",
+    "sha256": "b1ecb8f3f779f00d29826e5bb91582f69af91a5e44909127f29bf7bb42c2aa73"
+   }
+  },
+  {
+   "name": "today-note-held",
+   "kind": "still",
+   "source": "sources/today-note-held.png",
+   "crop": [
+    100,
+    60,
+    2000,
+    1340
+   ],
+   "reduce": 2,
+   "marks": [
+    {
+     "rect": [
+      1120,
+      784,
+      1852,
+      1064
+     ],
+     "name": "WHAT IT WILL TOUCH",
+     "lines": [
+      "THE ARMCHAIR ONLY"
+     ]
+    },
+    {
+     "rect": [
+      1124,
+      1070,
+      1184,
+      1136
+     ],
+     "name": "THE PILL",
+     "lines": [
+      "C MEANS HELD"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      206,
+      90,
+      884,
+      160
+     ],
+     "name": "YOU ARE TOLD",
+     "lines": [
+      "A COUNT OF CHANGES"
+     ]
+    },
+    {
+     "rect": [
+      104,
+      1250,
+      184,
+      1360
+     ],
+     "name": "WHO HOLDS IT",
+     "lines": [
+      "OMP, IN THE CORNER"
+     ],
+     "badge": "right"
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+    "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window on the owner's desktop, scratch HOME, BRP port 15790)",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "blueprint_capture_still, after note_send and note_claim as agent omp, with the claim's writes and statements",
+    "captured": "2026-12-03T17:17:48Z",
+    "sha256": "bc1313d8d12e52b2da8143a6f34cbf71919f5fdb8b391c61610c7fcbd06bfc64"
+   }
+  },
+  {
+   "name": "today-note-done",
+   "kind": "still",
+   "source": "sources/today-note-done.png",
+   "crop": [
+    200,
+    60,
+    2000,
+    1340
+   ],
+   "reduce": 2,
+   "marks": [
+    {
+     "rect": [
+      1130,
+      478,
+      1980,
+      700
+     ],
+     "name": "WHAT IT DID",
+     "lines": [
+      "ITS ASSUMPTION AND",
+      "WHAT IT TOUCHED"
+     ]
+    },
+    {
+     "rect": [
+      1136,
+      716,
+      1900,
+      962
+     ],
+     "name": "BEFORE AND AFTER",
+     "lines": [
+      "TWO PICTURES THE AGENT",
+      "CHOSE"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      1138,
+      992,
+      1532,
+      1052
+     ],
+     "name": "YOUR VERDICT",
+     "lines": [
+      "KEEP, OR UNDO",
+      "THE WHOLE NOTE"
+     ]
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+    "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window on the owner's desktop, scratch HOME, BRP port 15790)",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "blueprint_capture_still, after placement_set_yaw on the armchair and note_resolve with two pictures, a click on the note's pill",
+    "captured": "2026-12-03T17:18:59Z",
+    "sha256": "076694ffbfb9057dbc774f015e21caebe4980568fe2fcb944faf37ad386cbb40"
+   }
+  },
+  {
+   "name": "today-report-dialog",
+   "kind": "still",
+   "source": "sources/today-report-dialog.png",
+   "crop": [
+    0,
+    0,
+    2000,
+    1100
+   ],
+   "reduce": 2,
+   "marks": [
+    {
+     "rect": [
+      0,
+      34,
+      624,
+      68
+     ],
+     "name": "THE BANNER",
+     "lines": [
+      "WHAT CMD+D ASKS"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      630,
+      528,
+      1364,
+      574
+     ],
+     "name": "WHAT YOU PICKED",
+     "lines": [
+      "A PIECE AND ITS CELL",
+      "NOT ITS STYLE RULE"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      660,
+      632,
+      1106,
+      852
+     ],
+     "name": "YOUR WORDS",
+     "lines": [
+      "THEN SAVE REPORT"
+     ],
+     "badge": "right"
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+    "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window on the owner's desktop, scratch HOME, BRP port 15790)",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "blueprint_capture_still, after Cmd+D, a click on the armchair and Enter",
+    "captured": "2026-12-03T17:21:16Z",
+    "sha256": "312cfe80afba131f317601702102601bed2ccc085c5309af899518f839140c4c"
+   }
+  },
+  {
+   "name": "today-terminal",
+   "kind": "still",
+   "source": "sources/today-terminal.png",
+   "crop": [
+    0,
+    1000,
+    2176,
+    1428
+   ],
+   "reduce": 2,
+   "marks": [
+    {
+     "rect": [
+      1870,
+      1074,
+      2040,
+      1116
+     ],
+     "name": "AGENT OFF",
+     "lines": [
+      "NOTHING STARTS BY ITSELF"
+     ],
+     "badge": "right"
+    },
+    {
+     "rect": [
+      992,
+      1232,
+      1186,
+      1296
+     ],
+     "name": "START AGENT",
+     "lines": [
+      "THE ONLY WAY TO ONE"
+     ]
+    }
+   ],
+   "provenance": {
+    "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+    "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window on the owner's desktop, scratch HOME, BRP port 15790)",
+    "project": "a scratch copy of the bevy_dark_factory assets",
+    "map": "bedroom",
+    "tool": "blueprint_capture_still, after Cmd+J (terminal at a quarter)",
+    "captured": "2026-12-03T17:22:35Z",
+    "sha256": "5c0d8faefcc2ec9735d079cf03da5e1b276d9cee421eca2104730b9619743e79"
+   }
+  },
+  {
+   "name": "concept-resolved-pick",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-report-dialog.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a bug-report dialog that already knows which style rule draws the thing you pointed at. Keep the room, every piece of furniture, the camera angle, the left toolbar and the dimmed overlay exactly as they are; do not add, remove or move any object. Keep the dialog's title 'Report to those who make Dark Factory', the field label 'What is wrong', the empty text field and the two buttons 'Cancel' and 'Save report'. Change the line under the title to 'Picked: the Look button, top left'. Add under it one line of smaller grey text: 'Drawn by style/editor.yaml, line 112. A change shows in about a second.' Add no other text, logo, watermark or caption."
+  },
+  {
+   "name": "concept-delivery",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-note-held.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "Redraw this screenshot of a 3D level editor as a design concept for a note that has been delivered into an agent session already open in the editor's terminal. Keep the room, every piece of furniture and the camera angle exactly as they are, but let the room end higher in the window, because a terminal pane about a quarter of the window tall is docked across the bottom. The terminal pane has a title bar reading 'Terminal' on the left and 'omp connected' on the right with a small filled dot before it. Inside the pane, in a monospace font, three lines: 'note n1 delivered at the next step', 'reading the brief', 'turning the armchair'. In the note card above the armchair keep the first line and change the second line to 'delivered to omp: next edit'. Add no other text, logo, watermark or caption."
+  },
+  {
+   "name": "concept-correction",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-note-done-crop.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "This is a crop of a 3D level editor on a dark theme: part of a room with a teal armchair and a small dark pill with the letter R, and an open note card above it with the text 'n1 [done] turn this to face into the room', three more lines, two small pictures and the buttons 'Keep' and 'Undo this note'. Redraw it as a design concept, changing only the card: add under the two buttons one text field the full width of the card, holding the large, clearly readable light-grey placeholder text 'again, with...' and, at its right end, a small hint 'Cmd+Enter sends'. Keep everything else exactly as it is, including the dark theme, the room, the furniture, the camera angle and all of the card's existing text and pictures. Add no other text, logo, watermark or caption."
+  },
+  {
+   "name": "concept-waits",
+   "kind": "concept",
+   "model": "google/gemini-3-pro-image",
+   "references": [
+    "sources/today-note-sent-crop.png"
+   ],
+   "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+   },
+   "prompt": "This is a crop of a 3D level editor on a dark theme: part of a small room with furniture, a teal armchair with a small dark pill, and a dark note card beneath it whose first line reads 'n1 [sent] turn this to face into the room' with the buttons 'Claim' and 'Widen to 1 thing'. Redraw it as a design concept, changing only the card: add one line of smaller grey text directly under the first line, reading 'Waits for: the next edit. Route: project data, about 1 s.' Keep the dark theme, the black background, every piece of furniture, the camera angle, the pill, the card's other text and the card's two buttons exactly as they are. Do not make any background light. Add no other text, logo, watermark or caption."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" width="960" height="476" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>Two timed fixes, drawn to scale. A fix through the style sheet took 72.6 seconds from report to proof: the model 57.1, editor queries 10.6, the rest 4.9. A fix that needed a build took 88.0 seconds: compile 47.8, the model 33.9, restart 4.5, the rest 1.8. Dashed boxes before and after each bar mark time that was never timed: your hands before Send and your verdict after it. A third, tiny bar shows that starting a fresh agent process takes 1.2 to 2.8 seconds before its model starts, which is not where the time goes.</title>
+  <rect x="0" y="0" width="960" height="476" fill="#000000"/>
+  <text x="24" y="34" fill="#FFFF55" font-size="18">Where two timed fixes spent their seconds</text>
+  <text x="24" y="70" fill="#AAAAAA">A fix through the style sheet: 72.6 s from report to proof</text>
+  <rect x="24" y="82" width="60" height="44" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="54" y="111" fill="#FFFF55" text-anchor="middle" font-size="18">?</text>
+  <rect x="96" y="82" width="434" height="44" fill="#5500AA" stroke="#000000" stroke-width="2"/>
+  <text x="313" y="110" fill="#FFFFFF" text-anchor="middle">the model 57.1 s</text>
+  <rect x="530" y="82" width="81" height="44" fill="#00AAAA" stroke="#000000" stroke-width="2"/>
+  <text x="570" y="110" fill="#FFFFFF" text-anchor="middle">10.6 s</text>
+  <rect x="611" y="82" width="37" height="44" fill="#555555" stroke="#000000" stroke-width="2"/>
+  <rect x="660" y="82" width="60" height="44" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="690" y="111" fill="#FFFF55" text-anchor="middle" font-size="18">?</text>
+  <text x="96" y="148" fill="#AAAAAA">the model 57.1 s · editor queries 10.6 s · the rest 4.9 s</text>
+  <text x="24" y="184" fill="#AAAAAA">A fix that needed a build: 88.0 s from report to proof</text>
+  <rect x="24" y="196" width="60" height="44" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="54" y="225" fill="#FFFF55" text-anchor="middle" font-size="18">?</text>
+  <rect x="96" y="196" width="363" height="44" fill="#AA5500" stroke="#000000" stroke-width="2"/>
+  <text x="277" y="224" fill="#FFFFFF" text-anchor="middle">compile 47.8 s</text>
+  <rect x="459" y="196" width="34" height="44" fill="#55FFFF" stroke="#000000" stroke-width="2"/>
+  <rect x="493" y="196" width="258" height="44" fill="#5500AA" stroke="#000000" stroke-width="2"/>
+  <text x="622" y="224" fill="#FFFFFF" text-anchor="middle">the model 33.9 s</text>
+  <rect x="751" y="196" width="14" height="44" fill="#555555" stroke="#000000" stroke-width="2"/>
+  <rect x="777" y="196" width="60" height="44" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="807" y="225" fill="#FFFF55" text-anchor="middle" font-size="18">?</text>
+  <text x="96" y="262" fill="#AAAAAA">compile 47.8 s · the model 33.9 s · restart 4.5 s · the rest 1.8 s</text>
+  <text x="24" y="318" fill="#AAAAAA">Starting a fresh agent process, before its model starts: 1.2 to 2.8 s (five runs)</text>
+  <rect x="96" y="330" width="21" height="44" fill="#00AAAA" stroke="#000000" stroke-width="2"/>
+  <text x="130" y="358" fill="#FFFFFF">Not where the time goes.</text>
+  <rect x="24" y="396" width="18" height="18" fill="#5500AA"/>
+  <text x="50" y="411" fill="#AAAAAA">the model</text>
+  <rect x="150" y="396" width="18" height="18" fill="#00AAAA"/>
+  <text x="176" y="411" fill="#AAAAAA">queries</text>
+  <rect x="260" y="396" width="18" height="18" fill="#AA5500"/>
+  <text x="286" y="411" fill="#AAAAAA">compile</text>
+  <rect x="376" y="396" width="18" height="18" fill="#55FFFF"/>
+  <text x="402" y="411" fill="#AAAAAA">restart</text>
+  <rect x="486" y="396" width="18" height="18" fill="#555555"/>
+  <text x="512" y="411" fill="#AAAAAA">the rest</text>
+  <rect x="612" y="396" width="34" height="18" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="654" y="411" fill="#AAAAAA">never timed</text>
+  <text x="24" y="440" fill="#AAAAAA" font-size="13">Parts are shares of the total, not their order.</text>
+  <text x="24" y="460" fill="#AAAAAA" font-size="13">The dashed boxes are your hands before Send and your verdict after it.</text>
+</svg>

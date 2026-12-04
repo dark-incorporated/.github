@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "This is a crop of a 3D level editor on a dark theme: part of a room with a teal armchair and a small dark pill with the letter R, and an open note card above it with the text 'n1 [done] turn this to face into the room', three more lines, two small pictures and the buttons 'Keep' and 'Undo this note'. Redraw it as a design concept, changing only the card: add under the two buttons one text field the full width of the card, holding the large, clearly readable light-grey placeholder text 'again, with...' and, at its right end, a small hint 'Cmd+Enter sends'. Keep everything else exactly as it is, including the dark theme, the room, the furniture, the camera angle and all of the card's existing text and pictures. Add no other text, logo, watermark or caption.",
+  "sent_prompt": "This is a crop of a 3D level editor on a dark theme: part of a room with a teal armchair and a small dark pill with the letter R, and an open note card above it with the text 'n1 [done] turn this to face into the room', three more lines, two small pictures and the buttons 'Keep' and 'Undo this note'. Redraw it as a design concept, changing only the card: add under the two buttons one text field the full width of the card, holding the large, clearly readable light-grey placeholder text 'again, with...' and, at its right end, a small hint 'Cmd+Enter sends'. Keep everything else exactly as it is, including the dark theme, the room, the furniture, the camera angle and all of the card's existing text and pictures. Add no other text, logo, watermark or caption. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-note-done-crop.png",
+      "sha256": "e98626c7a885b3c1daff78c3d3a4ae7743ecea42fb8a6f25beddf6809dfce482"
+    }
+  ],
+  "cost_usd": 0.140556,
+  "generated": "2026-12-03T18:41:47Z",
+  "output_sha256": "158911bb896bf6a1ec40cda8155794e9234469f19f9c05b3951a62ddc467603e"
+}

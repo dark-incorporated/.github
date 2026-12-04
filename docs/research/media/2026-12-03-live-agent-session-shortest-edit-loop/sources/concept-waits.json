@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "This is a crop of a 3D level editor on a dark theme: part of a small room with furniture, a teal armchair with a small dark pill, and a dark note card beneath it whose first line reads 'n1 [sent] turn this to face into the room' with the buttons 'Claim' and 'Widen to 1 thing'. Redraw it as a design concept, changing only the card: add one line of smaller grey text directly under the first line, reading 'Waits for: the next edit. Route: project data, about 1 s.' Keep the dark theme, the black background, every piece of furniture, the camera angle, the pill, the card's other text and the card's two buttons exactly as they are. Do not make any background light. Add no other text, logo, watermark or caption.",
+  "sent_prompt": "This is a crop of a 3D level editor on a dark theme: part of a small room with furniture, a teal armchair with a small dark pill, and a dark note card beneath it whose first line reads 'n1 [sent] turn this to face into the room' with the buttons 'Claim' and 'Widen to 1 thing'. Redraw it as a design concept, changing only the card: add one line of smaller grey text directly under the first line, reading 'Waits for: the next edit. Route: project data, about 1 s.' Keep the dark theme, the black background, every piece of furniture, the camera angle, the pill, the card's other text and the card's two buttons exactly as they are. Do not make any background light. Add no other text, logo, watermark or caption. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-note-sent-crop.png",
+      "sha256": "187ab48fe42e69d7fa1b2b4429cecb348bb014d880b050a40342b52b41b75f4d"
+    }
+  ],
+  "cost_usd": 0.139608,
+  "generated": "2026-12-03T18:40:21Z",
+  "output_sha256": "01ec921340dbb4c0139fdd3c706e6ccfc91612ef2ab7b243d16530c0dd31a9d9"
+}

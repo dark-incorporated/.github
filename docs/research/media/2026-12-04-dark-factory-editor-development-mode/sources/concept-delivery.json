@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of the lower right corner of a 3D map editor as a design concept for a report that a person sent to the agent working on the editor. Keep everything exactly as it is: the dark grid map, the right panel, the status bar with its words and the two buttons at its right end; do not add, remove, move or recolour anything else. Draw one small card above the status bar at the right, titled 'Report 1', with exactly four short lines each with a tick: 'Sent to the editor agent', 'Picked up', 'First change written', 'Live in the editor'. Add no other text, logo, watermark or caption.",
+  "sent_prompt": "Redraw this screenshot of the lower right corner of a 3D map editor as a design concept for a report that a person sent to the agent working on the editor. Keep everything exactly as it is: the dark grid map, the right panel, the status bar with its words and the two buttons at its right end; do not add, remove, move or recolour anything else. Draw one small card above the status bar at the right, titled 'Report 1', with exactly four short lines each with a tick: 'Sent to the editor agent', 'Picked up', 'First change written', 'Live in the editor'. Add no other text, logo, watermark or caption. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-status-corner.png",
+      "sha256": "40bbaa39df9f0d79b9244c2ef66392eb1afa06ddfa523e126c6ab362c6e97726"
+    }
+  ],
+  "cost_usd": 0.140184,
+  "generated": "2026-12-05T06:09:44Z",
+  "output_sha256": "b625848d783df29eff62e4844daf7c4806dd73051dd7c2d6bfe20eebbdc1a81e"
+}

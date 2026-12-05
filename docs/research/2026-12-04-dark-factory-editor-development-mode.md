@@ -6,7 +6,7 @@ Adopted through /dark-inc-feature-backlog.
 
 Tier: deep (six lenses).
 Seed: none; the subject came from the owner's plan of 2026-12-04 ("Hot chrome").
-Synthesis: home-still `syntheses` doc_id `{{SYNTHESIS_DOC_ID}}`.
+Synthesis: home-still `syntheses` doc_id `73849831-how-should-the-dark-factory-editor-s-own-interface-its-look`.
 Guide: [2026-12-04-dark-factory-editor-development-mode.guide.md](2026-12-04-dark-factory-editor-development-mode.guide.md)
 Revisits [a live agent session in the running Dark Factory](2026-12-03-live-agent-session-shortest-edit-loop.md), whose ideas I1, I2, I3, I8 and I10 this work builds on or supersedes, and the in-repo measurement of [a panel's authoring format](https://github.com/dark-incorporated/bevy_dark_factory/blob/main/docs/design/panel-authoring-format.md) (issue #488), which it must answer; neither is edited.
 
@@ -921,6 +921,8 @@ Nothing was built or run to time anything: every latency in this document is ari
 - `cite` marks a quotation `exact: false` when it spans a line break or holds a non-breaking space; such quotations were cut to a single line.
 - Converted tables were sometimes garbled (see `### Could not obtain`); one model call that rewrote table cells was refused by the provider and was redone.
 - The survey of GUI agents (`10.48550_arxiv.2411.18279`) had not converted when the other readers ran and was read last.
+- A first save of the synthesis (`0f9b9546-how-should-the-dark-factory-editor-s-own-interface-its-look`) cut its text short because a heading search matched a mention in the prose; it holds the first two research questions of the findings and a mis-cut part of the ideas, with 18 citations, and is superseded by the id in the header.
+  The `forget` tool takes memory record ids, not documents of the `syntheses` store, so the stray copy could not be withdrawn.
 
 **Stop reason.**
 Neither cap ended the run: acquisitions stopped at 17 new of 30, and the last readers' notes repeated earlier findings on every question the plan set.

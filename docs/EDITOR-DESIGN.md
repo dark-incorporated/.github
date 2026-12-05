@@ -101,3 +101,39 @@ A project's layout never overrides the person's.
 Research: [I5](research/2026-11-29-diminutive-ui-design-in-game-editor.md#i5-arrangements-named-layouts-with-one-swap-back-slot-and-the-persons-layout-first).
 Issues: [#729](https://github.com/dark-incorporated/bevy_dark_factory/issues/729).
 **Not yet true.**
+
+## The editor's own interface is data, hot in development mode and compiled into a release
+
+The editor's look, panels, words, timings, icons, fonts, default layouts and default keys are files in its source, and a panel is a view file whose widgets, bindings and verbs are checked before anything is drawn.
+A build with the `editor_dev` feature reads those files from its source checkout and shows a saved change in about a second.
+A release compiles the same files in and reads none from disk, so it draws what development drew.
+A file that its reader refuses stays out, with the line and the reason, and the last good one stays on screen.
+Research: [I3](research/2026-12-04-dark-factory-editor-development-mode.md#i3-development-mode-and-the-chrome-file-table-one-reader-two-byte-sources-one-cfg), [I4](research/2026-12-04-dark-factory-editor-development-mode.md#i4-views-with-bindings-and-verbs-a-panel-is-a-yaml-tree-the-wiring-is-data-the-verbs-are-rust), [I5](research/2026-12-04-dark-factory-editor-development-mode.md#i5-words-and-timings-as-data-every-drawn-string-is-a-key-every-perceptible-delay-is-a-number), [I6](research/2026-12-04-dark-factory-editor-development-mode.md#i6-the-pixel-identical-migration-held-by-a-ratchet) and [I7](research/2026-12-04-dark-factory-editor-development-mode.md#i7-defaults-assets-and-keys-as-data).
+Issues: [bevy_gooey#134](https://github.com/dark-incorporated/bevy_gooey/issues/134), [bevy_gooey#135](https://github.com/dark-incorporated/bevy_gooey/issues/135), [bevy_gooey#136](https://github.com/dark-incorporated/bevy_gooey/issues/136), [#771](https://github.com/dark-incorporated/bevy_dark_factory/issues/771), [#774](https://github.com/dark-incorporated/bevy_dark_factory/issues/774), [#775](https://github.com/dark-incorporated/bevy_dark_factory/issues/775), [#776](https://github.com/dark-incorporated/bevy_dark_factory/issues/776), [#783](https://github.com/dark-incorporated/bevy_dark_factory/issues/783), [#784](https://github.com/dark-incorporated/bevy_dark_factory/issues/784), [#785](https://github.com/dark-incorporated/bevy_dark_factory/issues/785) and [#786](https://github.com/dark-incorporated/bevy_dark_factory/issues/786) to [#804](https://github.com/dark-incorporated/bevy_dark_factory/issues/804) (the migration rows, one per area of the editor).
+**Not yet true.**
+
+## A person and a game project never restyle or restructure the editor
+
+A person's settings choose a theme, the text and interface size, the key overrides, dock layouts and arrangements.
+A project's `editor.yaml` stays a settings layer.
+No file in a person's configuration directory or a project's assets changes how the editor looks or how its panels are built, and the editor reads no such file.
+Research: [I3](research/2026-12-04-dark-factory-editor-development-mode.md#i3-development-mode-and-the-chrome-file-table-one-reader-two-byte-sources-one-cfg).
+Issues: [#771](https://github.com/dark-incorporated/bevy_dark_factory/issues/771), [#772](https://github.com/dark-incorporated/bevy_dark_factory/issues/772).
+**Not yet true.**
+
+## The editor-dev agent reads and changes the chrome through the editor_* tools, and a change shows within a second
+
+The `editor_*` tools exist only on the editor-dev surface, and a project agent never sees them.
+A tree read stays under the client's output ceiling and says what it cut, an inspect answers every source of a pick (view, file, line, rule, word and route), and a patch is read by the file kind's own reader before anything is written.
+A refused patch names the next call to make, and an undo is guarded by the value the patch wrote.
+Research: [I1](research/2026-12-04-dark-factory-editor-development-mode.md#i1-the-editor_-tools-a-bounded-tree-an-inspector-that-lists-every-source-a-checked-patch-with-undo) and [I3](research/2026-12-04-dark-factory-editor-development-mode.md#i3-development-mode-and-the-chrome-file-table-one-reader-two-byte-sources-one-cfg).
+Issues: [#773](https://github.com/dark-incorporated/bevy_dark_factory/issues/773), [#777](https://github.com/dark-incorporated/bevy_dark_factory/issues/777), [#778](https://github.com/dark-incorporated/bevy_dark_factory/issues/778).
+**Not yet true.**
+
+## A report about the editor reaches the agent working on the editor without a typed command
+
+A Cmd+D report records what drew the thing pointed at (view, path, file, line, rule, word and route), and the editor delivers it into the open editor-dev agent.
+The editor clocks the loop from a report to the person's verdict, and a relaunch restores the workspace, camera and selection.
+Research: [I2](research/2026-12-04-dark-factory-editor-development-mode.md#i2-the-report-loop-a-pick-records-what-drew-it-the-report-reaches-the-open-agent-and-the-loop-is-clocked).
+Issues: [#779](https://github.com/dark-incorporated/bevy_dark_factory/issues/779), [#780](https://github.com/dark-incorporated/bevy_dark_factory/issues/780), [#781](https://github.com/dark-incorporated/bevy_dark_factory/issues/781), [#782](https://github.com/dark-incorporated/bevy_dark_factory/issues/782).
+**Not yet true.**

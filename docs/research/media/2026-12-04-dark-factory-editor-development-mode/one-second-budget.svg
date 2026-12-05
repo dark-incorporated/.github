@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14">
+  <title>Three horizontal bars on a time scale from zero to one and a half seconds. With the editor's current one-second check for changed files, a saved file is found between 0.1 and 1.1 seconds later, 0.6 seconds at the median. With a 100 millisecond check it is found within about 0.23 seconds. When the tool that wrote the file tells the editor itself, it is seen in the next frame.</title>
+  <rect x="0" y="0" width="960" height="356" fill="#000000"/>
+  <text x="24" y="32" fill="#FFFF55" font-size="18">Where the one second goes: finding the saved file</text>
+  <line x1="200" y1="62" x2="920" y2="62" stroke="#AAAAAA" stroke-width="2"/>
+  <line x1="200" y1="56" x2="200" y2="68" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="200" y="48" fill="#AAAAAA" text-anchor="middle">0</text>
+  <line x1="440" y1="56" x2="440" y2="68" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="440" y="48" fill="#AAAAAA" text-anchor="middle">0.5 s</text>
+  <line x1="680" y1="56" x2="680" y2="68" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="680" y="48" fill="#AAAAAA" text-anchor="middle">1.0 s</text>
+  <line x1="920" y1="56" x2="920" y2="68" stroke="#AAAAAA" stroke-width="2"/>
+  <text x="920" y="48" fill="#AAAAAA" text-anchor="middle">1.5 s</text>
+
+  <text x="24" y="108" fill="#FFFFFF">Today</text>
+  <text x="24" y="128" fill="#AAAAAA">1 s check</text>
+  <rect x="248" y="88" width="492" height="34" fill="#550000" stroke="#FF5555" stroke-width="2"/>
+  <text x="494" y="110" fill="#FFFFFF" text-anchor="middle">found 0.1 to 1.1 s after the save</text>
+  <line x1="488" y1="126" x2="488" y2="140" stroke="#FFFF55" stroke-width="2"/>
+  <text x="488" y="158" fill="#FFFF55" text-anchor="middle">median 0.6 s</text>
+
+  <text x="24" y="204" fill="#FFFFFF">Planned</text>
+  <text x="24" y="224" fill="#AAAAAA">100 ms check</text>
+  <rect x="248" y="184" width="60" height="34" fill="#005555" stroke="#55FFFF" stroke-width="2"/>
+  <text x="324" y="206" fill="#FFFFFF">found within about 0.23 s</text>
+
+  <text x="24" y="274" fill="#FFFFFF">The patch tool</text>
+  <text x="24" y="294" fill="#AAAAAA">tells the editor</text>
+  <rect x="200" y="256" width="8" height="34" fill="#005555" stroke="#55FFFF" stroke-width="2"/>
+  <text x="224" y="278" fill="#FFFFFF">seen in the next frame, about 16 ms</text>
+
+  <text x="24" y="326" fill="#AAAAAA">Arithmetic on the check's constants, not a measurement.</text>
+  <text x="24" y="346" fill="#AAAAAA">Reading the file and redrawing are not in the bars; the series times them.</text>
+</svg>

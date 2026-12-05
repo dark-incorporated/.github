@@ -1,0 +1,18 @@
+{
+  "model": "google/gemini-3-pro-image",
+  "prompt": "Redraw this screenshot of a 3D map editor as a design concept for pointing at a word in the editor's own interface. Keep the whole window exactly as it is: the menu bar, the toolbar, the left INSPECTOR panel, the grid map, the right PLACE panel and the status bar; do not add, remove or move anything else. Draw one small tooltip card just to the right of the heading 'MAP SIZE (m)' in the INSPECTOR, with exactly three short lines of text: 'The word inspector.map_size', 'Drawn by views/inspector.yaml, line 42', 'A change shows in about a second'. Add no other text, logo, watermark or caption.",
+  "sent_prompt": "Redraw this screenshot of a 3D map editor as a design concept for pointing at a word in the editor's own interface. Keep the whole window exactly as it is: the menu bar, the toolbar, the left INSPECTOR panel, the grid map, the right PLACE panel and the status bar; do not add, remove or move anything else. Draw one small tooltip card just to the right of the heading 'MAP SIZE (m)' in the INSPECTOR, with exactly three short lines of text: 'The word inspector.map_size', 'Drawn by views/inspector.yaml, line 42', 'A change shows in about a second'. Add no other text, logo, watermark or caption. Draw in flat colours from this sixteen-colour palette only, with no gradients and no dithering: #000000, #000055, #5500AA, #AA00AA, #FF55FF, #00AAAA, #55FFFF, #550000, #AA0000, #AA5500, #FFFF55, #555555, #AAAAAA, #FFFFFF, #005555, #FF5555.",
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K"
+  },
+  "references": [
+    {
+      "path": "sources/today-map-inspector.png",
+      "sha256": "6752f5e1d7d91a68539973c932aeede3f265965f410fa4541b55c93557895bd3"
+    }
+  ],
+  "cost_usd": 0.139636,
+  "generated": "2026-12-05T06:07:51Z",
+  "output_sha256": "ce4f6687fb654b4df82d9c675d337f2ec2aadecbec7703cee4c3f8965aa7b5d1"
+}

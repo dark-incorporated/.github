@@ -1,0 +1,125 @@
+{
+  "subset": "house",
+  "figures": [
+    {
+      "name": "today-map-inspector",
+      "kind": "still",
+      "source": "sources/today-map-inspector.png",
+      "crop": [
+        80,
+        240,
+        1100,
+        1330
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            112,
+            1100,
+            345,
+            1142
+          ],
+          "name": "THE HEADING YOU WANT",
+          "lines": [
+            "A WORD DRAWN BY RUST"
+          ]
+        },
+        {
+          "rect": [
+            112,
+            360,
+            440,
+            835
+          ],
+          "name": "THE ROWS ABOVE IT",
+          "lines": [
+            "ALSO WORDS IN RUST"
+          ]
+        },
+        {
+          "rect": [
+            118,
+            838,
+            430,
+            902
+          ],
+          "name": "A FOLD YOU OPENED",
+          "lines": [
+            "MUST STAY OPEN"
+          ]
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+        "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window, scratch HOME, BRP port 15802, Classic layout)",
+        "project": "a scratch copy of games/sample",
+        "map": "courtyard",
+        "tool": "blueprint_capture_still, after the command workspace.map in the Classic shell layout (run 22:47 local, two runs identical)",
+        "captured": "2026-12-05T04:38:04Z",
+        "sha256": "6752f5e1d7d91a68539973c932aeede3f265965f410fa4541b55c93557895bd3"
+      }
+    },
+    {
+      "name": "today-style-question",
+      "kind": "still",
+      "source": "sources/today-style-question.png",
+      "crop": [
+        1180,
+        0,
+        2176,
+        300
+      ],
+      "reduce": 1,
+      "marks": [
+        {
+          "rect": [
+            1648,
+            46,
+            2154,
+            152
+          ],
+          "name": "THE ONE QUESTION",
+          "lines": [
+            "AN AGENT CAN ASK"
+          ]
+        }
+      ],
+      "provenance": {
+        "commit": "bevy_dark_factory f07a676b6b30174256cfbfa77b8fff652b05a394",
+        "host": "mac_air (MacBook Air M5, macOS 26.4.1; the editor's own window, scratch HOME, BRP port 15802, Classic layout)",
+        "project": "a scratch copy of games/sample",
+        "map": "courtyard",
+        "tool": "blueprint_capture_still, after the stage style_inspector (no pointer over the window)",
+        "captured": "2026-12-05T04:41:36Z",
+        "sha256": "494554db47ec94ba5f3e4afdbc83905a8c66d95734ffe97284407bfd817f675c"
+      }
+    },
+    {
+      "name": "concept-pick",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": [
+        "sources/today-map-inspector.png"
+      ],
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "2K"
+      },
+      "prompt": "Redraw this screenshot of a 3D map editor as a design concept for pointing at a word in the editor's own interface. Keep the whole window exactly as it is: the menu bar, the toolbar, the left INSPECTOR panel, the grid map, the right PLACE panel and the status bar; do not add, remove or move anything else. Draw one small tooltip card just to the right of the heading 'MAP SIZE (m)' in the INSPECTOR, with exactly three short lines of text: 'The word inspector.map_size', 'Drawn by views/inspector.yaml, line 42', 'A change shows in about a second'. Add no other text, logo, watermark or caption."
+    },
+    {
+      "name": "concept-delivery",
+      "kind": "concept",
+      "model": "google/gemini-3-pro-image",
+      "references": [
+        "sources/today-status-corner.png"
+      ],
+      "parameters": {
+        "aspect_ratio": "16:9",
+        "resolution": "2K"
+      },
+      "prompt": "Redraw this screenshot of the lower right corner of a 3D map editor as a design concept for a report that a person sent to the agent working on the editor. Keep everything exactly as it is: the dark grid map, the right panel, the status bar with its words and the two buttons at its right end; do not add, remove, move or recolour anything else. Draw one small card above the status bar at the right, titled 'Report 1', with exactly four short lines each with a tick: 'Sent to the editor agent', 'Picked up', 'First change written', 'Live in the editor'. Add no other text, logo, watermark or caption."
+    }
+  ]
+}

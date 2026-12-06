@@ -930,3 +930,24 @@ The ideas stage stopped at the plan's seven ideas, ranked.
 
 **Not read.**
 Everything under `### Could not obtain`; the Hazel and React proofs; the full text of the web pages (read in part); and any source that times a report to a verified fix or undoes by a guard on the value written, which were searched for and not found (absence is not proved).
+
+## Decision (2026-12-04)
+
+Adopted: all seven ideas, as 37 issues in two repositories, tracked by [HC-00, #770](https://github.com/dark-incorporated/bevy_dark_factory/issues/770).
+The owner's plan fixed the rows and their order before this research ran, and the owner was asleep for the filing and the series, so the refinements this research found are recorded as `assumed-decision` on the rows and on the tracking issue.
+
+| Idea | Issues |
+|---|---|
+| [I1. The `editor_*` tools: a bounded tree, an inspector that lists every source, a checked patch with undo](#i1-the-editor_-tools-a-bounded-tree-an-inspector-that-lists-every-source-a-checked-patch-with-undo) | [#773](https://github.com/dark-incorporated/bevy_dark_factory/issues/773), [#777](https://github.com/dark-incorporated/bevy_dark_factory/issues/777), [#778](https://github.com/dark-incorporated/bevy_dark_factory/issues/778) |
+| [I2. The report loop: a pick records what drew it, the report reaches the open agent, and the loop is clocked](#i2-the-report-loop-a-pick-records-what-drew-it-the-report-reaches-the-open-agent-and-the-loop-is-clocked) | [#779](https://github.com/dark-incorporated/bevy_dark_factory/issues/779), [#780](https://github.com/dark-incorporated/bevy_dark_factory/issues/780), [#781](https://github.com/dark-incorporated/bevy_dark_factory/issues/781), [#782](https://github.com/dark-incorporated/bevy_dark_factory/issues/782) |
+| [I3. Development mode and the chrome file table: one reader, two byte sources, one `cfg`](#i3-development-mode-and-the-chrome-file-table-one-reader-two-byte-sources-one-cfg) | [#771](https://github.com/dark-incorporated/bevy_dark_factory/issues/771), [#772](https://github.com/dark-incorporated/bevy_dark_factory/issues/772), [#773](https://github.com/dark-incorporated/bevy_dark_factory/issues/773) |
+| [I4. Views with bindings and verbs: a panel is a YAML tree, the wiring is data, the verbs are Rust](#i4-views-with-bindings-and-verbs-a-panel-is-a-yaml-tree-the-wiring-is-data-the-verbs-are-rust) | [bevy_gooey#134](https://github.com/dark-incorporated/bevy_gooey/issues/134), [bevy_gooey#135](https://github.com/dark-incorporated/bevy_gooey/issues/135), [bevy_gooey#136](https://github.com/dark-incorporated/bevy_gooey/issues/136), [#776](https://github.com/dark-incorporated/bevy_dark_factory/issues/776) |
+| [I5. Words and timings as data: every drawn string is a key, every perceptible delay is a number](#i5-words-and-timings-as-data-every-drawn-string-is-a-key-every-perceptible-delay-is-a-number) | [#774](https://github.com/dark-incorporated/bevy_dark_factory/issues/774), [#775](https://github.com/dark-incorporated/bevy_dark_factory/issues/775) |
+| [I6. The pixel-identical migration, held by a ratchet](#i6-the-pixel-identical-migration-held-by-a-ratchet) | [#786](https://github.com/dark-incorporated/bevy_dark_factory/issues/786) to [#804](https://github.com/dark-incorporated/bevy_dark_factory/issues/804) (the migration rows, one per area of the editor) |
+| [I7. Defaults, assets and keys as data](#i7-defaults-assets-and-keys-as-data) | [#783](https://github.com/dark-incorporated/bevy_dark_factory/issues/783), [#784](https://github.com/dark-incorporated/bevy_dark_factory/issues/784), [#785](https://github.com/dark-incorporated/bevy_dark_factory/issues/785) |
+
+Not adopted: none of the seven ideas.
+Held back inside them, and not filed: the ideas under "Dropped ideas" above.
+
+The contract the lanes build against is `docs/design/hot-chrome.md` on `fleet/hcinteg` of `dark-incorporated/bevy_dark_factory`; its changes marked **[R]** are this research's amendments.
+Guidance that this decision makes stale when the rows ship, such as `docs/fix-loop.md` and the editor-dev workbench commands, is listed under "Guidance this contradicts" and changes with the row that changes the behaviour.

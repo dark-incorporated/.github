@@ -11,7 +11,7 @@ This page walks a person and an agent through that loop, ask, look, edit, prove 
 
 A report can point at anything on screen: a panel, a button, a field, a piece, a cell or the empty viewport ([`docs/guide/agents.md`](https://github.com/dark-incorporated/bevy_dark_factory/blob/main/docs/guide/agents.md#reports-the-person-files) in `bevy_dark_factory`).
 The five boxes are five examples, and their numbers come back in the steps.
-Box 1 is the exact rectangle the loop cuts out in the worked example, and box 5 marks words in the chrome bar, the strip that says where you are; those words are written in Rust.
+Box 1 is the exact rectangle the loop cuts out in the worked example, and box 5 marks words in the chrome bar, the strip that says where you are; those words are data in `crates/bevy_dark_factory/src/words/` since the hot-chrome series ([#770](https://github.com/dark-incorporated/bevy_dark_factory/issues/770)), so a change to them needs no build.
 
 ## What you need, once
 
@@ -45,6 +45,7 @@ While an iteration is open its edits sit uncommitted in `~/dark-incorporated/bev
 An iteration is one `/fix`, from your report to the Night Shift's proof in the running editor.
 A route is how the change reaches the screen, and the first route that applies wins.
 A style edit shows on screen about a second after you save it, with no build ([`editor-dev.md`](https://github.com/dark-incorporated/bevy_dark_factory/blob/main/.omp/commands/editor-dev.md)), and a data edit needs no build either.
+In a development build (`editor.sh build` adds the `editor_dev` feature) the editor's own words, views, classes, timings and keys are data too, read from the checkout: the Night Shift changes them with `editor_patch`, the editor draws the change and the verdict says so (64 ms to `drawn: true` for one word in a measured run, a still 0.21 s later showing it).
 A Rust edit needs `editor.sh build`, median 54.8 s with incremental compilation on against 191.8 s with it off, and then `editor.sh restart`, median 0.9 s to ready (4.6 s the first time, while the freshly linked 1.3 GB binary loads).
 Those are three runs each on an Apple M5 MacBook Air, from `docs/baseline.md` in the workbench.
 
@@ -84,8 +85,9 @@ For a `Cmd+D` capture, the capture's own picture is the before, cropped to the s
 |---|---|---|
 | `style` | the problem is a look, like the chips (1), and `blueprint_ui_style_inspect` at its pixel resolves it to a rule | save `style/editor.yaml`; no build |
 | `data` | the problem is in settings, project YAML or Rhai | save; no build |
+| `chrome` | the problem is a word, a panel's structure, a look, a timing, a default layout or a key in the editor's own interface, and `editor_state` says `source` is the checkout | `editor_patch` on the file `editor_inspect` names; no build |
 | `family` | the cause is in a family crate, one of Dark Inc.'s other crates | edit that crate's clone, build with `DF_PATCH_LOCAL=<crate>`, restart |
-| `relaunch` | everything else in Rust, like the words in the chrome bar (5) | `editor.sh build`, then `editor.sh restart` |
+| `relaunch` | everything else in Rust, like a verb's handler or a system | `editor.sh build`, then `editor.sh restart` |
 | hotpatch | closed | `docs/hotpatch-spike.md` in the workbench ends in NO-GO: 0 of 4 edits to the editor's library reached the screen, because the library shares its package with the binary, so a patch never contains it |
 
 In the example, the chips' padding is one rule, `.chrome-chip` in `crates/bevy_dark_factory/src/style/editor.yaml`, and one edit to it was the whole fix.
@@ -164,7 +166,7 @@ A row's activities overlap, because parallel tool calls overlap, so they can add
 
 ## Review
 
-- The loop's cost is a build, 54.8 s at the median for a Rust edit, or nothing for a style or data edit, plus the Night Shift's own time: 57.1 s of the first drill's 72.6 s.
+- The loop's cost is a build, 54.8 s at the median for a Rust edit, or nothing for a style, data or chrome edit, plus the Night Shift's own time: 57.1 s of the first drill's 72.6 s.
 - Your part is the note and the verdict: say what is wrong, then say `not fixed` or say nothing.
 - Every number here reproduces: `editor.sh build` and `editor.sh restart` give the build and the restart, and `iterations.py record` and `report` give the drills.
 
